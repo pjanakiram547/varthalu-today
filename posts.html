@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Today's posts · Varthalu Today</title><meta name="robots" content="noindex"><meta name="theme-color" content="#12213f">
+<link rel="icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+Telugu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#12213f,#eef2f4);--mut:light-dark(#5b6168,#9fb0bb);--rule:light-dark(#d9dde0,#2a3a44);--red:#d0152e;--panel:light-dark(#eef3f6,#17252d)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Noto Sans Telugu",system-ui,sans-serif}
+.w{max-width:1100px;margin:0 auto;padding:20px max(5vw,16px) 48px}
+h1{font-size:clamp(28px,5vw,40px);margin:8px 0 4px;letter-spacing:-.02em}.sub{color:var(--mut);margin:0 0 18px}
+.tabs{display:flex;gap:8px;margin:0 0 18px}.tabs button{font:inherit;font-weight:700;border:1px solid var(--ink);background:none;color:var(--ink);padding:8px 18px;border-radius:999px;cursor:pointer;min-height:44px}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.row{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.row a{flex:0 0 min(62vw,260px);scroll-snap-align:start}.row img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block;background:var(--panel)}
+.row span{display:block;font-size:13px;color:var(--mut);margin-top:4px}
+.cap{background:var(--panel);border-radius:12px;padding:16px;margin-top:18px}
+.cap pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 Inter,"Noto Sans Telugu",sans-serif;margin:0 0 12px}
+.btn{font:inherit;font-weight:700;background:var(--red);color:#fff;border:0;padding:12px 20px;border-radius:999px;cursor:pointer;min-height:44px}
+.ok{color:var(--mut);margin-left:10px;font-size:14px}
+.how{margin-top:28px;font-size:15px;color:var(--mut)}.how b{color:var(--ink)}
+a{color:var(--red)}
+</style></head><body><div class="w">
+<a href="./">← Varthalu Today</a>
+<h1>Today's posts</h1>
+<p class="sub" id="when">Loading…</p>
+<div class="tabs" role="group" aria-label="Language"><button id="t-te" aria-pressed="true">తెలుగు</button><button id="t-en" aria-pressed="false">English</button></div>
+<div class="row" id="row"></div>
+<div class="cap"><pre id="cap"></pre><button class="btn" id="copy">Copy caption</button><span class="ok" id="ok"></span></div>
+<div class="how"><b>How to post:</b> tap each slide and save it (long-press → Save to Photos), copy the caption, then in Instagram tap + → Post → pick the slides in order → paste the caption.
+Scheduling tools (Meta Business Suite, Zapier, Make) can also read the feed at <a href="posts.xml">posts.xml</a>.</div>
+</div>
+<script>
+{
+let lang='te';const cache={};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function load(l){
+  if(!cache[l]){const r=await fetch((l==='te'?'cards/te/':'cards/')+'index.json?t='+Date.now());cache[l]=await r.json()}
+  return cache[l]}
+async function show(){
+  document.getElementById('t-te').setAttribute('aria-pressed',lang==='te');document.getElementById('t-en').setAttribute('aria-pressed',lang==='en');
+  try{
+    const d=await load(lang);const base=lang==='te'?'cards/te/':'cards/';const v=d.updatedAt;
+    document.getElementById('when').textContent='Updated '+new Date(v).toLocaleString('en-IN',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Kolkata'})+' IST · '+d.files.length+' slides';
+    document.getElementById('row').innerHTML=d.files.map((f,i)=>`<a href="${base+esc(f)}?v=${v}" target="_blank" rel="noopener"><img src="${base+esc(f)}?v=${v}" alt="Slide ${i+1}" loading="lazy"><span>Slide ${i+1}</span></a>`).join('');
+    document.getElementById('cap').textContent=d.caption||'';
+  }catch(e){document.getElementById('when').textContent='Could not load today\'s posts. Try again in a minute.'}
+}
+document.getElementById('t-te').onclick=()=>{lang='te';show()};
+document.getElementById('t-en').onclick=()=>{lang='en';show()};
+document.getElementById('copy').onclick=async()=>{const ok=document.getElementById('ok');
+  try{await navigator.clipboard.writeText(document.getElementById('cap').textContent);ok.textContent='Copied ✓'}
+  catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById('cap'));const s=getSelection();s.removeAllRanges();s.addRange(r);ok.textContent='Selected — tap Copy'}};
+show();
+}
+</script>
+</body></html>

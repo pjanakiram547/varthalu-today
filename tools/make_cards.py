@@ -157,9 +157,58 @@ def main():
     for i, (label, item, key) in enumerate(leads, start=2):
         name = f"{i:02d}-{key}.jpg"
         story_slide(label, item, edition, i, total).save(os.path.join(OUT, name), quality=90); files.append(name)
-    json.dump({"updatedAt": news["updatedAt"], "lang": LANG, "files": files},
-              open(os.path.join(OUT, "index.json"), "w"), indent=1)
+    caption = make_caption(news, ist, leads)
+    open(os.path.join(OUT, "caption.txt"), "w", encoding="utf8").write(caption)
+    json.dump({"updatedAt": news["updatedAt"], "lang": LANG, "files": files, "caption": caption},
+              open(os.path.join(OUT, "index.json"), "w", encoding="utf8"), indent=1, ensure_ascii=False)
+    write_feed(news)
     print("built", files)
+
+EMOJI = {"world": "🌍", "india": "🇮🇳", "local": "📍", "tech": "💻", "business": "📈"}
+SITE = "https://pjanakiram547.github.io/varthalu-today/"
+
+def make_caption(news, ist, leads):
+    """Ready-to-paste Instagram caption: headlines, sources, photo credits, hashtags."""
+    te = LANG == "te"
+    TE_M = ["జనవరి","ఫిబ్రవరి","మార్చి","ఏప్రిల్","మే","జూన్","జులై","ఆగస్టు","సెప్టెంబర్","అక్టోబర్","నవంబర్","డిసెంబర్"]
+    date = f"{ist.day} {TE_M[ist.month-1]} {ist.year}" if te else ist.strftime("%-d %b %Y")
+    lines = [f"{'నేటి ముఖ్య వార్తలు' if te else 'Top news'} | {date} 🗞️ {'స్వైప్ చేయండి' if te else 'Swipe'} ➡️", ""]
+    srcs, creds = [], []
+    for label, item, key in leads:
+        lines.append(f"{EMOJI.get(key, '•')} {label}: {pick(item).get('h', '')}")
+        if item.get("src") and item["src"] not in srcs: srcs.append(item["src"])
+        c = (item.get("img") or {}).get("credit", "").replace(" / Unsplash", "")
+        if c and c not in creds: creds.append(c)
+    lines += ["", "పూర్తి వార్తలు తెలుగు & ఇంగ్లీష్‌లో — బయో లింక్‌లో 🔗" if te else "Full stories in English & Telugu — link in bio 🔗",
+              "Follow @varthalu.today", "",
+              f"{'మూలాలు' if te else 'Sources'}: {', '.join(srcs)}"]
+    if creds:
+        lines.append(f"{'చిత్రాలు (ప్రతీకాత్మకం), Unsplash' if te else 'Photos (illustrative, Unsplash)'}: {', '.join(creds)}")
+    lines += ["", "#తెలుగువార్తలు #TeluguNews #News #IndiaNews #Telangana #AndhraPradesh #Hyderabad #Sensex #VarthaluToday"]
+    return "\n".join(lines)
+
+def write_feed(news):
+    """RSS feed of the latest English and Telugu slide sets, for scheduling tools (Zapier, Make, etc.)."""
+    from email.utils import formatdate
+    from xml.sax.saxutils import escape
+    items = []
+    for lang, sub in (("en", "cards/"), ("te", "cards/te/")):
+        path = os.path.join(ROOT, sub, "index.json")
+        if not os.path.exists(path): continue
+        idx = json.load(open(path, encoding="utf8"))
+        if idx.get("updatedAt") != news["updatedAt"]: continue
+        imgs = [SITE + sub + f for f in idx["files"]]
+        guid = f"varthalu-{lang}-{idx['updatedAt']}"
+        enc = "".join(f'<media:content url="{escape(u)}" type="image/jpeg" medium="image"/>' for u in imgs)
+        items.append(f"<item><title>{'Telugu' if lang == 'te' else 'English'} news slides</title>"
+                     f"<link>{SITE}</link><guid isPermaLink=\"false\">{guid}</guid>"
+                     f"<pubDate>{formatdate(idx['updatedAt'] / 1000)}</pubDate>"
+                     f"<description>{escape(idx.get('caption', ''))}</description>"
+                     f'<enclosure url="{escape(imgs[0])}" type="image/jpeg" length="0"/>{enc}</item>')
+    rss = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel>'
+           f"<title>Varthalu Today — Instagram posts</title><link>{SITE}</link>"
+           "<description>Latest ready-to-post slide sets with captions</description>" + "".join(items) + "</channel></rss>\n")
+    open(os.path.join(ROOT, "posts.xml"), "w", encoding="utf8").write(rss)
 
 if __name__ == "__main__":
     main()
