@@ -73,30 +73,50 @@ def footer(d, left):
     h = "@varthalu.today"
     text(d, W - 48 - tlen(d, h, 700, 30), H - 66, h, 700, 30, "white")
 
+def hires(url):
+    """Ask Unsplash for a large uncropped version so a full-slide photo stays sharp."""
+    if not url: return url
+    base = url.split("?")[0]
+    return base + "?fm=jpg&q=80&w=1600&fit=max"
+
 def story_slide(sec_label, item, edition, n, total):
-    im = Image.new("RGB", (W, H), "white"); d = ImageDraw.Draw(im)
-    header(d, im, edition)
-    ph_h = 680
-    photo = fetch_photo((item.get("img") or {}).get("url"))
-    if photo:
-        im.paste(ImageOps.fit(photo, (W, ph_h), Image.LANCZOS), (0, 150))
-    else:
-        d.rectangle([0, 150, W, 150 + ph_h], fill="#e3ecf0")
-    y = 150 + ph_h
-    # tag on the photo edge
+    """Cinematic slide: the photo fills the slide, news on a dark fade at the bottom."""
+    photo = fetch_photo(hires((item.get("img") or {}).get("url")))
+    im = ImageOps.fit(photo, (W, H), Image.LANCZOS) if photo else Image.new("RGB", (W, H), NAVY)
+    black = Image.new("RGB", (W, H), "#05080f")
+    fade = Image.new("L", (1, H))
+    for y in range(H):
+        t = max(0.0, (y - H * 0.30) / (H * 0.70))
+        fade.putpixel((0, y), int(250 * t ** 1.1))
+    im = Image.composite(black, im, fade.resize((W, H)))
+    top = Image.new("L", (1, 230))
+    for y in range(230): top.putpixel((0, y), int(160 * (1 - y / 230)))
+    im.paste(black.crop((0, 0, W, 230)), (0, 0), top.resize((W, 230)))
+    d = ImageDraw.Draw(im)
+    logo = Image.open(os.path.join(ROOT, "tools", "logo.png")).convert("RGB")
+    vt = logo.crop((190, 350, 910, 750)).resize((126, 70))
+    box = Image.new("RGB", (150, 90), "white"); box.paste(vt, (12, 10)); im.paste(box, (48, 44))
+    text(d, 216, 52, "Varthalu Today" if LANG == "en" else "వార్తలు టుడే", 800, 40, "white")
+    text(d, 218, 104, edition, 400, 24, "#dfe6f2")
+    x = pick(item)
+    heads = wrap(d, x.get("h", ""), 800, 54, W - 96)[:3]
+    subs = wrap(d, x.get("s", ""), 400, 30, W - 96)[:3]
+    y = H - 150 - len(subs) * 42 - 8 - len(heads) * 68 - 70
     tw = tlen(d, sec_label, 700, 26)
-    d.rectangle([48, y - 26, 48 + tw + 32, y + 22], fill=RED)
-    text(d, 64, y - 21, sec_label, 700, 26, "white")
-    x = pick(item); y += 44
-    for ln in wrap(d, x.get("h", ""), 800, 46, W - 96)[:3]:
-        text(d, 48, y, ln, 800, 46, NAVY); y += 60
-    y += 10
-    for ln in wrap(d, x.get("s", ""), 400, 30, W - 96)[:4]:
-        text(d, 48, y, ln, 400, 30, "#222b38"); y += 42
+    d.rectangle([48, y, 48 + tw + 32, y + 46], fill=RED)
+    text(d, 64, y + 6, sec_label, 700, 26, "white"); y += 70
+    for ln in heads:
+        text(d, 50, y + 3, ln, 800, 54, "#05080f"); text(d, 48, y, ln, 800, 54, "white"); y += 68
+    y += 8
+    for ln in subs:
+        text(d, 48, y, ln, 400, 30, "#e6ebf2"); y += 42
     cred = (item.get("img") or {}).get("credit")
     meta = f"Source: {item.get('src','')}" + (f"  ·  Photo (illustrative): {cred}" if cred else "")
-    text(d, 48, H - 84 - 46, meta[:90], 400, 22, MUT)
-    footer(d, f"{n}/{total}  ·  Swipe for more" if n < total else f"{n}/{total}  ·  Full stories: link in bio")
+    text(d, 48, H - 104, meta[:92], 400, 22, "#b9c3d3")
+    step = f"{n}/{total}  ·  Swipe for more" if n < total else f"{n}/{total}  ·  Full stories: link in bio"
+    text(d, 48, H - 66, step, 700, 26, "white")
+    h = "@varthalu.today"
+    text(d, W - 48 - tlen(d, h, 700, 26), H - 66, h, 700, 26, "white")
     return im
 
 def cover_slide(news, edition, total):
