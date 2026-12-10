@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Varthalu Today — Telugu & English news: World, India, Tech & AI, Business. Updated every 6 hours.">
+<meta name="theme-color" content="#12213f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-512.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta property="og:title" content="Varthalu Today">
+<meta property="og:description" content="Telugu & English news, updated every 6 hours.">
+<meta property="og:image" content="icon-512.png">
+<title>Varthalu Today</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;700&family=Noto+Serif+Telugu:wght@600;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday
+   IDEA a printed broadsheet front page, Telugu edition, with an English twin
+   PICTURE the lead story set large as a headline block, market strip under Business
+   COLOUR white paper, ink #121212, red #e3120b masthead tab, slate #2e6f8e for links; night #10191e
+   TYPE Noto Serif Telugu / Source Serif 4 display + Noto Sans Telugu / Inter text
+   LAYOUT laptop: masthead, tabs, each section = lead left (60%) + ruled list right; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#12213f,#eef2f4);--mut:light-dark(#5b6168,#9fb0bb);--rule:light-dark(#d9dde0,#2a3a44);--red:#d0152e;--navy:light-dark(#12213f,#dfe6f2);--slate:light-dark(#2e6f8e,#8cc4df);--panel:light-dark(#e3ecf0,#17252d);--up:light-dark(#127a3e,#5fd08f);--dn:light-dark(#c4150d,#ff7a6f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Inter","Noto Sans Telugu",system-ui,sans-serif;overflow-x:clip}
+html[lang=te] body{font-family:"Noto Sans Telugu","Inter",system-ui,sans-serif;line-height:1.75}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{border-bottom:3px double var(--ink);padding-block:18px 14px}
+.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:14px}.vt{font:900 clamp(40px,6vw,60px)/1 "Inter",sans-serif;letter-spacing:-.06em;font-style:italic;white-space:nowrap}.vt b{color:var(--red)}.vt span{color:var(--navy)}.dom{font-weight:700;color:var(--navy)}.dom i{font-style:normal;color:var(--red)}
+h1{margin:0;font:800 clamp(34px,5vw,52px)/1.05 "Noto Serif Telugu","Source Serif 4",serif;letter-spacing:-.02em}
+.sub{margin:4px 0 0;color:var(--mut);font-size:14px}
+.lang{display:flex;border:1px solid var(--ink);border-radius:999px;overflow:hidden}
+.lang button{all:unset;cursor:pointer;padding:8px 16px;font:600 14px "Inter","Noto Sans Telugu",sans-serif;min-height:28px}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lang button:focus-visible,nav button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav button{all:unset;cursor:pointer;white-space:nowrap;padding:12px 12px 10px;font-weight:600;font-size:15px;border-bottom:3px solid transparent;color:var(--mut)}
+nav button[aria-pressed=true]{color:var(--ink);border-color:var(--red)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.status{display:flex;flex-wrap:wrap;gap:6px 18px;padding-block:12px;color:var(--mut);font-size:13px;border-bottom:1px solid var(--rule)}
+.status b{color:var(--ink);font-weight:600}
+section{padding-block:28px;border-bottom:1px solid var(--rule)}
+section h2{margin:0 0 16px;display:flex;align-items:center;gap:10px;font:700 15px "Inter","Noto Sans Telugu",sans-serif}
+section h2::before{content:"";width:10px;height:10px;background:var(--red)}
+.grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px}
+.lead h3{margin:0 0 12px;font:700 clamp(26px,3.4vw,40px)/1.15 "Noto Serif Telugu","Source Serif 4",serif;letter-spacing:-.01em}
+.lead p{margin:0 0 12px;font-size:17px;max-width:62ch}
+.meta{font-size:13px;color:var(--mut)}
+.meta a{color:var(--slate);text-decoration:none;font-weight:600}
+.meta a:hover{text-decoration:underline}
+ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--rule);padding-left:24px}
+li{padding-block:0 14px;margin-bottom:14px;border-bottom:1px solid var(--rule)}
+li:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+li h4{margin:0 0 6px;font:700 18px/1.3 "Noto Serif Telugu","Source Serif 4",serif}
+li p{margin:0 0 6px;font-size:15px;color:var(--ink)}
+.ticker{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);margin-bottom:22px}
+.tk{background:var(--panel);padding:12px 14px}
+.tk .n{font-size:13px;color:var(--mut)}
+.tk .v{font:700 24px/1.2 "Source Serif 4",serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tk .c{font-size:14px;font-weight:600;white-space:nowrap}
+.dn{color:var(--dn)}.up{color:var(--up)}
+.empty{padding-block:60px;text-align:center;color:var(--mut)}
+footer a.ig{color:var(--red);font-weight:600;text-decoration:none;white-space:nowrap}
+footer{padding-block:24px 40px;color:var(--mut);font-size:13px}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr);gap:20px}ol{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:16px}}
+</style>
+</head>
+<body>
+
+
+<header><div class="wrap top">
+  <div class="brand"><div class="vt" aria-hidden="true"><b>V</b><span>T</span></div><div><h1 id="mast">వార్తలు టుడే</h1><p class="sub"><span class="dom">varthalu<i>.today</i></span> · <span id="tag">ప్రతి 6 గంటలకు తాజా వార్తలు</span></p></div></div>
+  <div class="lang" role="group" aria-label="Language">
+    <button id="l-te" aria-pressed="true">తెలుగు</button><button id="l-en" aria-pressed="false">English</button>
+  </div>
+</div></header>
+<nav><div class="wrap" id="tabs"></div></nav>
+<div class="wrap">
+  <div class="status" id="status"><span id="st-load">Loading…</span></div>
+  <main id="main"><p class="empty" id="loading">వార్తలు లోడ్ అవుతున్నాయి… / Loading news…</p></main>
+  <footer id="foot"></footer>
+</div>
+
+<script>
+{
+const SECS=[
+ {k:'world',te:'ప్రపంచం',en:'World'},
+ {k:'india',te:'భారతదేశం',en:'India'},
+ {k:'tech',te:'టెక్ & AI',en:'Tech & AI'},
+ {k:'business',te:'వ్యాపారం & మార్కెట్లు',en:'Business & Markets'}];
+const T={te:{all:'అన్నీ',mast:'వార్తలు టుడే',tag:'ప్రతి 6 గంటలకు తాజా వార్తలు',upd:'చివరి అప్‌డేట్',next:'తదుపరి అప్‌డేట్ సుమారు',src:'మూలం',empty:'ఇంకా వార్తలు లేవు. మొదటి అప్‌డేట్ త్వరలో వస్తుంది.',off:'వార్తలు లోడ్ కాలేదు. పేజీని మళ్లీ తెరవండి.',foot:'వార్తలు విశ్వసనీయ వార్తా మూలాల నుండి సంక్షిప్తంగా సేకరించబడ్డాయి. పూర్తి కథనం కోసం మూలం లింక్ తెరవండి.',stories:'వార్తలు'},
+ en:{all:'All',mast:'Varthalu Today',tag:'Fresh headlines every 6 hours',upd:'Last updated',next:'Next update around',src:'Source',empty:'No stories yet. The first update arrives soon.',off:'Could not load the news. Try reopening the page.',foot:'Stories are short summaries of reporting from the linked news sources. Open the source link for the full article.',stories:'stories'}};
+let lang='te',sec='all',data={},meta=null,failed=false;
+try{lang=localStorage.getItem('nw-lang')||'te';sec=localStorage.getItem('nw-sec')||'all'}catch(e){}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(String(u||''))?esc(u):'';
+const fmt=ms=>{try{return new Date(ms).toLocaleString(lang==='te'?'te-IN':'en-IN',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit',timeZone:'Asia/Kolkata'})+' IST'}catch(e){return ''}};
+const pick=o=>o?.[lang]||o?.en||o?.te||{};
+function meta1(it){const u=safeUrl(it.url);return `<div class="meta">${esc(it.when||'')}${it.when&&it.src?' · ':''}${u?`<a href="${u}" target="_blank" rel="noopener">${esc(it.src||T[lang].src)} ↗</a>`:esc(it.src||'')}</div>`}
+function ticker(d){if(!Array.isArray(d?.ticker)||!d.ticker.length)return '';return `<div class="ticker">${d.ticker.map(t=>{const c=Number(t.chg)||0;return `<div class="tk"><div class="n">${esc(pick(t.name).h||t.name?.en||'')}</div><div class="v">${esc(t.value)}</div><div class="c ${c<0?'dn':'up'}">${c<0?'▼':'▲'} ${esc(t.chgText||c)}</div></div>`}).join('')}</div>`}
+function block(s){const d=data[s.k];const items=Array.isArray(d?.items)?d.items:[];if(!items.length)return '';const [lead,...rest]=items;const L=pick(lead);
+ return `<section id="${s.k}"><h2>${esc(s[lang])}</h2>${s.k==='business'?ticker(d):''}<div class="grid"><article class="lead"><h3>${esc(L.h)}</h3><p>${esc(L.s)}</p>${meta1(lead)}</article><ol>${rest.map(it=>{const x=pick(it);return `<li><h4>${esc(x.h)}</h4><p>${esc(x.s)}</p>${meta1(it)}</li>`}).join('')}</ol></div></section>`}
+function render(){
+ document.documentElement.lang=lang;const t=T[lang];
+ document.getElementById('mast').textContent=t.mast;document.getElementById('tag').textContent=t.tag;
+ document.getElementById('l-te').setAttribute('aria-pressed',lang==='te');document.getElementById('l-en').setAttribute('aria-pressed',lang==='en');
+ document.getElementById('tabs').innerHTML=[{k:'all',te:t.all,en:t.all},...SECS].map(s=>`<button data-k="${s.k}" aria-pressed="${sec===s.k}">${esc(s[lang])}</button>`).join('');
+ const st=document.getElementById('status');
+ if(meta?.updatedAt){const n=SECS.reduce((a,s)=>a+(data[s.k]?.items?.length||0),0);st.innerHTML=`<span>${t.upd}: <b>${esc(fmt(meta.updatedAt))}</b></span><span>${t.next}: <b>${esc(fmt(meta.updatedAt+6*3600e3))}</b></span><span><b>${n}</b> ${t.stories}</span>`}else st.textContent='';
+ const main=document.getElementById('main');
+ if(failed){main.innerHTML=`<p class="empty">${t.off}</p>`;return}
+ if(meta===null&&!Object.keys(data).length)return;
+ const html=SECS.filter(s=>sec==='all'||s.k===sec).map(block).join('');
+ main.innerHTML=html||`<p class="empty">${t.empty}</p>`;
+ document.getElementById('foot').innerHTML=esc(t.foot)+' <a class="ig" href="https://www.instagram.com/varthalu.today/" target="_blank" rel="noopener">Instagram @varthalu.today ↗</a>';
+}
+document.getElementById('l-te').onclick=()=>{lang='te';try{localStorage.setItem('nw-lang',lang)}catch(e){}render()};
+document.getElementById('l-en').onclick=()=>{lang='en';try{localStorage.setItem('nw-lang',lang)}catch(e){}render()};
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sec=b.dataset.k;try{localStorage.setItem('nw-sec',sec)}catch(e){}render();window.scrollTo({top:0})});
+render();
+const timer=setTimeout(()=>{if(meta===null&&!Object.keys(data).length){failed=true;render()}},15000);
+fetch('news.json?t='+Date.now()).then(r=>r.json()).then(j=>{clearTimeout(timer);data=j.sections||{};meta={updatedAt:j.updatedAt};render()}).catch(()=>{clearTimeout(timer);failed=true;render()});
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})}
+}
+</script>
+
+</body>
+</html>
