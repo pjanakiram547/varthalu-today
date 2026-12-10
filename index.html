@@ -73,6 +73,7 @@ li p{margin:0 0 6px;font-size:15px;color:var(--ink)}
 .tk .c{font-size:14px;font-weight:600;white-space:nowrap}
 .dn{color:var(--dn)}.up{color:var(--up)}
 .empty{padding-block:60px;text-align:center;color:var(--mut)}
+footer .links a{color:var(--mut);font-weight:600;text-decoration:none}
 footer a.ig{color:var(--red);font-weight:600;text-decoration:none;white-space:nowrap}
 footer{padding-block:24px 40px;color:var(--mut);font-size:13px}
 @media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr);gap:20px}ol{border-left:0;padding-left:0;border-top:1px solid var(--rule);padding-top:16px}}
@@ -136,7 +137,7 @@ function render(){
  if(meta===null&&!Object.keys(data).length)return;
  const html=SECS.filter(s=>sec==='all'||s.k===sec).map(block).join('');
  main.innerHTML=html||`<p class="empty">${t.empty}</p>`;
- document.getElementById('foot').innerHTML=esc(t.foot)+' <a class="ig" href="https://www.instagram.com/varthalu.today/" target="_blank" rel="noopener">Instagram @varthalu.today ↗</a>';
+ document.getElementById('foot').innerHTML=esc(t.foot)+' <a class="ig" href="https://www.instagram.com/varthalu.today/" target="_blank" rel="noopener">Instagram @varthalu.today ↗</a><br><span class="links"><a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="advertise.html">Advertise</a> · <a href="privacy.html">Privacy</a></span>';
 }
 document.getElementById('l-te').onclick=()=>{lang='te';try{localStorage.setItem('nw-lang',lang)}catch(e){}render()};
 document.getElementById('l-en').onclick=()=>{lang='en';try{localStorage.setItem('nw-lang',lang)}catch(e){}render()};
