@@ -57,6 +57,7 @@ section h2::before{content:"";width:10px;height:10px;background:var(--red)}
 ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--rule);padding-left:24px}
 li{padding-block:0 14px;margin-bottom:14px;border-bottom:1px solid var(--rule)}
 li:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+li.hp{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start}.th{display:block;width:120px;aspect-ratio:4/3;object-fit:cover;background:var(--panel)}
 li h4{margin:0 0 6px;font:700 18px/1.3 "Noto Serif Telugu","Source Serif 4",serif}
 li p{margin:0 0 6px;font-size:15px;color:var(--ink)}
 .ticker{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);margin-bottom:22px}
@@ -105,9 +106,10 @@ const fmt=ms=>{try{return new Date(ms).toLocaleString(lang==='te'?'te-IN':'en-IN
 const pick=o=>o?.[lang]||o?.en||o?.te||{};
 function meta1(it){const u=safeUrl(it.url);return `<div class="meta">${esc(it.when||'')}${it.when&&it.src?' · ':''}${u?`<a href="${u}" target="_blank" rel="noopener">${esc(it.src||T[lang].src)} ↗</a>`:esc(it.src||'')}</div>`}
 function ticker(d){if(!Array.isArray(d?.ticker)||!d.ticker.length)return '';return `<div class="ticker">${d.ticker.map(t=>{const c=Number(t.chg)||0;return `<div class="tk"><div class="n">${esc(pick(t.name).h||t.name?.en||'')}</div><div class="v">${esc(t.value)}</div><div class="c ${c<0?'dn':'up'}">${c<0?'▼':'▲'} ${esc(t.chgText||c)}</div></div>`}).join('')}</div>`}
+function thumb(im){const u=/^https:\/\/images\.unsplash\.com\//.test(String(im?.url||''))?esc(String(im.url).replace('w=1200','w=480').replace('h=675','h=360')):'';if(!u)return '';return `<img class="th" src="${u}" alt="" loading="lazy" title="${esc((lang==='te'?'చిత్రం (ప్రతీకాత్మకం): ':'Photo (illustrative): ')+(im.credit||'Unsplash'))}" onerror="var l=this.parentNode;this.remove();l.classList.remove('hp')">`}
 function fig(im){const u=/^https:\/\/images\.unsplash\.com\//.test(String(im?.url||''))?esc(im.url):'';if(!u)return '';return `<figure class="ph"><img src="${u}" alt="" loading="lazy" onerror="this.parentNode.remove()"><figcaption>${lang==='te'?'చిత్రం (ప్రతీకాత్మకం)':'Photo (illustrative)'}: ${esc(im.credit||'Unsplash')}</figcaption></figure>`}
 function block(s){const d=data[s.k];const items=Array.isArray(d?.items)?d.items:[];if(!items.length)return '';const [lead,...rest]=items;const L=pick(lead);
- return `<section id="${s.k}"><h2>${esc(s[lang])}</h2>${s.k==='business'?ticker(d):''}<div class="grid"><article class="lead">${fig(lead.img)}<h3>${esc(L.h)}</h3><p>${esc(L.s)}</p>${meta1(lead)}</article><ol>${rest.map(it=>{const x=pick(it);return `<li><h4>${esc(x.h)}</h4><p>${esc(x.s)}</p>${meta1(it)}</li>`}).join('')}</ol></div></section>`}
+ return `<section id="${s.k}"><h2>${esc(s[lang])}</h2>${s.k==='business'?ticker(d):''}<div class="grid"><article class="lead">${fig(lead.img)}<h3>${esc(L.h)}</h3><p>${esc(L.s)}</p>${meta1(lead)}</article><ol>${rest.map(it=>{const x=pick(it);const t=thumb(it.img);return `<li class="${t?'hp':''}">${t}<div><h4>${esc(x.h)}</h4><p>${esc(x.s)}</p>${meta1(it)}</div></li>`}).join('')}</ol></div></section>`}
 function render(){
  document.documentElement.lang=lang;const t=T[lang];
  document.getElementById('mast').textContent=t.mast;document.getElementById('tag').textContent=t.tag;
