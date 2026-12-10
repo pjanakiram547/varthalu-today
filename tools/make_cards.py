@@ -11,7 +11,7 @@ OUT = os.path.join(ROOT, "cards")
 W, H = 1080, 1350
 RED, NAVY, MUT, RULE = "#d0152e", "#12213f", "#5b6168", "#d9dde0"
 LANG = os.environ.get("CARD_LANG", "en")
-SECTIONS = [("world", "WORLD", "ప్రపంచం"), ("india", "INDIA", "భారతదేశం"),
+SECTIONS = [("world", "WORLD", "ప్రపంచం"), ("india", "INDIA", "భారతదేశం"), ("local", "AP & TELANGANA", "AP & తెలంగాణ"),
             ("tech", "TECH & AI", "టెక్ & AI"), ("business", "MARKETS", "మార్కెట్లు")]
 
 _cache = {}
@@ -25,6 +25,7 @@ def font(weight, size, telugu=False):
 
 TEL = re.compile(r"[ఀ-౿‌‍]+(?:\s+[ఀ-౿‌‍]+)*|[^ఀ-౿]+")
 def runs(t):
+    t = t.replace("\u20b9", "Rs ")
     return [(m.group(0), bool(re.match(r"[ఀ-౿]", m.group(0)))) for m in TEL.finditer(t)]
 def tlen(d, t, w, s):
     return sum(d.textlength(r, font=font(w, s, tel)) for r, tel in runs(t))
@@ -133,7 +134,7 @@ def main():
     files = []
     cover_slide(news, edition, total).save(os.path.join(OUT, "01-cover.jpg"), quality=90); files.append("01-cover.jpg")
     for i, (label, item) in enumerate(leads, start=2):
-        name = f"{i:02d}-{label.split()[0].lower()}.jpg"
+        name = f"{i:02d}-{re.sub(r'[^a-z]+', '-', label.lower()).strip('-')}.jpg"
         story_slide(label, item, edition, i, total).save(os.path.join(OUT, name), quality=90); files.append(name)
     json.dump({"updatedAt": news["updatedAt"], "lang": LANG, "files": files},
               open(os.path.join(OUT, "index.json"), "w"), indent=1)

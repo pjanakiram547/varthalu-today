@@ -147,6 +147,79 @@
     }
    ]
   },
+  "local": {
+   "items": [
+    {
+     "te": {
+      "h": "తెలంగాణకు ₹9.70 లక్షల కోట్ల పెట్టుబడి ఒప్పందాలు",
+      "s": "ఫ్యూచర్ సిటీలో జరిగిన ఇన్వెస్ట్ తెలంగాణ గ్లోబల్ సమ్మిట్‌లో రాష్ట్రం ₹9.70 లక్షల కోట్ల విలువైన పెట్టుబడి ఒప్పందాలు కుదుర్చుకుంది."
+     },
+     "en": {
+      "h": "Telangana signs ₹9.70 lakh crore investment pacts",
+      "s": "The state signed investment agreements worth ₹9.70 lakh crore at the Invest Telangana Global Summit in Future City."
+     },
+     "src": "The Hans India",
+     "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-bags-rs-970l-cr-investment-pacts-1150049",
+     "when": "Dec 10",
+     "img": {
+      "url": "https://images.unsplash.com/photo-1780900308450-dc9e1fb6f4df?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
+      "credit": "Sai Kiran Anagani / Unsplash"
+     }
+    },
+    {
+     "te": {
+      "h": "విశాఖలో బే టెక్ సిటీకి AP కేబినెట్ ఆమోదం",
+      "s": "విశాఖపట్నంలో బే టెక్ సిటీ ప్రతిపాదనతో పాటు MSME రైట్ టు బిజినెస్ ఆర్డినెన్స్-2026ను రాష్ట్ర కేబినెట్ ఆమోదించింది."
+     },
+     "en": {
+      "h": "AP Cabinet clears Bay Tech City in Visakhapatnam",
+      "s": "The Cabinet approved a Bay Tech City proposal for Visakhapatnam and the MSME Right to Business Ordinance-2026 among about 20 agenda items."
+     },
+     "src": "ETV Bharat",
+     "url": "https://www.etvbharat.com/te/state/live-blog--10th-december-2026-ap-news-today-live-updates-telugu-breaking-news-aps26121000451",
+     "when": "Dec 10"
+    },
+    {
+     "te": {
+      "h": "తెలంగాణలో నేటి నుంచి ఖేలో ఇండియా యూత్ గేమ్స్",
+      "s": "డిసెంబర్ 11 నుంచి 22 వరకు జరిగే ఎనిమిదో ఖేలో ఇండియా యూత్ గేమ్స్‌కు సుమారు 5,914 మంది క్రీడాకారులు రానున్నారు."
+     },
+     "en": {
+      "h": "Telangana hosts Khelo India Youth Games from Dec 11",
+      "s": "About 5,914 athletes are expected at the eighth Khelo India Youth Games, running from December 11 to 22."
+     },
+     "src": "The Hans India",
+     "url": "https://www.thehansindia.com/telangana/telangana-prepares-to-host-khelo-india-youth-games-from-tomorrow-1150109",
+     "when": "Dec 10"
+    },
+    {
+     "te": {
+      "h": "స్థానిక సంస్థలకు ₹1,600 కోట్లు; పోలవరానికి మే 2027 గడువు",
+      "s": "16వ ఆర్థిక సంఘం నిధుల నుంచి పంచాయతీలు, పట్టణ సంస్థలకు ₹1,600 కోట్లు విడుదల చేయాలని సీఎం చంద్రబాబు ఆదేశించారు."
+     },
+     "en": {
+      "h": "Naidu releases ₹1,600 crore to local bodies",
+      "s": "CM Chandrababu Naidu ordered ₹1,600 crore in 16th Finance Commission funds for panchayats and urban bodies, and set a May 2027 deadline for Polavaram."
+     },
+     "src": "ETV Bharat",
+     "url": "https://www.etvbharat.com/te/state/live-blog--10th-december-2026-ap-news-today-live-updates-telugu-breaking-news-aps26121000451",
+     "when": "Dec 10"
+    },
+    {
+     "te": {
+      "h": "నిపా భయం: కరీంనగర్‌లో ఐదు ప్రైవేట్ ఆసుపత్రుల మూసివేత",
+      "s": "నిపా వైరస్ భయాల నేపథ్యంలో ఉమ్మడి కరీంనగర్ జిల్లాలో ఐదు ప్రైవేట్ వైద్య కేంద్రాలను మూసివేశారు."
+     },
+     "en": {
+      "h": "Nipah scare: five private clinics shut in Karimnagar",
+      "s": "Five private healthcare facilities in the combined Karimnagar district were shut amid a Nipah virus scare."
+     },
+     "src": "The Hans India",
+     "url": "https://www.thehansindia.com/telangana/nipah-scare-five-private-healthcare-facilities-shut-in-combined-karimnagar-district-1150092",
+     "when": "Dec 10"
+    }
+   ]
+  },
   "tech": {
    "items": [
     {
