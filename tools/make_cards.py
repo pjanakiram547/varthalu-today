@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONTS = os.path.join(ROOT, "tools", "fonts")
-OUT = os.path.join(ROOT, "cards")
+OUT = os.path.join(ROOT, "cards") if os.environ.get("CARD_LANG", "en") == "en" else os.path.join(ROOT, "cards", os.environ["CARD_LANG"])
 W, H = 1080, 1350
 RED, NAVY, MUT, RULE = "#d0152e", "#12213f", "#5b6168", "#d9dde0"
 LANG = os.environ.get("CARD_LANG", "en")
@@ -25,7 +25,7 @@ def font(weight, size, telugu=False):
 
 TEL = re.compile(r"[ఀ-౿‌‍]+(?:\s+[ఀ-౿‌‍]+)*|[^ఀ-౿]+")
 def runs(t):
-    t = t.replace("\u20b9", "Rs ")
+    t = t.replace("\u20b9", "Rs ").replace("\u2013", "-").replace("\u2014", "-")
     return [(m.group(0), bool(re.match(r"[ఀ-౿]", m.group(0)))) for m in TEL.finditer(t)]
 def tlen(d, t, w, s):
     return sum(d.textlength(r, font=font(w, s, tel)) for r, tel in runs(t))
@@ -111,9 +111,9 @@ def story_slide(sec_label, item, edition, n, total):
     for ln in subs:
         text(d, 48, y, ln, 400, 30, "#e6ebf2"); y += 42
     cred = (item.get("img") or {}).get("credit")
-    meta = f"Source: {item.get('src','')}" + (f"  ·  Photo (illustrative): {cred}" if cred else "")
+    meta = (f"మూలం: {item.get('src','')}" + (f"  ·  చిత్రం (ప్రతీకాత్మకం): {cred}" if cred else "")) if LANG == "te" else (f"Source: {item.get('src','')}" + (f"  ·  Photo (illustrative): {cred}" if cred else ""))
     text(d, 48, H - 104, meta[:92], 400, 22, "#b9c3d3")
-    step = f"{n}/{total}  ·  Swipe for more" if n < total else f"{n}/{total}  ·  Full stories: link in bio"
+    step = (f"{n}/{total}  ·  మరిన్ని వార్తలకు స్వైప్ చేయండి" if n < total else f"{n}/{total}  ·  పూర్తి వార్తలు: బయో లింక్‌లో") if LANG == "te" else (f"{n}/{total}  ·  Swipe for more" if n < total else f"{n}/{total}  ·  Full stories: link in bio")
     text(d, 48, H - 66, step, 700, 26, "white")
     h = "@varthalu.today"
     text(d, W - 48 - tlen(d, h, 700, 26), H - 66, h, 700, 26, "white")
@@ -136,25 +136,26 @@ def cover_slide(news, edition, total):
             text(d, 48, y, ln, 700, 40, NAVY); y += 54
         y += 26
         d.line([48, y - 14, W - 48, y - 14], fill=RULE, width=2)
-    footer(d, f"1/{total}  ·  Swipe for photos & details")
+    footer(d, f"1/{total}  ·  ఫోటోలు, వివరాల కోసం స్వైప్ చేయండి" if LANG == "te" else f"1/{total}  ·  Swipe for photos & details")
     return im
 
 def main():
     news = json.load(open(os.path.join(ROOT, "news.json"), encoding="utf8"))
     from datetime import datetime, timezone, timedelta
     ist = datetime.fromtimestamp(news["updatedAt"] / 1000, timezone(timedelta(hours=5, minutes=30)))
-    edition = ist.strftime("%-d %B %Y · %-I:%M %p IST")
+    TE_M = ["జనవరి","ఫిబ్రవరి","మార్చి","ఏప్రిల్","మే","జూన్","జులై","ఆగస్టు","సెప్టెంబర్","అక్టోబర్","నవంబర్","డిసెంబర్"]
+    edition = (f"{ist.day} {TE_M[ist.month-1]} {ist.year} · {ist.strftime('%-I:%M')} {('రాత్రి' if ist.hour < 5 else 'ఉదయం' if ist.hour < 12 else 'మధ్యాహ్నం' if ist.hour < 17 else 'సాయంత్రం' if ist.hour < 20 else 'రాత్రి')}") if LANG == "te" else ist.strftime("%-d %B %Y · %-I:%M %p IST")
     os.makedirs(OUT, exist_ok=True)
     for f in os.listdir(OUT):
         if f.endswith(".jpg"): os.remove(os.path.join(OUT, f))
-    leads = [(en if LANG == "en" else te, (news["sections"].get(k) or {}).get("items", [None])[0])
+    leads = [(en if LANG == "en" else te, (news["sections"].get(k) or {}).get("items", [None])[0], k)
              for k, en, te in SECTIONS]
-    leads = [(l, it) for l, it in leads if it]
+    leads = [(l, it, k) for l, it, k in leads if it]
     total = 1 + len(leads)
     files = []
     cover_slide(news, edition, total).save(os.path.join(OUT, "01-cover.jpg"), quality=90); files.append("01-cover.jpg")
-    for i, (label, item) in enumerate(leads, start=2):
-        name = f"{i:02d}-{re.sub(r'[^a-z]+', '-', label.lower()).strip('-')}.jpg"
+    for i, (label, item, key) in enumerate(leads, start=2):
+        name = f"{i:02d}-{key}.jpg"
         story_slide(label, item, edition, i, total).save(os.path.join(OUT, name), quality=90); files.append(name)
     json.dump({"updatedAt": news["updatedAt"], "lang": LANG, "files": files},
               open(os.path.join(OUT, "index.json"), "w"), indent=1)
