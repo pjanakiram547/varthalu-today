@@ -1,0 +1,143 @@
+"""Build Instagram slides (1080x1350) from news.json: a cover slide plus one
+slide per section lead, each with its photo and news on the same image.
+Run: python tools/make_cards.py  -> writes cards/*.jpg and cards/index.json
+"""
+import io, json, os, re, sys, urllib.request
+from PIL import Image, ImageDraw, ImageFont, ImageOps
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FONTS = os.path.join(ROOT, "tools", "fonts")
+OUT = os.path.join(ROOT, "cards")
+W, H = 1080, 1350
+RED, NAVY, MUT, RULE = "#d0152e", "#12213f", "#5b6168", "#d9dde0"
+LANG = os.environ.get("CARD_LANG", "en")
+SECTIONS = [("world", "WORLD", "ప్రపంచం"), ("india", "INDIA", "భారతదేశం"),
+            ("tech", "TECH & AI", "టెక్ & AI"), ("business", "MARKETS", "మార్కెట్లు")]
+
+_cache = {}
+def font(weight, size, telugu=False):
+    key = (weight, size, telugu)
+    if key not in _cache:
+        name = f"noto-sans-telugu-telugu-{weight}-normal.woff" if telugu else f"noto-sans-latin-{weight}-normal.woff"
+        kw = {"layout_engine": ImageFont.Layout.RAQM} if telugu else {}
+        _cache[key] = ImageFont.truetype(os.path.join(FONTS, name), size, **kw)
+    return _cache[key]
+
+TEL = re.compile(r"[ఀ-౿‌‍]+(?:\s+[ఀ-౿‌‍]+)*|[^ఀ-౿]+")
+def runs(t):
+    return [(m.group(0), bool(re.match(r"[ఀ-౿]", m.group(0)))) for m in TEL.finditer(t)]
+def tlen(d, t, w, s):
+    return sum(d.textlength(r, font=font(w, s, tel)) for r, tel in runs(t))
+def text(d, x, y, t, w, s, fill):
+    for r, tel in runs(t):
+        d.text((x, y), r, font=font(w, s, tel), fill=fill)
+        x += d.textlength(r, font=font(w, s, tel))
+def wrap(d, t, w, s, maxw):
+    lines, line = [], ""
+    for word in t.split():
+        trial = (line + " " + word).strip()
+        if tlen(d, trial, w, s) <= maxw:
+            line = trial
+        else:
+            if line: lines.append(line)
+            line = word
+    if line: lines.append(line)
+    return lines
+
+def fetch_photo(url):
+    if not url or not url.startswith("https://images.unsplash.com/"):
+        return None
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "varthalu-today-cards"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return Image.open(io.BytesIO(r.read())).convert("RGB")
+    except Exception as e:
+        print("photo failed:", url, e, file=sys.stderr)
+        return None
+
+def pick(item):
+    return item.get(LANG) or item.get("en") or item.get("te") or {}
+
+def header(d, im, sub):
+    d.rectangle([0, 0, W, 150], fill=NAVY)
+    logo = Image.open(os.path.join(ROOT, "tools", "logo.png")).convert("RGB")
+    vt = logo.crop((190, 350, 910, 750)).resize((162, 90))
+    box = Image.new("RGB", (190, 114), "white"); box.paste(vt, (14, 12)); im.paste(box, (48, 18))
+    text(d, 268, 26, "Varthalu Today" if LANG == "en" else "వార్తలు టుడే", 800, 48, "white")
+    text(d, 270, 92, sub, 400, 26, "#c9d3e6")
+
+def footer(d, left):
+    d.rectangle([0, H - 84, W, H], fill=RED)
+    text(d, 48, H - 66, left, 700, 30, "white")
+    h = "@varthalu.today"
+    text(d, W - 48 - tlen(d, h, 700, 30), H - 66, h, 700, 30, "white")
+
+def story_slide(sec_label, item, edition, n, total):
+    im = Image.new("RGB", (W, H), "white"); d = ImageDraw.Draw(im)
+    header(d, im, edition)
+    ph_h = 680
+    photo = fetch_photo((item.get("img") or {}).get("url"))
+    if photo:
+        im.paste(ImageOps.fit(photo, (W, ph_h), Image.LANCZOS), (0, 150))
+    else:
+        d.rectangle([0, 150, W, 150 + ph_h], fill="#e3ecf0")
+    y = 150 + ph_h
+    # tag on the photo edge
+    tw = tlen(d, sec_label, 700, 26)
+    d.rectangle([48, y - 26, 48 + tw + 32, y + 22], fill=RED)
+    text(d, 64, y - 21, sec_label, 700, 26, "white")
+    x = pick(item); y += 44
+    for ln in wrap(d, x.get("h", ""), 800, 46, W - 96)[:3]:
+        text(d, 48, y, ln, 800, 46, NAVY); y += 60
+    y += 10
+    for ln in wrap(d, x.get("s", ""), 400, 30, W - 96)[:4]:
+        text(d, 48, y, ln, 400, 30, "#222b38"); y += 42
+    cred = (item.get("img") or {}).get("credit")
+    meta = f"Source: {item.get('src','')}" + (f"  ·  Photo (illustrative): {cred}" if cred else "")
+    text(d, 48, H - 84 - 46, meta[:90], 400, 22, MUT)
+    footer(d, f"{n}/{total}  ·  Swipe for more" if n < total else f"{n}/{total}  ·  Full stories: link in bio")
+    return im
+
+def cover_slide(news, edition, total):
+    im = Image.new("RGB", (W, H), "white"); d = ImageDraw.Draw(im)
+    header(d, im, edition)
+    text(d, 48, 196, "Today's top news" if LANG == "en" else "నేటి ముఖ్య వార్తలు", 800, 64, NAVY)
+    d.rectangle([48, 290, 168, 298], fill=RED)
+    y = 340
+    for key, en_label, te_label in SECTIONS:
+        items = (news["sections"].get(key) or {}).get("items") or []
+        if not items: continue
+        label = en_label if LANG == "en" else te_label
+        tw = tlen(d, label, 700, 24)
+        d.rectangle([48, y, 48 + tw + 28, y + 40], fill=RED)
+        text(d, 62, y + 5, label, 700, 24, "white"); y += 54
+        for ln in wrap(d, pick(items[0]).get("h", ""), 700, 40, W - 96)[:2]:
+            text(d, 48, y, ln, 700, 40, NAVY); y += 54
+        y += 26
+        d.line([48, y - 14, W - 48, y - 14], fill=RULE, width=2)
+    footer(d, f"1/{total}  ·  Swipe for photos & details")
+    return im
+
+def main():
+    news = json.load(open(os.path.join(ROOT, "news.json"), encoding="utf8"))
+    from datetime import datetime, timezone, timedelta
+    ist = datetime.fromtimestamp(news["updatedAt"] / 1000, timezone(timedelta(hours=5, minutes=30)))
+    edition = ist.strftime("%-d %B %Y · %-I:%M %p IST")
+    os.makedirs(OUT, exist_ok=True)
+    for f in os.listdir(OUT):
+        if f.endswith(".jpg"): os.remove(os.path.join(OUT, f))
+    leads = [(en if LANG == "en" else te, (news["sections"].get(k) or {}).get("items", [None])[0])
+             for k, en, te in SECTIONS]
+    leads = [(l, it) for l, it in leads if it]
+    total = 1 + len(leads)
+    files = []
+    cover_slide(news, edition, total).save(os.path.join(OUT, "01-cover.jpg"), quality=90); files.append("01-cover.jpg")
+    for i, (label, item) in enumerate(leads, start=2):
+        name = f"{i:02d}-{label.split()[0].lower()}.jpg"
+        story_slide(label, item, edition, i, total).save(os.path.join(OUT, name), quality=90); files.append(name)
+    json.dump({"updatedAt": news["updatedAt"], "lang": LANG, "files": files},
+              open(os.path.join(OUT, "index.json"), "w"), indent=1)
+    print("built", files)
+
+if __name__ == "__main__":
+    main()
