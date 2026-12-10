@@ -1,92 +1,92 @@
 {
- "updatedAt": 1796916900000,
+ "updatedAt": 1796927878938,
  "sections": {
   "world": {
    "items": [
     {
-     "te": {
-      "h": "నేపాల్ వరదలు: సుమారు 4,000 మంది మృతులుగా ప్రకటన",
-      "s": "గల్లంతైన దాదాపు 4,000 మందిని మరణించినట్లు ప్రకటించారు. వీరిలో కైలాస పర్వత యాత్రకు వెళ్లిన సుమారు 70 మంది అమెరికన్లు ఉన్నారు."
-     },
      "en": {
-      "h": "Nearly 4,000 missing in Nepal floods declared dead",
-      "s": "About 70 Americans, many on a pilgrimage to Mount Kailash, are among those declared dead."
+      "h": "Israel's Knesset weighs Eisenkot government that could unseat Netanyahu",
+      "s": "Lawmakers debated a confidence vote on a broad coalition led by ex-army chief Gadi Eisenkot after Netanyahu's bloc fell to 53 of 120 seats in October's election."
      },
-     "src": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/",
-     "when": "Dec 7",
+     "src": "Euronews",
+     "te": {
+      "h": "నెతన్యాహును గద్దె దించగల ఐసెన్‌కోట్ ప్రభుత్వంపై ఇజ్రాయెల్ పార్లమెంట్ ఓటింగ్",
+      "s": "అక్టోబర్ ఎన్నికల్లో నెతన్యాహు కూటమి 120లో 53 సీట్లకే పరిమితమైన నేపథ్యంలో, మాజీ సైన్యాధిపతి గాడి ఐసెన్‌కోట్ నేతృత్వంలోని విస్తృత కూటమి ప్రభుత్వంపై విశ్వాస పరీక్షను నెస్సెట్ చర్చించింది."
+     },
+     "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+     "when": "Dec 10",
      "img": {
-      "url": "https://images.unsplash.com/photo-1657069342866-2d11c2509b02?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Wes Warren / Unsplash"
+      "url": "https://images.unsplash.com/photo-1785075882941-ebb442d5d457?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
+      "credit": "Stock Birken / Unsplash"
      }
     },
     {
-     "te": {
-      "h": "కొలంబియా అధ్యక్షుడిపై డ్రోన్ దాడి యత్నం",
-      "s": "పాస్టో నగరంలో డ్రోన్ పడి పేలుడు సంభవించింది, ఒకరు మృతి చెందారు. సాయుధ ముఠాలపై ప్రభుత్వ చర్యలకు ప్రతీకారంగా ఈ దాడి జరిగిందని అధ్యక్షుడు అబెలార్డో డె లా ఎస్ప్రియెల్లా అన్నారు."
-     },
      "en": {
-      "h": "Colombian president says he survived a drone attack",
-      "s": "A drone fell into the city of Pasto, where one person was killed. President Abelardo de la Espriella called it retribution for his crackdown on armed groups."
+      "h": "Saudi-led coalition strikes Yemen after Houthi attack on Riyadh tower",
+      "s": "Houthi media reported coalition strikes on Sanaa, Hodeidah, Taiz and Dhamar, a day after a Houthi strike on a Riyadh skyscraper injured 13 people."
      },
-     "src": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/",
-     "when": "Dec 9"
+     "src": "Euronews",
+     "te": {
+      "h": "రియాద్ టవర్‌పై హూతీ దాడి తర్వాత యెమెన్‌పై సౌదీ కూటమి వైమానిక దాడులు",
+      "s": "రియాద్‌లోని ఆకాశహర్మ్యంపై హూతీ దాడిలో 13 మంది గాయపడిన మరుసటి రోజే సనా, హొదైదా, తాయిజ్, ధమార్ ప్రాంతాలపై సౌదీ కూటమి దాడులు చేసినట్లు హూతీ మీడియా తెలిపింది."
+     },
+     "url": "https://www.euronews.com/video/2026/12/10/saudi-led-coalition-launched-widespread-strikes-on-yemen",
+     "when": "Dec 10"
     },
     {
-     "te": {
-      "h": "గల్ఫ్‌లో ఇరాన్ యుద్ధం తీవ్రం",
-      "s": "తొమ్మిది నెలల సంఘర్షణలో గల్ఫ్‌లో నౌకలపై దాదాపు రోజూ దాడులు జరుగుతున్నాయి; యెమెన్ హూతీలు సౌదీ అరేబియాపై తరచూ దాడి చేస్తున్నారు."
-     },
      "en": {
-      "h": "Iran's shadow war escalates across the Gulf",
-      "s": "Nine months into the conflict, ships are targeted almost daily and Yemen's Houthis regularly attack Saudi Arabia."
+      "h": "EU summit on next budget cancelled amid Spain's political transition",
+      "s": "European Council President António Costa called off the budget summit because caretaker Spanish PM Pedro Sánchez cannot take key decisions; talks are expected to move to January."
      },
-     "src": "US News",
-     "url": "https://www.usnews.com/news/world",
-     "when": "Dec 9"
+     "src": "Euronews",
+     "te": {
+      "h": "స్పెయిన్ రాజకీయ మార్పుల కారణంగా ఈయూ బడ్జెట్ సదస్సు రద్దు",
+      "s": "ఆపద్ధర్మ ప్రధాని పెడ్రో శాంచెజ్ కీలక నిర్ణయాలు తీసుకోలేని పరిస్థితిలో ఉండటంతో, యూరోపియన్ కౌన్సిల్ అధ్యక్షుడు ఆంటోనియో కోస్టా బడ్జెట్ సదస్సును రద్దు చేశారు; చర్చలు జనవరికి వాయిదా పడే అవకాశం ఉంది."
+     },
+     "url": "https://www.euronews.com/video/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay",
+     "when": "Dec 10"
     },
     {
-     "te": {
-      "h": "ఇజ్రాయెల్‌లో విశ్వాస పరీక్ష దిశగా పార్లమెంట్",
-      "s": "ఐసెన్‌కోట్ నాయకత్వంలోని మైనారిటీ ప్రభుత్వంపై విశ్వాస ఓటింగ్ దిశగా పార్లమెంట్ కదులుతోంది; రాజకీయ వాగ్వాదాలు తీవ్రమయ్యాయి."
-     },
      "en": {
-      "h": "Israel heads toward confidence vote on minority government",
-      "s": "Parliament is moving toward a vote on an Eisenkot-led minority government as political rhetoric intensifies."
+      "h": "EU strikes deal to create a digital euro",
+      "s": "EU negotiators agreed on a framework for a digital version of the euro, which the bloc hopes will cut its reliance on US payment networks."
      },
-     "src": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/",
-     "when": "Dec 9"
+     "src": "Euronews",
+     "te": {
+      "h": "డిజిటల్ యూరో రూపకల్పనకు ఈయూ ఒప్పందం",
+      "s": "యూరో కరెన్సీకి డిజిటల్ రూపం తీసుకురావడానికి ఈయూ ఒప్పందానికి వచ్చింది; దీని ద్వారా అమెరికా చెల్లింపు వ్యవస్థలపై ఆధారపడటం తగ్గుతుందని యూరప్ భావిస్తోంది."
+     },
+     "url": "https://www.euronews.com/video/2026/12/10/eu-agrees-on-deal-to-create-a-digital-version-of-the-euro",
+     "when": "Dec 10"
     },
     {
-     "te": {
-      "h": "ఉక్రెయిన్‌లో షాపింగ్ సెంటర్‌పై రష్యా దాడి",
-      "s": "ఉత్తర ఉక్రెయిన్‌లో షాపింగ్ సెంటర్‌పై రష్యా దాడిలో 16 మంది గాయపడ్డారు. రష్యాలోని టాగన్‌రోగ్‌పై ఉక్రెయిన్ దాడిలో 8 మంది మరణించారు."
-     },
      "en": {
-      "h": "Russian strike hits Ukrainian shopping centre",
-      "s": "A strike in northern Ukraine injured 16; a Ukrainian attack on Russia's Taganrog killed eight, officials said."
+      "h": "Germany to buy 400 Patriot missiles worth €2.4 billion",
+      "s": "A budget committee deal clears the purchase for the Bundeswehr, with Ukraine and other NATO partners also set to benefit from the contract."
      },
-     "src": "US News",
-     "url": "https://www.usnews.com/news/world",
-     "when": "Dec 9"
+     "src": "Euronews",
+     "te": {
+      "h": "€2.4 బిలియన్ విలువైన 400 పేట్రియాట్ క్షిపణుల కొనుగోలుకు జర్మనీ నిర్ణయం",
+      "s": "బడ్జెట్ కమిటీలో చివరి నిమిషంలో కుదిరిన ఒప్పందంతో జర్మన్ సైన్యం కోసం ఈ కొనుగోలుకు ఆమోదం లభించింది; ఉక్రెయిన్, ఇతర నాటో భాగస్వాములకూ ఇది ఉపయోగపడనుంది."
+     },
+     "url": "https://www.euronews.com/video/2026/12/10/germany-to-buy-400-patriot-missiles-worth-24bn-for-bundeswehr-and-ukraine",
+     "when": "Dec 10"
     }
    ]
   },
   "india": {
    "items": [
     {
-     "te": {
-      "h": "భారత్–EU స్వేచ్ఛా వాణిజ్య ఒప్పందానికి EU కౌన్సిల్ ఆమోదం",
-      "s": "ప్రధాని మోదీ పర్యటనకు ముందే భారత్–EU FTA సంతకానికి EU కౌన్సిల్ ఆమోదం తెలిపింది."
-     },
      "en": {
-      "h": "EU Council clears signing of India–EU free trade deal",
-      "s": "The approval comes ahead of Prime Minister Modi's visit."
+      "h": "EU member states clear signing of India–EU trade deal",
+      "s": "EU governments gave the green light to sign the free trade agreement with India, which could save European exporters an estimated €4 billion a year."
      },
-     "src": "PW Live",
-     "url": "https://www.pw.live/school-prep/exams/school-assembly-news-headlines-today",
+     "src": "Euronews",
+     "te": {
+      "h": "భారత్–ఈయూ వాణిజ్య ఒప్పందంపై సంతకానికి ఈయూ దేశాల ఆమోదం",
+      "s": "భారత్‌తో స్వేచ్ఛా వాణిజ్య ఒప్పందంపై సంతకం చేసేందుకు ఈయూ సభ్య దేశాలు పచ్చజెండా ఊపాయి; దీంతో యూరోపియన్ ఎగుమతిదారులకు ఏటా సుమారు €4 బిలియన్లు ఆదా కావచ్చని అంచనా."
+     },
+     "url": "https://www.euronews.com/video/2026/12/10/eu-india-trade-deal-member-states-give-green-light-to-signature",
      "when": "Dec 10",
      "img": {
       "url": "https://images.unsplash.com/photo-1608817576203-3c27ed168bd2?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
@@ -94,71 +94,71 @@
      }
     },
     {
-     "te": {
-      "h": "భారత్‌తో £500 మిలియన్ల వ్యాపార ఒప్పందాలు: UK",
-      "s": "UK ప్రకటించిన ఈ ఒప్పందాలతో సుమారు 2,600 ఉద్యోగాలు రావచ్చని అంచనా."
-     },
      "en": {
-      "h": "UK announces £500 million in business deals with India",
-      "s": "The agreements are expected to create about 2,600 jobs."
+      "h": "Deputy NSA Pavan Kapoor named next Foreign Secretary",
+      "s": "Kapoor takes charge on December 30 and will serve until July 2028, the government announced."
      },
-     "src": "PW Live",
-     "url": "https://www.pw.live/school-prep/exams/school-assembly-news-headlines-today",
+     "src": "The Hindu",
+     "te": {
+      "h": "తదుపరి విదేశాంగ కార్యదర్శిగా డిప్యూటీ ఎన్‌ఎస్‌ఏ పవన్ కపూర్",
+      "s": "పవన్ కపూర్ డిసెంబర్ 30న బాధ్యతలు స్వీకరించి, 2028 జూలై వరకు పదవిలో కొనసాగుతారని ప్రభుత్వం ప్రకటించింది."
+     },
+     "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-10-2026/article71797399.ece",
      "when": "Dec 10"
     },
     {
-     "te": {
-      "h": "పశ్చిమ బెంగాల్ పేరు 'పశ్చింబంగ'గా మార్చాలని తీర్మానం",
-      "s": "అన్ని భాషల్లో రాష్ట్రం పేరును పశ్చింబంగగా మార్చాలని ప్రతిపాదిస్తూ అసెంబ్లీ తీర్మానం ఆమోదించింది."
-     },
      "en": {
-      "h": "West Bengal Assembly backs renaming state 'Paschimbanga'",
-      "s": "The resolution proposes the new name in all languages."
+      "h": "Odisha weighs death penalty after 38 die from illicit liquor",
+      "s": "Following the deaths in Baleshwar district, the state is considering amending excise laws to allow capital punishment for making or selling spurious liquor."
      },
-     "src": "PW Live",
-     "url": "https://www.pw.live/school-prep/exams/school-assembly-news-headlines-today",
+     "src": "The Hindu",
+     "te": {
+      "h": "కల్తీ మద్యానికి 38 మంది బలి; మరణశిక్షపై ఒడిశా యోచన",
+      "s": "బాలేశ్వర్ జిల్లాలో కల్తీ మద్యం మరణాల నేపథ్యంలో, నకిలీ మద్యం తయారీ, విక్రయాలకు మరణశిక్ష విధించేలా ఎక్సైజ్ చట్టాల సవరణను ఒడిశా ప్రభుత్వం పరిశీలిస్తోంది."
+     },
+     "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-10-2026/article71797399.ece",
      "when": "Dec 10"
     },
     {
-     "te": {
-      "h": "నావిగేషన్ స్వేచ్ఛపై UN బృందంలో భారత్ కోర్ సభ్యదేశం",
-      "s": "సముద్ర నావిగేషన్ స్వేచ్ఛపై ఐక్యరాజ్యసమితి బృందంలో భారత్ ప్రధాన సభ్యదేశంగా చేరింది."
-     },
      "en": {
-      "h": "India joins UN group on navigation freedoms as core member",
-      "s": "India has become a core member of the UN group focused on freedom of navigation."
+      "h": "Telangana health department put on high alert for Nipah",
+      "s": "Chief Minister A. Revanth Reddy directed officials to stay vigilant and prepared against the Nipah virus."
      },
-     "src": "AffairsCloud",
-     "url": "https://affairscloud.com/current-affairs-10-december-2026/",
-     "when": "Dec 10"
+     "src": "The Hindu",
+     "te": {
+      "h": "నిపా వైరస్‌పై తెలంగాణ ఆరోగ్య శాఖ అప్రమత్తం",
+      "s": "నిపా వైరస్ పట్ల అప్రమత్తంగా, సన్నద్ధంగా ఉండాలని ముఖ్యమంత్రి ఎ. రేవంత్ రెడ్డి ఆరోగ్య శాఖ అధికారులను ఆదేశించారు."
+     },
+     "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-10-2026/article71797399.ece",
+     "when": "Dec 9"
     },
     {
-     "te": {
-      "h": "ఐదో తరం యుద్ధ విమాన ప్రాజెక్ట్‌లో భారత్ ఫోర్జ్ ముందంజ",
-      "s": "భారత్ ఫోర్జ్ నేతృత్వంలోని కన్సార్టియం దేశ ఐదో తరం ఫైటర్ జెట్ ప్రాజెక్ట్‌కు ముందువరుసలో ఉంది."
-     },
      "en": {
-      "h": "Bharat Forge-led consortium leads race for 5th-gen fighter jet",
-      "s": "The consortium has emerged as frontrunner for India's fifth-generation fighter project."
+      "h": "Cabinet backs jail terms for supplying banned drugs to athletes",
+      "s": "Amendments to the National Anti-Doping Act approved by the Union Cabinet allow up to five years in prison and fines up to ₹2 lakh for suppliers."
      },
-     "src": "AffairsCloud",
-     "url": "https://affairscloud.com/current-affairs-10-december-2026/",
-     "when": "Dec 10"
+     "src": "Indian Opinion",
+     "te": {
+      "h": "క్రీడాకారులకు నిషేధిత పదార్థాలు సరఫరా చేస్తే జైలు; కేబినెట్ ఆమోదం",
+      "s": "జాతీయ డోపింగ్ నిరోధక చట్ట సవరణలకు కేంద్ర కేబినెట్ ఆమోదం తెలిపింది; సరఫరాదారులకు ఐదేళ్ల వరకు జైలు, ₹2 లక్షల వరకు జరిమానా విధించవచ్చు."
+     },
+     "url": "https://indianopinion.org/cabinet-approves-jail-terms-for-anti-doping-suppliers/",
+     "when": "Dec 9"
     }
    ]
   },
   "tech": {
    "items": [
     {
-     "te": {
-      "h": "Nvidia CEO జీతం $1కి తగ్గింపు; కంపెనీపై దర్యాప్తులు",
-      "s": "జెన్సన్ హువాంగ్ జీతం FY2028 వరకు ఏడాదికి $1. ఆలస్యంగా దాఖలైన 10-Qలో SEC, DOJ, Commerce దర్యాప్తులను Nvidia వెల్లడించింది."
-     },
      "en": {
       "h": "Nvidia cuts Huang's salary to $1 as probes widen",
       "s": "Jensen Huang will earn $1 a year through fiscal 2028; Nvidia's delayed 10-Q disclosed SEC, DOJ and Commerce investigations."
      },
      "src": "Daily AI Report",
+     "te": {
+      "h": "Nvidia CEO జీతం $1కి తగ్గింపు; కంపెనీపై దర్యాప్తులు",
+      "s": "జెన్సన్ హువాంగ్ జీతం FY2028 వరకు ఏడాదికి $1. ఆలస్యంగా దాఖలైన 10-Qలో SEC, DOJ, Commerce దర్యాప్తులను Nvidia వెల్లడించింది."
+     },
      "url": "https://dailyai.report/archive/2026-12-10",
      "when": "Dec 10",
      "img": {
@@ -167,71 +167,71 @@
      }
     },
     {
-     "te": {
-      "h": "Broadcom AI చిప్ ఆదాయం 245% జంప్",
-      "s": "Q4లో AI చిప్ ఆదాయం $22.3 బిలియన్లకు చేరింది; తదుపరి త్రైమాసికానికి $26 బిలియన్లు అంచనా."
-     },
      "en": {
-      "h": "Broadcom AI chip revenue jumps 245%",
-      "s": "AI semiconductor revenue hit $22.3 billion in Q4, with $26 billion forecast for the next quarter."
+      "h": "Google launches Gemini Minis, small AI helpers for work",
+      "s": "Personal Minis take on recurring tasks within permissions users grant, while team Minis that work with several colleagues start in preview."
      },
-     "src": "Daily AI Report",
-     "url": "https://dailyai.report/archive/2026-12-10",
-     "when": "Dec 10"
-    },
-    {
+     "src": "TechCrunch",
      "te": {
-      "h": "Google వ్యాపార Gemini ఏజెంట్ ప్రపంచవ్యాప్తంగా",
-      "s": "Gmail, Docs, Chat, Calendarలో Gemini ఏజెంట్, చిన్న ప్రత్యేక 'మినీ' ఏజెంట్లను Google అందుబాటులోకి తెచ్చింది."
+      "h": "పనుల కోసం 'జెమిని మినీస్' ఏఐ సహాయకులను ప్రారంభించిన గూగుల్",
+      "s": "వ్యక్తిగత మినీలు వినియోగదారు ఇచ్చిన అనుమతుల పరిధిలో పునరావృత పనులు చేస్తాయి; పలువురు ఉద్యోగులతో కలిసి పనిచేసే టీమ్ మినీలు ముందుగా ప్రివ్యూలో వస్తున్నాయి."
      },
-     "en": {
-      "h": "Google rolls out Gemini business agent worldwide",
-      "s": "Workspace now puts the agent and task-specific minis inside Gmail, Docs, Chat and Calendar."
-     },
-     "src": "AGI Hunt",
-     "url": "https://agihunt.info/en/daily/2026-12-10",
-     "when": "Dec 10"
-    },
-    {
-     "te": {
-      "h": "AI భద్రతా చట్టాలు అత్యవసరం: మైక్రోసాఫ్ట్",
-      "s": "2027 మధ్య నాటికి బైండింగ్ AI భద్రతా చట్టాలు తేవాలని మైక్రోసాఫ్ట్ ప్రెసిడెంట్ బ్రాడ్ స్మిత్ పిలుపునిచ్చారు."
-     },
-     "en": {
-      "h": "Microsoft's Brad Smith calls for binding AI safety laws",
-      "s": "He urged US lawmakers to pass binding safety laws by mid-2027."
-     },
-     "src": "Kill The AI",
-     "url": "https://killtheai.com/news/top-10-ai-news-today-december-9-2026/",
+     "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
      "when": "Dec 9"
     },
     {
-     "te": {
-      "h": "ఇంటర్నెట్ ఎన్‌క్రిప్షన్‌లో లోపాలు గుర్తించిన AI",
-      "s": "మోడల్ పరీక్షల్లో కొన్ని క్రిప్టోగ్రఫీ బలహీనతలను కనుగొన్నామని OpenAI, Anthropic తెలిపాయి; అప్‌గ్రేడ్‌లు వేగవంతం చేస్తున్నారు."
-     },
      "en": {
-      "h": "AI models found weaknesses in internet cryptography",
-      "s": "OpenAI and Anthropic said testing surfaced cryptographic weaknesses, prompting faster upgrades."
+      "h": "AI search startup Exa raises $500M at $7B valuation",
+      "s": "The round triples Exa's value in seven months; it builds search tools that let AI agents pull data such as financial filings and flight updates."
      },
-     "src": "Arrow AI",
-     "url": "https://arrow-ai.us/blog/ai-news-december-2026/",
-     "when": "Dec 5"
+     "src": "TechCrunch",
+     "te": {
+      "h": "ఏఐ సెర్చ్ స్టార్టప్ ఎక్సాకు $500 మిలియన్లు; విలువ $7 బిలియన్",
+      "s": "ఏడు నెలల్లోనే ఎక్సా విలువ మూడు రెట్లు పెరిగింది; ఆర్థిక పత్రాలు, విమాన సమాచారం వంటి డేటాను ఏఐ ఏజెంట్లు వెతకడానికి ఇది సెర్చ్ సాంకేతికతను రూపొందిస్తోంది."
+     },
+     "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+     "when": "Dec 9"
+    },
+    {
+     "en": {
+      "h": "Mazda and OpenAI test AI-assisted car part design",
+      "s": "Using OpenAI tools to reshape designs and run simulations, one reworked bumper part absorbed nearly twice the energy in tests; results remain experimental."
+     },
+     "src": "OpenAI",
+     "te": {
+      "h": "ఏఐ సాయంతో కారు విడిభాగాల డిజైన్‌పై మాజ్డా–ఓపెన్‌ఏఐ ప్రయోగం",
+      "s": "ఓపెన్‌ఏఐ సాధనాలతో డిజైన్లను మార్చి సిమ్యులేషన్లు నడపగా, ఒక బంపర్ భాగం దాదాపు రెట్టింపు శక్తిని గ్రహించింది; ఫలితాలు ఇంకా ప్రయోగ దశలోనే ఉన్నాయి."
+     },
+     "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+     "when": "Dec 10"
+    },
+    {
+     "en": {
+      "h": "Open AI model boosts doctors' accuracy on rare diseases",
+      "s": "In a randomized trial published in Nature Medicine, physicians using the RaDaR model were 21.4 points more accurate than those using web search alone."
+     },
+     "src": "Nature Medicine",
+     "te": {
+      "h": "అరుదైన వ్యాధుల నిర్ధారణలో వైద్యులకు తోడ్పడుతున్న ఓపెన్ ఏఐ మోడల్",
+      "s": "నేచర్ మెడిసిన్‌లో ప్రచురితమైన రాండమైజ్డ్ ట్రయల్‌లో, RaDaR మోడల్ వాడిన వైద్యులు కేవలం ఇంటర్నెట్ సెర్చ్‌పై ఆధారపడిన వారికంటే 21.4 శాతం పాయింట్లు ఎక్కువ కచ్చితత్వం చూపారు."
+     },
+     "url": "https://www.nature.com/articles/s41591-026-04765-0",
+     "when": "Dec 10"
     }
    ]
   },
   "business": {
    "items": [
     {
-     "te": {
-      "h": "Fed వడ్డీ పెంపుతో సెన్సెక్స్ 673 పాయింట్లు పతనం",
-      "s": "సెన్సెక్స్ 83,839.77 వద్ద, నిఫ్టీ 25,719.45 వద్ద ముగిశాయి. అమెరికా ఫెడ్ రేటు పెంపు, 2027పై కఠిన సంకేతాలతో అమ్మకాలు పెరిగాయి."
-     },
      "en": {
       "h": "Sensex sheds 673 points after hawkish Fed hike",
       "s": "Sensex closed at 83,839.77 and Nifty at 25,719.45 as the US Fed raised rates and signalled a hawkish 2027."
      },
      "src": "HDFC Sky",
+     "te": {
+      "h": "Fed వడ్డీ పెంపుతో సెన్సెక్స్ 673 పాయింట్లు పతనం",
+      "s": "సెన్సెక్స్ 83,839.77 వద్ద, నిఫ్టీ 25,719.45 వద్ద ముగిశాయి. అమెరికా ఫెడ్ రేటు పెంపు, 2027పై కఠిన సంకేతాలతో అమ్మకాలు పెరిగాయి."
+     },
      "url": "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets",
      "when": "Dec 10",
      "img": {
@@ -240,84 +240,84 @@
      }
     },
     {
-     "te": {
-      "h": "అన్ని రంగాల సూచీలు నష్టాల్లో; IT అత్యధిక ఒత్తిడి",
-      "s": "నిఫ్టీ IT 1.85%, మెటల్ 1.62% తగ్గాయి. నాలుగు రోజుల లాభాలకు బ్రేక్ పడింది."
-     },
      "en": {
       "h": "Every sector ends lower; IT leads losses",
       "s": "Nifty IT fell 1.85% and Metal 1.62%, snapping a four-day winning streak."
      },
      "src": "The Library",
+     "te": {
+      "h": "అన్ని రంగాల సూచీలు నష్టాల్లో; IT అత్యధిక ఒత్తిడి",
+      "s": "నిఫ్టీ IT 1.85%, మెటల్ 1.62% తగ్గాయి. నాలుగు రోజుల లాభాలకు బ్రేక్ పడింది."
+     },
      "url": "https://thelibraryestate.com/india-markets-closing-report-sensex-and-nifty-snap-four-day-gain-as-it-and-reliance-drag-after-hawkish-fed-hike-dec-10-2026/",
      "when": "Dec 10"
     },
     {
-     "te": {
-      "h": "బంగారం 10 గ్రాములు ₹1,29,157",
-      "s": "IBJA రేట్ల ప్రకారం వెండి కిలో ₹1,57,405."
-     },
      "en": {
       "h": "Gold at ₹1,29,157 per 10g",
       "s": "Silver stood at ₹1,57,405 per kg, per IBJA rates."
      },
      "src": "Paisa Kaudi",
+     "te": {
+      "h": "బంగారం 10 గ్రాములు ₹1,29,157",
+      "s": "IBJA రేట్ల ప్రకారం వెండి కిలో ₹1,57,405."
+     },
      "url": "https://paisakaudi.com/market-today-10-december-2026/",
      "when": "Dec 10"
     },
     {
-     "te": {
-      "h": "Broadcom ఆదాయం దాదాపు రెట్టింపు; $20B బైబ్యాక్",
-      "s": "మొత్తం ఆదాయం $35.4 బిలియన్లకు చేరింది; $20 బిలియన్ల షేర్ బైబ్యాక్‌కు బోర్డు ఆమోదం."
-     },
      "en": {
       "h": "Broadcom revenue nearly doubles; $20B buyback",
       "s": "Total revenue reached $35.4 billion and the board authorised $20 billion in buybacks."
      },
      "src": "Daily AI Report",
+     "te": {
+      "h": "Broadcom ఆదాయం దాదాపు రెట్టింపు; $20B బైబ్యాక్",
+      "s": "మొత్తం ఆదాయం $35.4 బిలియన్లకు చేరింది; $20 బిలియన్ల షేర్ బైబ్యాక్‌కు బోర్డు ఆమోదం."
+     },
      "url": "https://dailyai.report/archive/2026-12-10",
      "when": "Dec 10"
     },
     {
-     "te": {
-      "h": "Nvidia ఆలస్య ఫైలింగ్‌లో కొత్త రిస్క్‌లు",
-      "s": "ప్రభుత్వ దర్యాప్తులు, షేర్‌హోల్డర్ వ్యాజ్యాలు, ఎగుమతి నియంత్రణ జరిమానాల అవకాశాన్ని Nvidia వెల్లడించింది."
-     },
      "en": {
       "h": "Nvidia flags new risks in delayed filing",
       "s": "Government probes, shareholder lawsuits and possible export-control penalties were disclosed."
      },
      "src": "Ynet News",
+     "te": {
+      "h": "Nvidia ఆలస్య ఫైలింగ్‌లో కొత్త రిస్క్‌లు",
+      "s": "ప్రభుత్వ దర్యాప్తులు, షేర్‌హోల్డర్ వ్యాజ్యాలు, ఎగుమతి నియంత్రణ జరిమానాల అవకాశాన్ని Nvidia వెల్లడించింది."
+     },
      "url": "https://www.ynetnews.com/business/article/bj7bbsve7g",
      "when": "Dec 10"
     }
    ],
    "ticker": [
     {
+     "chg": -672.68,
+     "chgText": "672.68 (0.80%)",
      "name": {
-      "te": {
-       "h": "సెన్సెక్స్"
-      },
       "en": {
        "h": "Sensex"
+      },
+      "te": {
+       "h": "సెన్సెక్స్"
       }
      },
-     "value": "83,839.77",
-     "chg": -672.68,
-     "chgText": "672.68 (0.80%)"
+     "value": "83,839.77"
     },
     {
+     "chg": -243.9,
+     "chgText": "243.90 (0.94%)",
      "name": {
-      "te": {
-       "h": "నిఫ్టీ 50"
-      },
       "en": {
        "h": "Nifty 50"
+      },
+      "te": {
+       "h": "నిఫ్టీ 50"
       }
      },
-     "value": "25,719.45",
-     "chg": -243.9,
-     "chgText": "243.90 (0.94%)"
+     "value": "25,719.45"
     }
    ]
   }
