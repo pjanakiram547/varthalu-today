@@ -42,6 +42,12 @@ nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 nav button{all:unset;cursor:pointer;white-space:nowrap;padding:12px 12px 10px;font-weight:600;font-size:15px;border-bottom:3px solid transparent;color:var(--mut)}
 nav button[aria-pressed=true]{color:var(--ink);border-color:var(--red)}
 body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.live{border-bottom:1px solid var(--rule);padding-block:10px 4px}
+.live-h{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--red)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--red);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}@media(prefers-reduced-motion:reduce){.dot{animation:none}}
+.live .tradingview-widget-container{min-height:72px;overflow:hidden}
+.live-n{margin:2px 0 6px;font-size:12px;color:var(--mut)}
 .status{display:flex;flex-wrap:wrap;gap:6px 18px;padding-block:12px;color:var(--mut);font-size:13px;border-bottom:1px solid var(--rule)}
 .status b{color:var(--ink);font-weight:600}
 section{padding-block:28px;border-bottom:1px solid var(--rule)}
@@ -83,6 +89,14 @@ footer{padding-block:24px 40px;color:var(--mut);font-size:13px}
 </div></header>
 <nav><div class="wrap" id="tabs"></div></nav>
 <div class="wrap">
+  <div class="live" aria-label="Live market prices">
+    <div class="live-h"><span class="dot"></span><span id="live-l">Live markets</span></div>
+    <div class="tradingview-widget-container"><div class="tradingview-widget-container__widget"></div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-tickers.js" async>
+    {"symbols":[{"proName":"BSE:SENSEX","title":"Sensex"},{"proName":"NSE:NIFTY","title":"Nifty 50"},{"proName":"NSE:BANKNIFTY","title":"Bank Nifty"},{"proName":"FX_IDC:USDINR","title":"USD/INR"}],"isTransparent":true,"showSymbolLogo":false,"colorTheme":"light","locale":"en"}
+    </script></div>
+    <p class="live-n" id="live-n">Prices update live during market hours (Mon–Fri, 9:15 AM–3:30 PM IST); exchange data may be slightly delayed.</p>
+  </div>
   <div class="status" id="status"><span id="st-load">Loading…</span></div>
   <main id="main"><p class="empty" id="loading">వార్తలు లోడ్ అవుతున్నాయి… / Loading news…</p></main>
   <footer id="foot"></footer>
@@ -112,7 +126,7 @@ function block(s){const d=data[s.k];const items=Array.isArray(d?.items)?d.items:
  return `<section id="${s.k}"><h2>${esc(s[lang])}</h2>${s.k==='business'?ticker(d):''}<div class="grid"><article class="lead">${fig(lead.img)}<h3>${esc(L.h)}</h3><p>${esc(L.s)}</p>${meta1(lead)}</article><ol>${rest.map(it=>{const x=pick(it);const t=thumb(it.img);return `<li class="${t?'hp':''}">${t}<div><h4>${esc(x.h)}</h4><p>${esc(x.s)}</p>${meta1(it)}</div></li>`}).join('')}</ol></div></section>`}
 function render(){
  document.documentElement.lang=lang;const t=T[lang];
- document.getElementById('mast').textContent=t.mast;document.getElementById('tag').textContent=t.tag;
+ document.getElementById('mast').textContent=t.mast;document.getElementById('tag').textContent=t.tag;document.getElementById('live-l').textContent=lang==='te'?'లైవ్ మార్కెట్లు':'Live markets';document.getElementById('live-n').textContent=lang==='te'?'మార్కెట్ సమయంలో (సోమ–శుక్ర, ఉ. 9:15–మ. 3:30) ధరలు లైవ్‌గా మారుతాయి; ఎక్స్ఛేంజ్ డేటా కొద్దిగా ఆలస్యంగా ఉండవచ్చు.':'Prices update live during market hours (Mon–Fri, 9:15 AM–3:30 PM IST); exchange data may be slightly delayed.';
  document.getElementById('l-te').setAttribute('aria-pressed',lang==='te');document.getElementById('l-en').setAttribute('aria-pressed',lang==='en');
  document.getElementById('tabs').innerHTML=[{k:'all',te:t.all,en:t.all},...SECS].map(s=>`<button data-k="${s.k}" aria-pressed="${sec===s.k}">${esc(s[lang])}</button>`).join('');
  const st=document.getElementById('status');
