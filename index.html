@@ -130,7 +130,7 @@ document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.cl
 render();
 const timer=setTimeout(()=>{if(meta===null&&!Object.keys(data).length){failed=true;render()}},15000);
 fetch('news.json?t='+Date.now()).then(r=>r.json()).then(j=>{clearTimeout(timer);data=j.sections||{};meta={updatedAt:j.updatedAt};render()}).catch(()=>{clearTimeout(timer);failed=true;render()});
-if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})}
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=2',{updateViaCache:'none'}).catch(()=>{})}
 }
 </script>
 
