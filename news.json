@@ -5,6 +5,23 @@
    "items": [
     {
      "te": {
+      "h": "నేపాల్ వరదలు: సుమారు 4,000 మంది మృతులుగా ప్రకటన",
+      "s": "గల్లంతైన దాదాపు 4,000 మందిని మరణించినట్లు ప్రకటించారు. వీరిలో కైలాస పర్వత యాత్రకు వెళ్లిన సుమారు 70 మంది అమెరికన్లు ఉన్నారు."
+     },
+     "en": {
+      "h": "Nearly 4,000 missing in Nepal floods declared dead",
+      "s": "About 70 Americans, many on a pilgrimage to Mount Kailash, are among those declared dead."
+     },
+     "src": "Washington Post",
+     "url": "https://www.washingtonpost.com/world/",
+     "when": "Dec 7",
+     "img": {
+      "url": "https://images.unsplash.com/photo-1657069342866-2d11c2509b02?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
+      "credit": "Wes Warren / Unsplash"
+     }
+    },
+    {
+     "te": {
       "h": "కొలంబియా అధ్యక్షుడిపై డ్రోన్ దాడి యత్నం",
       "s": "పాస్టో నగరంలో డ్రోన్ పడి పేలుడు సంభవించింది, ఒకరు మృతి చెందారు. సాయుధ ముఠాలపై ప్రభుత్వ చర్యలకు ప్రతీకారంగా ఈ దాడి జరిగిందని అధ్యక్షుడు అబెలార్డో డె లా ఎస్ప్రియెల్లా అన్నారు."
      },
@@ -28,19 +45,6 @@
      "src": "US News",
      "url": "https://www.usnews.com/news/world",
      "when": "Dec 9"
-    },
-    {
-     "te": {
-      "h": "నేపాల్ వరదలు: సుమారు 4,000 మంది మృతులుగా ప్రకటన",
-      "s": "గల్లంతైన దాదాపు 4,000 మందిని మరణించినట్లు ప్రకటించారు. వీరిలో కైలాస పర్వత యాత్రకు వెళ్లిన సుమారు 70 మంది అమెరికన్లు ఉన్నారు."
-     },
-     "en": {
-      "h": "Nearly 4,000 missing in Nepal floods declared dead",
-      "s": "About 70 Americans, many on a pilgrimage to Mount Kailash, are among those declared dead."
-     },
-     "src": "Washington Post",
-     "url": "https://www.washingtonpost.com/world/",
-     "when": "Dec 7"
     },
     {
      "te": {
@@ -83,7 +87,11 @@
      },
      "src": "PW Live",
      "url": "https://www.pw.live/school-prep/exams/school-assembly-news-headlines-today",
-     "when": "Dec 10"
+     "when": "Dec 10",
+     "img": {
+      "url": "https://images.unsplash.com/photo-1608817576203-3c27ed168bd2?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
+      "credit": "Christian Lue / Unsplash"
+     }
     },
     {
      "te": {
@@ -152,7 +160,11 @@
      },
      "src": "Daily AI Report",
      "url": "https://dailyai.report/archive/2026-12-10",
-     "when": "Dec 10"
+     "when": "Dec 10",
+     "img": {
+      "url": "https://images.unsplash.com/photo-1494083306499-e22e4a457632?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
+      "credit": "Brian Kostiuk / Unsplash"
+     }
     },
     {
      "te": {
@@ -221,7 +233,11 @@
      },
      "src": "HDFC Sky",
      "url": "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets",
-     "when": "Dec 10"
+     "when": "Dec 10",
+     "img": {
+      "url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
+      "credit": "Maxim Hopman / Unsplash"
+     }
     },
     {
      "te": {
