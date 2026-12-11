@@ -1,92 +1,92 @@
 {
- "updatedAt": 1796927878938,
+ "updatedAt": 1796949337186,
  "sections": {
   "world": {
    "items": [
     {
      "en": {
-      "h": "Israel's Knesset weighs Eisenkot government that could unseat Netanyahu",
-      "s": "Lawmakers debated a confidence vote on a broad coalition led by ex-army chief Gadi Eisenkot after Netanyahu's bloc fell to 53 of 120 seats in October's election."
+      "h": "Eisenkot sworn in as Israel's PM, ending Netanyahu's tenure",
+      "s": "Former army chief Gadi Eisenkot won a 58-50 Knesset confidence vote and took office as prime minister, leading a minority government backed from outside by Arab lawmakers."
      },
-     "src": "Euronews",
-     "te": {
-      "h": "నెతన్యాహును గద్దె దించగల ఐసెన్‌కోట్ ప్రభుత్వంపై ఇజ్రాయెల్ పార్లమెంట్ ఓటింగ్",
-      "s": "అక్టోబర్ ఎన్నికల్లో నెతన్యాహు కూటమి 120లో 53 సీట్లకే పరిమితమైన నేపథ్యంలో, మాజీ సైన్యాధిపతి గాడి ఐసెన్‌కోట్ నేతృత్వంలోని విస్తృత కూటమి ప్రభుత్వంపై విశ్వాస పరీక్షను నెస్సెట్ చర్చించింది."
-     },
-     "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
-     "when": "Dec 10",
      "img": {
-      "url": "https://images.unsplash.com/photo-1785075882941-ebb442d5d457?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Stock Birken / Unsplash"
-     }
+      "credit": "Stock Birken / Unsplash",
+      "url": "https://images.unsplash.com/photo-1785075882941-ebb442d5d457?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Al Jazeera",
+     "te": {
+      "h": "నెతన్యాహు స్థానంలో ఇజ్రాయెల్ ప్రధానిగా ఐసెన్‌కోట్ ప్రమాణం",
+      "s": "నెస్సెట్‌లో 58-50 ఓట్లతో విశ్వాస పరీక్ష నెగ్గిన మాజీ సైన్యాధిపతి గాడి ఐసెన్‌కోట్ ఇజ్రాయెల్ కొత్త ప్రధానిగా బాధ్యతలు చేపట్టారు. దీంతో నెతన్యాహు పాలనకు తెరపడింది."
+     },
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+     "when": "Dec 10"
     },
     {
      "en": {
-      "h": "Saudi-led coalition strikes Yemen after Houthi attack on Riyadh tower",
-      "s": "Houthi media reported coalition strikes on Sanaa, Hodeidah, Taiz and Dhamar, a day after a Houthi strike on a Riyadh skyscraper injured 13 people."
+      "h": "Navi Pillay accepts Nobel Peace Prize in Oslo",
+      "s": "The 85-year-old former UN human rights chief used her acceptance speech to criticise US sanctions and Russian convictions targeting the International Criminal Court."
      },
-     "src": "Euronews",
-     "te": {
-      "h": "రియాద్ టవర్‌పై హూతీ దాడి తర్వాత యెమెన్‌పై సౌదీ కూటమి వైమానిక దాడులు",
-      "s": "రియాద్‌లోని ఆకాశహర్మ్యంపై హూతీ దాడిలో 13 మంది గాయపడిన మరుసటి రోజే సనా, హొదైదా, తాయిజ్, ధమార్ ప్రాంతాలపై సౌదీ కూటమి దాడులు చేసినట్లు హూతీ మీడియా తెలిపింది."
-     },
-     "url": "https://www.euronews.com/video/2026/12/10/saudi-led-coalition-launched-widespread-strikes-on-yemen",
-     "when": "Dec 10",
      "img": {
-      "url": "https://images.unsplash.com/photo-1766303210004-1a383983b2b9?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Thomas Foertsch / Unsplash"
-     }
+      "credit": "Eirik Skarstein / Unsplash",
+      "url": "https://images.unsplash.com/photo-1631267358338-5a3cc966aa8c?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "PBS NewsHour",
+     "te": {
+      "h": "నోబెల్ శాంతి బహుమతి అందుకున్న నవి పిళ్లై",
+      "s": "ఓస్లోలో జరిగిన కార్యక్రమంలో ఐరాస మాజీ మానవ హక్కుల అధిపతి నవి పిళ్లై నోబెల్ శాంతి బహుమతి స్వీకరించారు. అంతర్జాతీయ నేర న్యాయస్థానంపై అమెరికా, రష్యాల దాడులను ఆమె తన ప్రసంగంలో విమర్శించారు."
+     },
+     "url": "https://www.pbs.org/newshour/world/nobel-peace-prize-winner-navi-pillay-condemns-u-s-and-russian-attacks-on-the-icc",
+     "when": "Dec 10"
     },
     {
      "en": {
-      "h": "EU summit on next budget cancelled amid Spain's political transition",
-      "s": "European Council President António Costa called off the budget summit because caretaker Spanish PM Pedro Sánchez cannot take key decisions; talks are expected to move to January."
+      "h": "US shutdown all but averted as Senate takes up House stopgap",
+      "s": "Majority Leader John Thune said the Senate will move the House-passed short-term funding bill, likely finishing Friday, after his broader package stalled."
      },
-     "src": "Euronews",
-     "te": {
-      "h": "స్పెయిన్ రాజకీయ మార్పుల కారణంగా ఈయూ బడ్జెట్ సదస్సు రద్దు",
-      "s": "ఆపద్ధర్మ ప్రధాని పెడ్రో శాంచెజ్ కీలక నిర్ణయాలు తీసుకోలేని పరిస్థితిలో ఉండటంతో, యూరోపియన్ కౌన్సిల్ అధ్యక్షుడు ఆంటోనియో కోస్టా బడ్జెట్ సదస్సును రద్దు చేశారు; చర్చలు జనవరికి వాయిదా పడే అవకాశం ఉంది."
-     },
-     "url": "https://www.euronews.com/video/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay",
-     "when": "Dec 10",
      "img": {
-      "url": "https://images.unsplash.com/photo-1594810205183-18a8b0ce6c13?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Guillaume Périgois / Unsplash"
-     }
+      "credit": "Sebastian Schuster / Unsplash",
+      "url": "https://images.unsplash.com/photo-1775521037295-86f750e113dd?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "ABC News",
+     "te": {
+      "h": "అమెరికా ప్రభుత్వ షట్‌డౌన్ దాదాపు తప్పినట్లే",
+      "s": "సభ ఆమోదించిన తాత్కాలిక నిధుల బిల్లును సెనేట్ శుక్రవారం ఆమోదించే అవకాశం ఉందని మెజారిటీ నేత జాన్ థూన్ సంకేతాలిచ్చారు. నిధుల గడువు శుక్రవారంతో ముగుస్తుంది."
+     },
+     "url": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147",
+     "when": "Dec 10"
     },
     {
      "en": {
-      "h": "EU strikes deal to create a digital euro",
-      "s": "EU negotiators agreed on a framework for a digital version of the euro, which the bloc hopes will cut its reliance on US payment networks."
+      "h": "North Korea fires ballistic missiles for a second straight day",
+      "s": "South Korea's military said several short-range missiles flew toward the East Sea; Seoul held an emergency security meeting and urged Pyongyang to stop."
      },
-     "src": "Euronews",
-     "te": {
-      "h": "డిజిటల్ యూరో రూపకల్పనకు ఈయూ ఒప్పందం",
-      "s": "యూరో కరెన్సీకి డిజిటల్ రూపం తీసుకురావడానికి ఈయూ ఒప్పందానికి వచ్చింది; దీని ద్వారా అమెరికా చెల్లింపు వ్యవస్థలపై ఆధారపడటం తగ్గుతుందని యూరప్ భావిస్తోంది."
-     },
-     "url": "https://www.euronews.com/video/2026/12/10/eu-agrees-on-deal-to-create-a-digital-version-of-the-euro",
-     "when": "Dec 10",
      "img": {
-      "url": "https://images.unsplash.com/photo-1619718082268-5a1b74988497?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Roman Wimmers / Unsplash"
-     }
+      "credit": "Elizabeth Cho / Unsplash",
+      "url": "https://images.unsplash.com/photo-1672862333651-803e82a38167?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Al Jazeera",
+     "te": {
+      "h": "వరుసగా రెండో రోజూ ఉత్తర కొరియా క్షిపణి ప్రయోగాలు",
+      "s": "ప్యాంగ్యాంగ్ ప్రాంతం నుంచి తూర్పు సముద్రం వైపు పలు స్వల్ప శ్రేణి బాలిస్టిక్ క్షిపణులను ప్రయోగించినట్లు దక్షిణ కొరియా సైన్యం తెలిపింది. సియోల్ అత్యవసర భద్రతా సమావేశం నిర్వహించింది."
+     },
+     "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles",
+     "when": "Dec 10"
     },
     {
      "en": {
-      "h": "Germany to buy 400 Patriot missiles worth €2.4 billion",
-      "s": "A budget committee deal clears the purchase for the Bundeswehr, with Ukraine and other NATO partners also set to benefit from the contract."
+      "h": "Ukraine, US and Europe align positions for Russia peace talks",
+      "s": "Kyiv's chief negotiator said allies agreed positions for upcoming rounds, while US Secretary of State Rubio said the war is not close to ending."
      },
-     "src": "Euronews",
-     "te": {
-      "h": "€2.4 బిలియన్ విలువైన 400 పేట్రియాట్ క్షిపణుల కొనుగోలుకు జర్మనీ నిర్ణయం",
-      "s": "బడ్జెట్ కమిటీలో చివరి నిమిషంలో కుదిరిన ఒప్పందంతో జర్మన్ సైన్యం కోసం ఈ కొనుగోలుకు ఆమోదం లభించింది; ఉక్రెయిన్, ఇతర నాటో భాగస్వాములకూ ఇది ఉపయోగపడనుంది."
-     },
-     "url": "https://www.euronews.com/video/2026/12/10/germany-to-buy-400-patriot-missiles-worth-24bn-for-bundeswehr-and-ukraine",
-     "when": "Dec 10",
      "img": {
-      "url": "https://images.unsplash.com/photo-1552035496-08efc7baf40e?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Yannic Kreß / Unsplash"
-     }
+      "credit": "Nadin Nandin / Unsplash",
+      "url": "https://images.unsplash.com/photo-1784317344053-fbe12dc1f59a?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Al Jazeera",
+     "te": {
+      "h": "రష్యాతో శాంతి చర్చలపై ఉక్రెయిన్, అమెరికా, యూరప్ సమాలోచనలు",
+      "s": "తదుపరి చర్చల విడతలకు ఉమ్మడి వైఖరిపై అంగీకారం కుదిరిందని ఉక్రెయిన్ ప్రధాన సంధానకర్త తెలిపారు. అయితే యుద్ధం ముగింపు దశలో లేదని అమెరికా విదేశాంగ మంత్రి రూబియో అన్నారు."
+     },
+     "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+     "when": "Dec 10"
     }
    ]
   },
@@ -94,8 +94,63 @@
    "items": [
     {
      "en": {
+      "h": "Modi begins first bilateral Canada visit since 2015",
+      "s": "PM Modi visits Toronto on Dec 11 and Ottawa on Dec 12 for talks with PM Mark Carney on a trade pact, defence, energy and AI cooperation."
+     },
+     "img": {
+      "credit": "Jonathan Lim / Unsplash",
+      "url": "https://images.unsplash.com/photo-1760416284277-d6f1c4dad180?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Prime Minister of Canada",
+     "te": {
+      "h": "ప్రధాని మోదీ కెనడా పర్యటన నేటి నుంచి",
+      "s": "2015 తర్వాత భారత ప్రధాని తొలి ద్వైపాక్షిక కెనడా పర్యటన ఇది. డిసెంబర్ 11న టొరంటో, 12న ఒట్టావాలో పర్యటించి ప్రధాని కార్నీతో వాణిజ్య ఒప్పందం, రక్షణ, ఇంధనం, ఏఐ సహకారంపై చర్చిస్తారు."
+     },
+     "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi",
+     "when": "Dec 11"
+    },
+    {
+     "en": {
+      "h": "India and Czech Republic upgrade ties to Strategic Partnership",
+      "s": "After talks in Prague, Modi and Czech PM Andrej Babiš exchanged pacts on environment, sports, healthcare and nuclear energy research."
+     },
+     "img": {
+      "credit": "Martin Krchnacek / Unsplash",
+      "url": "https://images.unsplash.com/photo-1564511287568-54483b52a35e?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "IANS / Social News XYZ",
+     "te": {
+      "h": "భారత్-చెక్ సంబంధాలు వ్యూహాత్మక భాగస్వామ్య స్థాయికి",
+      "s": "ప్రాగ్‌లో ప్రధాని మోదీ, చెక్ ప్రధాని బాబిష్ చర్చల తర్వాత ఇరు దేశాలు సంబంధాలను పెంచుకున్నాయి. పర్యావరణం, క్రీడలు, ఆరోగ్యం, అణుశక్తి రంగాల్లో ఒప్పందాలు కుదిరాయి."
+     },
+     "url": "https://www.socialnews.xyz/2026/12/10/czech-pm-hails-pm-modis-historic-visit-as-two-nations-elevate-ties-to-strategic-partnership/",
+     "when": "Dec 10"
+    },
+    {
+     "en": {
+      "h": "Cabinet clears ₹8,872-crore Sagarmala 2.0 port scheme",
+      "s": "The 10-year plan aims to add 160 MTPA of port capacity, fund 18 island projects and build five port-linked industrial clusters."
+     },
+     "img": {
+      "credit": "william william / Unsplash",
+      "url": "https://images.unsplash.com/photo-1606185540834-d6e7483ee1a4?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "The Week",
+     "te": {
+      "h": "రూ.8,872 కోట్లతో సాగరమాల 2.0కు కేబినెట్ ఆమోదం",
+      "s": "పదేళ్ల పథకం ద్వారా ఓడరేవుల సామర్థ్యాన్ని 160 మిలియన్ టన్నులు పెంచడం, అండమాన్-లక్షద్వీప్‌లో 18 ప్రాజెక్టులు చేపట్టడం లక్ష్యం."
+     },
+     "url": "https://www.theweek.in/news/maritime/2026/12/09/sagarmala-2-scheme-approved.html",
+     "when": "Dec 9"
+    },
+    {
+     "en": {
       "h": "EU member states clear signing of India–EU trade deal",
       "s": "EU governments gave the green light to sign the free trade agreement with India, which could save European exporters an estimated €4 billion a year."
+     },
+     "img": {
+      "credit": "Christian Lue / Unsplash",
+      "url": "https://images.unsplash.com/photo-1608817576203-3c27ed168bd2?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
      "src": "Euronews",
      "te": {
@@ -103,16 +158,16 @@
       "s": "భారత్‌తో స్వేచ్ఛా వాణిజ్య ఒప్పందంపై సంతకం చేసేందుకు ఈయూ సభ్య దేశాలు పచ్చజెండా ఊపాయి; దీంతో యూరోపియన్ ఎగుమతిదారులకు ఏటా సుమారు €4 బిలియన్లు ఆదా కావచ్చని అంచనా."
      },
      "url": "https://www.euronews.com/video/2026/12/10/eu-india-trade-deal-member-states-give-green-light-to-signature",
-     "when": "Dec 10",
-     "img": {
-      "url": "https://images.unsplash.com/photo-1608817576203-3c27ed168bd2?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Christian Lue / Unsplash"
-     }
+     "when": "Dec 10"
     },
     {
      "en": {
       "h": "Deputy NSA Pavan Kapoor named next Foreign Secretary",
       "s": "Kapoor takes charge on December 30 and will serve until July 2028, the government announced."
+     },
+     "img": {
+      "credit": "Laurentiu Morariu / Unsplash",
+      "url": "https://images.unsplash.com/photo-1592639296346-560c37a0f711?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
      "src": "The Hindu",
      "te": {
@@ -120,151 +175,96 @@
       "s": "పవన్ కపూర్ డిసెంబర్ 30న బాధ్యతలు స్వీకరించి, 2028 జూలై వరకు పదవిలో కొనసాగుతారని ప్రభుత్వం ప్రకటించింది."
      },
      "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-10-2026/article71797399.ece",
-     "when": "Dec 10",
-     "img": {
-      "url": "https://images.unsplash.com/photo-1592639296346-560c37a0f711?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Laurentiu Morariu / Unsplash"
-     }
-    },
-    {
-     "en": {
-      "h": "Odisha weighs death penalty after 38 die from illicit liquor",
-      "s": "Following the deaths in Baleshwar district, the state is considering amending excise laws to allow capital punishment for making or selling spurious liquor."
-     },
-     "src": "The Hindu",
-     "te": {
-      "h": "కల్తీ మద్యానికి 38 మంది బలి; మరణశిక్షపై ఒడిశా యోచన",
-      "s": "బాలేశ్వర్ జిల్లాలో కల్తీ మద్యం మరణాల నేపథ్యంలో, నకిలీ మద్యం తయారీ, విక్రయాలకు మరణశిక్ష విధించేలా ఎక్సైజ్ చట్టాల సవరణను ఒడిశా ప్రభుత్వం పరిశీలిస్తోంది."
-     },
-     "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-10-2026/article71797399.ece",
-     "when": "Dec 10",
-     "img": {
-      "url": "https://images.unsplash.com/photo-1676181739859-08330dea8999?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Wesley Tingey / Unsplash"
-     }
-    },
-    {
-     "en": {
-      "h": "Telangana health department put on high alert for Nipah",
-      "s": "Chief Minister A. Revanth Reddy directed officials to stay vigilant and prepared against the Nipah virus."
-     },
-     "src": "The Hindu",
-     "te": {
-      "h": "నిపా వైరస్‌పై తెలంగాణ ఆరోగ్య శాఖ అప్రమత్తం",
-      "s": "నిపా వైరస్ పట్ల అప్రమత్తంగా, సన్నద్ధంగా ఉండాలని ముఖ్యమంత్రి ఎ. రేవంత్ రెడ్డి ఆరోగ్య శాఖ అధికారులను ఆదేశించారు."
-     },
-     "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-10-2026/article71797399.ece",
-     "when": "Dec 9",
-     "img": {
-      "url": "https://images.unsplash.com/photo-1777269749032-d8d458ae594d?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Tasha Kostyuk / Unsplash"
-     }
-    },
-    {
-     "en": {
-      "h": "Cabinet backs jail terms for supplying banned drugs to athletes",
-      "s": "Amendments to the National Anti-Doping Act approved by the Union Cabinet allow up to five years in prison and fines up to ₹2 lakh for suppliers."
-     },
-     "src": "Indian Opinion",
-     "te": {
-      "h": "క్రీడాకారులకు నిషేధిత పదార్థాలు సరఫరా చేస్తే జైలు; కేబినెట్ ఆమోదం",
-      "s": "జాతీయ డోపింగ్ నిరోధక చట్ట సవరణలకు కేంద్ర కేబినెట్ ఆమోదం తెలిపింది; సరఫరాదారులకు ఐదేళ్ల వరకు జైలు, ₹2 లక్షల వరకు జరిమానా విధించవచ్చు."
-     },
-     "url": "https://indianopinion.org/cabinet-approves-jail-terms-for-anti-doping-suppliers/",
-     "when": "Dec 9",
-     "img": {
-      "url": "https://images.unsplash.com/photo-1763639700615-225fe7fdffff?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Jakub Klucký / Unsplash"
-     }
+     "when": "Dec 10"
     }
    ]
   },
   "local": {
    "items": [
     {
-     "te": {
-      "h": "తెలంగాణకు ₹9.70 లక్షల కోట్ల పెట్టుబడి ఒప్పందాలు",
-      "s": "ఫ్యూచర్ సిటీలో జరిగిన ఇన్వెస్ట్ తెలంగాణ గ్లోబల్ సమ్మిట్‌లో రాష్ట్రం ₹9.70 లక్షల కోట్ల విలువైన పెట్టుబడి ఒప్పందాలు కుదుర్చుకుంది."
-     },
      "en": {
-      "h": "Telangana signs ₹9.70 lakh crore investment pacts",
-      "s": "The state signed investment agreements worth ₹9.70 lakh crore at the Invest Telangana Global Summit in Future City."
+      "h": "Khelo India Youth Games open in Hyderabad today",
+      "s": "About 5,914 athletes compete in the eighth edition from Dec 11 to 22, opening at LB Stadium; softball debuts as a medal sport."
+     },
+     "img": {
+      "credit": "Aman Upadhyay / Unsplash",
+      "url": "https://images.unsplash.com/photo-1589820745312-e04227bf8843?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
      "src": "The Hans India",
-     "url": "https://www.thehansindia.com/news/cities/hyderabad/telangana-bags-rs-970l-cr-investment-pacts-1150049",
-     "when": "Dec 10",
-     "img": {
-      "url": "https://images.unsplash.com/photo-1780900308450-dc9e1fb6f4df?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Sai Kiran Anagani / Unsplash"
-     }
-    },
-    {
      "te": {
-      "h": "విశాఖలో బే టెక్ సిటీకి AP కేబినెట్ ఆమోదం",
-      "s": "విశాఖపట్నంలో బే టెక్ సిటీ ప్రతిపాదనతో పాటు MSME రైట్ టు బిజినెస్ ఆర్డినెన్స్-2026ను రాష్ట్ర కేబినెట్ ఆమోదించింది."
+      "h": "హైదరాబాద్‌లో నేడు ఖేలో ఇండియా యూత్ గేమ్స్ ప్రారంభం",
+      "s": "డిసెంబర్ 11 నుంచి 22 వరకు తెలంగాణలో జరిగే 8వ ఎడిషన్‌లో సుమారు 5,914 మంది క్రీడాకారులు పాల్గొంటారు. ఎల్బీ స్టేడియంలో ప్రారంభోత్సవం; సాఫ్ట్‌బాల్ తొలిసారి పోటీ క్రీడగా చేరింది."
      },
-     "en": {
-      "h": "AP Cabinet clears Bay Tech City in Visakhapatnam",
-      "s": "The Cabinet approved a Bay Tech City proposal for Visakhapatnam and the MSME Right to Business Ordinance-2026 among about 20 agenda items."
-     },
-     "src": "ETV Bharat",
-     "url": "https://www.etvbharat.com/te/state/live-blog--10th-december-2026-ap-news-today-live-updates-telugu-breaking-news-aps26121000451",
-     "when": "Dec 10",
-     "img": {
-      "url": "https://images.unsplash.com/photo-1759317714076-a3d664d39f8f?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "sai pixels / Unsplash"
-     }
-    },
-    {
-     "te": {
-      "h": "తెలంగాణలో నేటి నుంచి ఖేలో ఇండియా యూత్ గేమ్స్",
-      "s": "డిసెంబర్ 11 నుంచి 22 వరకు జరిగే ఎనిమిదో ఖేలో ఇండియా యూత్ గేమ్స్‌కు సుమారు 5,914 మంది క్రీడాకారులు రానున్నారు."
-     },
-     "en": {
-      "h": "Telangana hosts Khelo India Youth Games from Dec 11",
-      "s": "About 5,914 athletes are expected at the eighth Khelo India Youth Games, running from December 11 to 22."
-     },
-     "src": "The Hans India",
      "url": "https://www.thehansindia.com/telangana/telangana-prepares-to-host-khelo-india-youth-games-from-tomorrow-1150109",
-     "when": "Dec 10",
-     "img": {
-      "url": "https://images.unsplash.com/photo-1705593813682-033ee2991df6?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Igor Batista / Unsplash"
-     }
+     "when": "Dec 10"
     },
     {
-     "te": {
-      "h": "స్థానిక సంస్థలకు ₹1,600 కోట్లు; పోలవరానికి మే 2027 గడువు",
-      "s": "16వ ఆర్థిక సంఘం నిధుల నుంచి పంచాయతీలు, పట్టణ సంస్థలకు ₹1,600 కోట్లు విడుదల చేయాలని సీఎం చంద్రబాబు ఆదేశించారు."
-     },
      "en": {
-      "h": "Naidu releases ₹1,600 crore to local bodies",
-      "s": "CM Chandrababu Naidu ordered ₹1,600 crore in 16th Finance Commission funds for panchayats and urban bodies, and set a May 2027 deadline for Polavaram."
+      "h": "MEIL breaks ground on ₹10,000-crore EV campus in Telangana",
+      "s": "CM Revanth Reddy laid the foundation for the 400-acre hub; group firm Olectra adds ₹600 crore, with over 10,000 jobs expected."
      },
-     "src": "ETV Bharat",
-     "url": "https://www.etvbharat.com/te/state/live-blog--10th-december-2026-ap-news-today-live-updates-telugu-breaking-news-aps26121000451",
-     "when": "Dec 10",
      "img": {
-      "url": "https://images.unsplash.com/photo-1706631437824-e000e6879353?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Vizag Explore / Unsplash"
-     }
-    },
-    {
-     "te": {
-      "h": "నిపా భయం: కరీంనగర్‌లో ఐదు ప్రైవేట్ ఆసుపత్రుల మూసివేత",
-      "s": "నిపా వైరస్ భయాల నేపథ్యంలో ఉమ్మడి కరీంనగర్ జిల్లాలో ఐదు ప్రైవేట్ వైద్య కేంద్రాలను మూసివేశారు."
-     },
-     "en": {
-      "h": "Nipah scare: five private clinics shut in Karimnagar",
-      "s": "Five private healthcare facilities in the combined Karimnagar district were shut amid a Nipah virus scare."
+      "credit": "LEDC / Unsplash",
+      "url": "https://images.unsplash.com/photo-1764885449802-827627bf58ce?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
      "src": "The Hans India",
-     "url": "https://www.thehansindia.com/telangana/nipah-scare-five-private-healthcare-facilities-shut-in-combined-karimnagar-district-1150092",
-     "when": "Dec 10",
+     "te": {
+      "h": "తెలంగాణలో మేఘా రూ.10,000 కోట్ల ఈవీ క్యాంపస్‌కు శంకుస్థాపన",
+      "s": "400 ఎకరాల విద్యుత్ వాహనాల కేంద్రానికి సీఎం రేవంత్ రెడ్డి శంకుస్థాపన చేశారు. ఒలెక్ట్రా మరో రూ.600 కోట్లు పెట్టుబడి పెట్టనుంది; 10 వేలకు పైగా ఉద్యోగాలు వస్తాయని అంచనా."
+     },
+     "url": "https://www.thehansindia.com/news/cities/hyderabad/meil-olectra-set-wheels-in-motion-for-rs10600-cr-ev-push-1150063",
+     "when": "Dec 10"
+    },
+    {
+     "en": {
+      "h": "SBI to consider funding Singareni's 800 MW power plant",
+      "s": "SBI's chairman said the bank will examine a loan for SCCL's new unit at Jaipur in Mancherial district; Singareni sought a concessional rate."
+     },
      "img": {
-      "url": "https://images.unsplash.com/photo-1628372095387-017d1099fc19?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Miguel Ausejo / Unsplash"
-     }
+      "credit": "Lukáš Lehotský / Unsplash",
+      "url": "https://images.unsplash.com/photo-1630142895963-6996ae6b3a5b?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "The Hans India",
+     "te": {
+      "h": "సింగరేణి 800 మెగావాట్ల ప్లాంట్‌కు ఎస్బీఐ రుణం పరిశీలన",
+      "s": "మంచిర్యాల జిల్లా జైపూర్‌లో నిర్మించే సూపర్‌క్రిటికల్ థర్మల్ ప్లాంట్‌కు నిధులు ఇవ్వడాన్ని పరిశీలిస్తామని ఎస్బీఐ ఛైర్మన్ తెలిపారు. రాయితీ వడ్డీ కోసం సింగరేణి కోరింది."
+     },
+     "url": "https://www.thehansindia.com/telangana/sbi-to-bankroll-singarenis-800-mw-power-project-1150052",
+     "when": "Dec 10"
+    },
+    {
+     "en": {
+      "h": "Radio-collared tiger reaches Nallamala forest near Macherla",
+      "s": "Tracked from Telangana, the tiger crossed the Krishna into Palnadu district; officials halted night traffic on the highway as a precaution."
+     },
+     "img": {
+      "credit": "Praniket Desai / Unsplash",
+      "url": "https://images.unsplash.com/photo-1586617356423-52763004deac?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "The Hans India",
+     "te": {
+      "h": "నల్లమల అడవికి చేరిన రేడియో కాలర్ పులి",
+      "s": "తెలంగాణ నుంచి కృష్ణా నది దాటి వచ్చిన పులి పల్నాడు జిల్లా మాచర్ల సమీపంలోని అనుపు నల్లమల అటవీ ప్రాంతానికి చేరింది. ముందుజాగ్రత్తగా రహదారిపై రాత్రి రాకపోకలు నిలిపివేశారు."
+     },
+     "url": "https://www.thehansindia.com/andhra-pradesh/radio-collared-tiger-makes-way-to-nallamala-forest-in-anupu-1150091",
+     "when": "Dec 10"
+    },
+    {
+     "en": {
+      "h": "Pawan Kalyan seeks release of 18 fishermen held in Odisha",
+      "s": "The Deputy CM told officials to work with Odisha to bring back the Dummulapeta fishermen and their boats, and ordered boundary-awareness drives."
+     },
+     "img": {
+      "credit": "Varun Tandon / Unsplash",
+      "url": "https://images.unsplash.com/photo-1519355385005-384b97a600aa?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "The Hans India",
+     "te": {
+      "h": "ఒడిశాలో చిక్కిన 18 మంది మత్స్యకారుల విడుదలకు పవన్ ఆదేశం",
+      "s": "పొరపాటున ఒడిశా జలాల్లోకి వెళ్లిన దుమ్ములపేట మత్స్యకారులను, వారి పడవలను తిరిగి తీసుకురావాలని ఉపముఖ్యమంత్రి పవన్ కల్యాణ్ అధికారులను ఆదేశించారు."
+     },
+     "url": "https://www.thehansindia.com/andhra-pradesh/pawan-kalyan-orders-measures-for-release-of-18-fishermen-from-odisha-1150120",
+     "when": "Dec 10"
     }
    ]
   },
@@ -272,88 +272,88 @@
    "items": [
     {
      "en": {
-      "h": "Nvidia cuts Huang's salary to $1 as probes widen",
-      "s": "Jensen Huang will earn $1 a year through fiscal 2028; Nvidia's delayed 10-Q disclosed SEC, DOJ and Commerce investigations."
+      "h": "TIME names Anthropic CEO Dario Amodei 2026 Person of the Year",
+      "s": "The magazine cited Anthropic's central role in this year's AI race in picking its chief executive for the annual honour."
      },
-     "src": "Daily AI Report",
-     "te": {
-      "h": "Nvidia CEO జీతం $1కి తగ్గింపు; కంపెనీపై దర్యాప్తులు",
-      "s": "జెన్సన్ హువాంగ్ జీతం FY2028 వరకు ఏడాదికి $1. ఆలస్యంగా దాఖలైన 10-Qలో SEC, DOJ, Commerce దర్యాప్తులను Nvidia వెల్లడించింది."
-     },
-     "url": "https://dailyai.report/archive/2026-12-10",
-     "when": "Dec 10",
      "img": {
-      "url": "https://images.unsplash.com/photo-1494083306499-e22e4a457632?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Brian Kostiuk / Unsplash"
-     }
+      "credit": "Mauro Lima / Unsplash",
+      "url": "https://images.unsplash.com/photo-1669206333066-1c858fbc7903?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "TIME",
+     "te": {
+      "h": "టైమ్ 'పర్సన్ ఆఫ్ ది ఇయర్'గా ఆంత్రోపిక్ సీఈఓ డారియో అమోడీ",
+      "s": "ఏఐ రంగంలో ఆంత్రోపిక్ పాత్రను ప్రస్తావిస్తూ టైమ్ పత్రిక 2026 సంవత్సరానికి డారియో అమోడీని పర్సన్ ఆఫ్ ది ఇయర్‌గా ప్రకటించింది."
+     },
+     "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+     "when": "Dec 10"
     },
     {
      "en": {
-      "h": "Google launches Gemini Minis, small AI helpers for work",
-      "s": "Personal Minis take on recurring tasks within permissions users grant, while team Minis that work with several colleagues start in preview."
+      "h": "TSMC's November revenue jumps 63.5% on AI demand",
+      "s": "The chipmaker reported NT$561.9 billion for November; January–November sales are up 45.3% year on year."
      },
-     "src": "TechCrunch",
-     "te": {
-      "h": "పనుల కోసం 'జెమిని మినీస్' ఏఐ సహాయకులను ప్రారంభించిన గూగుల్",
-      "s": "వ్యక్తిగత మినీలు వినియోగదారు ఇచ్చిన అనుమతుల పరిధిలో పునరావృత పనులు చేస్తాయి; పలువురు ఉద్యోగులతో కలిసి పనిచేసే టీమ్ మినీలు ముందుగా ప్రివ్యూలో వస్తున్నాయి."
-     },
-     "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-     "when": "Dec 9",
      "img": {
-      "url": "https://images.unsplash.com/photo-1766371900950-929959f2bb67?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Alban / Unsplash"
-     }
+      "credit": "Maxence Pira / Unsplash",
+      "url": "https://images.unsplash.com/photo-1672307613484-3254a04651fd?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "TSMC filing (SEC)",
+     "te": {
+      "h": "ఏఐ డిమాండ్‌తో టీఎస్ఎంసీ నవంబర్ ఆదాయం 63.5% జంప్",
+      "s": "తైవాన్ చిప్ దిగ్గజం నవంబర్‌లో NT$561.9 బిలియన్ల ఆదాయం నమోదు చేసింది. జనవరి-నవంబర్ మొత్తం ఆదాయం 45% పెరిగింది."
+     },
+     "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000870/tsm-revenue20261210.htm",
+     "when": "Dec 10"
     },
     {
      "en": {
-      "h": "AI search startup Exa raises $500M at $7B valuation",
-      "s": "The round triples Exa's value in seven months; it builds search tools that let AI agents pull data such as financial filings and flight updates."
+      "h": "DeepSeek weighs Shanghai IPO at about $250 billion valuation",
+      "s": "The Chinese AI startup aims to file by early February for a mid-2027 debut, according to people familiar; the company has not confirmed."
      },
-     "src": "TechCrunch",
-     "te": {
-      "h": "ఏఐ సెర్చ్ స్టార్టప్ ఎక్సాకు $500 మిలియన్లు; విలువ $7 బిలియన్",
-      "s": "ఏడు నెలల్లోనే ఎక్సా విలువ మూడు రెట్లు పెరిగింది; ఆర్థిక పత్రాలు, విమాన సమాచారం వంటి డేటాను ఏఐ ఏజెంట్లు వెతకడానికి ఇది సెర్చ్ సాంకేతికతను రూపొందిస్తోంది."
-     },
-     "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-     "when": "Dec 9",
      "img": {
-      "url": "https://images.unsplash.com/photo-1686061594183-8c864f508b00?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "1981 Digital / Unsplash"
-     }
+      "credit": "Lijian (Richard) Zhu / Unsplash",
+      "url": "https://images.unsplash.com/photo-1773946630119-cd7c85c7cd53?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Reuters",
+     "te": {
+      "h": "సుమారు 250 బిలియన్ డాలర్ల విలువతో డీప్‌సీక్ ఐపీఓ యోచన",
+      "s": "చైనా ఏఐ సంస్థ డీప్‌సీక్ షాంఘై లిస్టింగ్‌కు ఫిబ్రవరి నాటికి పత్రాలు దాఖలు చేయాలని భావిస్తున్నట్లు సమాచారం. సంస్థ ఇంకా ధ్రువీకరించలేదు."
+     },
+     "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+     "when": "Dec 10"
     },
     {
      "en": {
-      "h": "Mazda and OpenAI test AI-assisted car part design",
-      "s": "Using OpenAI tools to reshape designs and run simulations, one reworked bumper part absorbed nearly twice the energy in tests; results remain experimental."
+      "h": "Nvidia to keep ownership of systems it supplies to regional clouds",
+      "s": "Jensen Huang told Congress the shift would give Nvidia visibility into how its hardware is used and help curb chip smuggling."
      },
-     "src": "OpenAI",
-     "te": {
-      "h": "ఏఐ సాయంతో కారు విడిభాగాల డిజైన్‌పై మాజ్డా–ఓపెన్‌ఏఐ ప్రయోగం",
-      "s": "ఓపెన్‌ఏఐ సాధనాలతో డిజైన్లను మార్చి సిమ్యులేషన్లు నడపగా, ఒక బంపర్ భాగం దాదాపు రెట్టింపు శక్తిని గ్రహించింది; ఫలితాలు ఇంకా ప్రయోగ దశలోనే ఉన్నాయి."
-     },
-     "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
-     "when": "Dec 10",
      "img": {
-      "url": "https://images.unsplash.com/photo-1727383114270-28aae0ae56e7?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Jasper / Unsplash"
-     }
+      "credit": "Domaintechnik / Unsplash",
+      "url": "https://images.unsplash.com/photo-1762163516269-3c143e04175c?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Financial Times",
+     "te": {
+      "h": "ప్రాంతీయ క్లౌడ్‌లకు ఇచ్చే సిస్టమ్‌లపై యాజమాన్యం ఎన్విడియాదే",
+      "s": "ప్రాంతీయ క్లౌడ్ సంస్థలకు అమ్మకుండా సిస్టమ్‌లను తమ యాజమాన్యంలోనే ఉంచుతామని జెన్సెన్ హువాంగ్ కాంగ్రెస్‌కు తెలిపారు. దీనివల్ల చిప్ స్మగ్లింగ్ నిరోధానికి వీలవుతుందన్నారు."
+     },
+     "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252",
+     "when": "Dec 10"
     },
     {
      "en": {
-      "h": "Open AI model boosts doctors' accuracy on rare diseases",
-      "s": "In a randomized trial published in Nature Medicine, physicians using the RaDaR model were 21.4 points more accurate than those using web search alone."
+      "h": "Nscale pauses Anthropic-linked West Virginia data center",
+      "s": "The AI cloud firm halted construction of its Monarch Compute Campus while it sorts out project financing, Bloomberg reported."
      },
-     "src": "Nature Medicine",
-     "te": {
-      "h": "అరుదైన వ్యాధుల నిర్ధారణలో వైద్యులకు తోడ్పడుతున్న ఓపెన్ ఏఐ మోడల్",
-      "s": "నేచర్ మెడిసిన్‌లో ప్రచురితమైన రాండమైజ్డ్ ట్రయల్‌లో, RaDaR మోడల్ వాడిన వైద్యులు కేవలం ఇంటర్నెట్ సెర్చ్‌పై ఆధారపడిన వారికంటే 21.4 శాతం పాయింట్లు ఎక్కువ కచ్చితత్వం చూపారు."
-     },
-     "url": "https://www.nature.com/articles/s41591-026-04765-0",
-     "when": "Dec 10",
      "img": {
-      "url": "https://images.unsplash.com/photo-1758691462668-046fd85ceac9?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Vitaly Gariev / Unsplash"
-     }
+      "credit": "İsmail Enes Ayhan / Unsplash",
+      "url": "https://images.unsplash.com/photo-1584169417032-d34e8d805e8b?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Bloomberg",
+     "te": {
+      "h": "ఆంత్రోపిక్ కోసం నిర్మిస్తున్న డేటా సెంటర్ పనులు నిలిపిన ఎన్‌స్కేల్",
+      "s": "నిధుల సమీకరణ సమస్యల పరిష్కారం కోసం వెస్ట్ వర్జీనియాలోని మోనార్క్ కంప్యూట్ క్యాంపస్ నిర్మాణాన్ని తాత్కాలికంగా ఆపుతున్నట్లు ఎన్‌స్కేల్ తెలిపింది."
+     },
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+     "when": "Dec 10"
     }
    ]
   },
@@ -364,56 +364,60 @@
       "h": "Sensex sheds 673 points after hawkish Fed hike",
       "s": "Sensex closed at 83,839.77 and Nifty at 25,719.45 as the US Fed raised rates and signalled a hawkish 2027."
      },
+     "img": {
+      "credit": "Maxim Hopman / Unsplash",
+      "url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
      "src": "HDFC Sky",
      "te": {
       "h": "Fed వడ్డీ పెంపుతో సెన్సెక్స్ 673 పాయింట్లు పతనం",
       "s": "సెన్సెక్స్ 83,839.77 వద్ద, నిఫ్టీ 25,719.45 వద్ద ముగిశాయి. అమెరికా ఫెడ్ రేటు పెంపు, 2027పై కఠిన సంకేతాలతో అమ్మకాలు పెరిగాయి."
      },
      "url": "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets",
-     "when": "Dec 10",
-     "img": {
-      "url": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Maxim Hopman / Unsplash"
-     }
+     "when": "Dec 10"
     },
     {
      "en": {
-      "h": "Every sector ends lower; IT leads losses",
-      "s": "Nifty IT fell 1.85% and Metal 1.62%, snapping a four-day winning streak."
+      "h": "Wall Street tumbles as sticky inflation stokes rate fears",
+      "s": "The S&P 500 fell 2.9%, the Dow 3.1% and the Nasdaq 3% on Thursday, with 94% of S&P stocks lower — a weak cue for Indian markets Friday."
      },
-     "src": "The Library",
-     "te": {
-      "h": "అన్ని రంగాల సూచీలు నష్టాల్లో; IT అత్యధిక ఒత్తిడి",
-      "s": "నిఫ్టీ IT 1.85%, మెటల్ 1.62% తగ్గాయి. నాలుగు రోజుల లాభాలకు బ్రేక్ పడింది."
-     },
-     "url": "https://thelibraryestate.com/india-markets-closing-report-sensex-and-nifty-snap-four-day-gain-as-it-and-reliance-drag-after-hawkish-fed-hike-dec-10-2026/",
-     "when": "Dec 10",
      "img": {
-      "url": "https://images.unsplash.com/photo-1773266110858-acb9b6c43b15?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Daniel / Unsplash"
-     }
+      "credit": "Viktorija Demjanenko / Unsplash",
+      "url": "https://images.unsplash.com/photo-1778406466505-6129d0555557?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "AP via VIN News",
+     "te": {
+      "h": "ద్రవ్యోల్బణ భయాలతో వాల్ స్ట్రీట్ భారీ పతనం",
+      "s": "అమెరికాలో ద్రవ్యోల్బణం ఎక్కువగానే ఉండటంతో గురువారం ఎస్&పీ 500 2.9%, డౌ 3.1%, నాస్‌డాక్ 3% పడిపోయాయి. ఇది శుక్రవారం భారత మార్కెట్లపై ఒత్తిడి తేవచ్చు."
+     },
+     "url": "https://vinnews.com/2026/12/10/the-sp-500-sinks-2-9-and-the-dow-drops-1500-in-a-wipeout-on-wall-street-as-inflation-stays-high/",
+     "when": "Dec 10"
     },
     {
      "en": {
-      "h": "Gold at ₹1,29,157 per 10g",
-      "s": "Silver stood at ₹1,57,405 per kg, per IBJA rates."
+      "h": "India's GCC exports could reach $260 billion by FY31: BCG",
+      "s": "Global capability centre exports, about $98 billion in FY26, may grow over 20% a year, with AI roles tripling to around 300,000."
      },
-     "src": "Paisa Kaudi",
-     "te": {
-      "h": "బంగారం 10 గ్రాములు ₹1,29,157",
-      "s": "IBJA రేట్ల ప్రకారం వెండి కిలో ₹1,57,405."
-     },
-     "url": "https://paisakaudi.com/market-today-10-december-2026/",
-     "when": "Dec 10",
      "img": {
-      "url": "https://images.unsplash.com/photo-1610375461246-83df859d849d?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Jingming Pan / Unsplash"
-     }
+      "credit": "Aaron Antony Paul / Unsplash",
+      "url": "https://images.unsplash.com/photo-1675589412450-571c4a5afe6e?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Free Press Journal",
+     "te": {
+      "h": "2031 నాటికి జీసీసీ ఎగుమతులు 260 బిలియన్ డాలర్లకు",
+      "s": "భారత గ్లోబల్ కేపబిలిటీ సెంటర్ల ఎగుమతులు ఏటా 20% పైగా పెరిగి 2031 నాటికి 250-260 బిలియన్ డాలర్లకు చేరవచ్చని బీసీజీ నివేదిక అంచనా వేసింది."
+     },
+     "url": "https://freepressjournal.in/business/indias-gcc-exports-eye-260-billion-milestone-by-fy31-ai-to-power-the-next-growth-wave",
+     "when": "Dec 8"
     },
     {
      "en": {
       "h": "Broadcom revenue nearly doubles; $20B buyback",
       "s": "Total revenue reached $35.4 billion and the board authorised $20 billion in buybacks."
+     },
+     "img": {
+      "credit": "Maxence Pira / Unsplash",
+      "url": "https://images.unsplash.com/photo-1672307613484-3254a04651fd?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
      "src": "Daily AI Report",
      "te": {
@@ -421,28 +425,24 @@
       "s": "మొత్తం ఆదాయం $35.4 బిలియన్లకు చేరింది; $20 బిలియన్ల షేర్ బైబ్యాక్‌కు బోర్డు ఆమోదం."
      },
      "url": "https://dailyai.report/archive/2026-12-10",
-     "when": "Dec 10",
-     "img": {
-      "url": "https://images.unsplash.com/photo-1672307613484-3254a04651fd?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Maxence Pira / Unsplash"
-     }
+     "when": "Dec 10"
     },
     {
      "en": {
-      "h": "Nvidia flags new risks in delayed filing",
-      "s": "Government probes, shareholder lawsuits and possible export-control penalties were disclosed."
+      "h": "Gold at ₹1,29,157 per 10g",
+      "s": "Silver stood at ₹1,57,405 per kg, per IBJA rates."
      },
-     "src": "Ynet News",
-     "te": {
-      "h": "Nvidia ఆలస్య ఫైలింగ్‌లో కొత్త రిస్క్‌లు",
-      "s": "ప్రభుత్వ దర్యాప్తులు, షేర్‌హోల్డర్ వ్యాజ్యాలు, ఎగుమతి నియంత్రణ జరిమానాల అవకాశాన్ని Nvidia వెల్లడించింది."
-     },
-     "url": "https://www.ynetnews.com/business/article/bj7bbsve7g",
-     "when": "Dec 10",
      "img": {
-      "url": "https://images.unsplash.com/photo-1716967318503-05b7064afa41?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy",
-      "credit": "Mariia Berezovsky / Unsplash"
-     }
+      "credit": "Jingming Pan / Unsplash",
+      "url": "https://images.unsplash.com/photo-1610375461246-83df859d849d?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Paisa Kaudi",
+     "te": {
+      "h": "బంగారం 10 గ్రాములు ₹1,29,157",
+      "s": "IBJA రేట్ల ప్రకారం వెండి కిలో ₹1,57,405."
+     },
+     "url": "https://paisakaudi.com/market-today-10-december-2026/",
+     "when": "Dec 10"
     }
    ],
    "ticker": [
