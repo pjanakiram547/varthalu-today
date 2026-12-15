@@ -1,0 +1,110 @@
+{
+ "tag": "EVENING NEWS",
+ "scenes": [
+  {
+   "icon": "intro",
+   "wav": "l1.wav"
+  },
+  {
+   "icon": "globe",
+   "wav": "l2.wav",
+   "caption": "G20 Miami: Europe tells Putin to end war",
+   "signs": [
+    [
+     "END THE WAR",
+     "red"
+    ],
+    [
+     "PUTIN: \"NOT AN INVASION\"",
+     "yellow"
+    ],
+    [
+     "G20 · MIAMI",
+     "cyan"
+    ]
+   ]
+  },
+  {
+   "icon": "chart",
+   "wav": "l3.wav",
+   "caption": "Retail inflation hits 25-month high",
+   "signs": [
+    [
+     "INFLATION 6.17%",
+     "orange"
+    ],
+    [
+     "25-MONTH HIGH",
+     "yellow"
+    ],
+    [
+     "ONIONS UP 118%",
+     "pink"
+    ]
+   ]
+  },
+  {
+   "icon": "phone",
+   "wav": "l4.wav",
+   "caption": "AI-led hacks hit 80+ US govt systems",
+   "signs": [
+    [
+     "AI HACK WAVE",
+     "red"
+    ],
+    [
+     "80+ US GOVT SYSTEMS",
+     "yellow"
+    ],
+    [
+     "NASA AMONG THEM",
+     "cyan"
+    ]
+   ],
+   "floor": "#5a1f2a"
+  },
+  {
+   "icon": "cricket",
+   "wav": "l5.wav",
+   "caption": "Sai Sudharsan 231 as TN edge Bihar",
+   "signs": [
+    [
+     "231 OFF 153",
+     "green"
+    ],
+    [
+     "TN WIN BY 4 RUNS",
+     "yellow"
+    ],
+    [
+     "SOORYAVANSHI 42-BALL 100",
+     "pink"
+    ]
+   ]
+  },
+  {
+   "icon": "film",
+   "wav": "l6.wav",
+   "caption": "Mahesh Babu's Varanasi hero: Rudhra",
+   "signs": [
+    [
+     "RUDHRA",
+     "orange"
+    ],
+    [
+     "INDIANA JONES STYLE",
+     "yellow"
+    ],
+    [
+     "ALSO LORD RAMA",
+     "cyan"
+    ]
+   ],
+   "floor": "#3b2a8a"
+  },
+  {
+   "icon": "outro",
+   "wav": "l7.wav"
+  }
+ ]
+}
