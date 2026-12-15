@@ -1,0 +1,111 @@
+{
+ "tag": "NIGHT NEWS",
+ "scenes": [
+  {
+   "icon": "intro",
+   "wav": "l1.wav"
+  },
+  {
+   "icon": "phone",
+   "ok": true,
+   "wav": "l2.wav",
+   "caption": "Claude now builds phone widgets",
+   "signs": [
+    [
+     "AI WIDGETS",
+     "cyan"
+    ],
+    [
+     "JUST DESCRIBE IT",
+     "green"
+    ],
+    [
+     "iOS + ANDROID",
+     "yellow"
+    ]
+   ]
+  },
+  {
+   "icon": "cricket",
+   "wav": "l3.wav",
+   "caption": "Marsh, Jansen quit IPL before auction",
+   "signs": [
+    [
+     "IPL AUCTION",
+     "yellow"
+    ],
+    [
+     "MARSH, JANSEN QUIT",
+     "pink"
+    ],
+    [
+     "PATHAN: IPL IS THE SHARK",
+     "cyan"
+    ]
+   ]
+  },
+  {
+   "icon": "globe",
+   "wav": "l4.wav",
+   "caption": "Vasseur quits as Ferrari F1 boss",
+   "signs": [
+    [
+     "FERRARI F1",
+     "red"
+    ],
+    [
+     "VASSEUR STEPS DOWN",
+     "yellow"
+    ],
+    [
+     "VIGNA IN CHARGE FOR NOW",
+     "orange"
+    ]
+   ],
+   "floor": "#5a1f2a"
+  },
+  {
+   "icon": "film",
+   "wav": "l5.wav",
+   "caption": "Nandi Awards return in Vijayawada",
+   "signs": [
+    [
+     "NANDI AWARDS",
+     "orange"
+    ],
+    [
+     "BACK IN VIJAYAWADA",
+     "yellow"
+    ],
+    [
+     "FILMS OF 2012-2016",
+     "cyan"
+    ]
+   ],
+   "floor": "#3b2a8a"
+  },
+  {
+   "icon": "chart",
+   "wav": "l6.wav",
+   "caption": "Gold, silver dip on Tuesday",
+   "signs": [
+    [
+     "GOLD ₹12,791/g",
+     "yellow"
+    ],
+    [
+     "24K DOWN ₹55",
+     "orange"
+    ],
+    [
+     "SILVER DOWN ₹5,000/KG",
+     "cyan"
+    ]
+   ]
+  },
+  {
+   "icon": "outro",
+   "wav": "l7.wav"
+  }
+ ]
+}
