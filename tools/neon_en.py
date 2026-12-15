@@ -11,6 +11,7 @@ import neon_news as N
 from neon_news import W, H, FPS, PINK, CYAN, YEL, GRN, ORG, WHT, LW, ease, flick, floor, sign, dim
 
 RED = "#ff3355"
+TAG = "NIGHT NEWS"
 
 def ctext(d, y, t, s, col):
     M.text(d, W / 2 - M.tlen(d, t, 800, s) / 2, y, t, 800, s, col)
@@ -19,7 +20,7 @@ def intro_en(d, t, st):
     floor(d, t)
     sign(d, W / 2, 480, "VARTHALU", 130, PINK, flick(st, 1))
     sign(d, W / 2, 700, "TODAY", 130, PINK, flick(st - 0.2, 9) if st > 0.2 else 0)
-    if st > 0.7: sign(d, W / 2, 950, "NIGHT NEWS", 70, CYAN, flick(st - 0.7, 2))
+    if st > 0.7: sign(d, W / 2, 950, TAG, 70, CYAN, flick(st - 0.7, 2))
 
 def cricket_res(d, t, st):
     floor(d, t, "#1f5a3a")
@@ -96,7 +97,7 @@ SC = {"intro_en": intro_en, "cricket_res": cricket_res, "trade95": trade95, "hea
 def chrome(d, caption, t, st):
     d.rounded_rectangle([36, 60, W - 36, 196], 30, fill=(12, 8, 34), outline=PINK, width=4)
     M.text(d, 80, 92, "VARTHALU TODAY", 800, 52, WHT)
-    M.text(d, 560, 102, "· NIGHT NEWS", 800, 38, CYAN)
+    M.text(d, 560, 102, "· " + TAG, 800, 38, CYAN)
     if int(t * 2) % 2 == 0: d.ellipse([W - 110, 112, W - 80, 142], fill=RED)
     if caption:
         a = ease(st / 0.4); lines = M.wrap(d, caption, 800, 58, W - 220)[:3]

@@ -1,6 +1,6 @@
 """Daily English neon news Reel, fully data-driven. No real people are drawn.
 Usage: python tools/neon_daily.py spec.json out.mp4
-spec.json: {"lines_dir": "...", "scenes": [{"icon": "intro|phone|globe|flags|cricket|chart|quake|outro|tv|health",
+spec.json: {"lines_dir": "...", "scenes": [{"icon": "intro|phone|globe|flags|cricket|chart|film|outro", "tag" (top-level, e.g. "MIDDAY NEWS"),
             "wav": "l1.wav", "caption": "...", "signs": [["TEXT", "pink|cyan|yellow|green|orange|red"], ...],
             "flags": ["india","us"]}]}
 Each scene lasts its wav length + 0.5 s; voice is the wavs joined in order.
@@ -31,7 +31,7 @@ def ic_phone(d, t, st, sc):
     x0, y0, w, h = W / 2 - 170, 330, 340, 620
     d.rounded_rectangle([x0, y0, x0 + w, y0 + h], 48, outline=CYAN, width=LW)
     d.rounded_rectangle([x0 + 120, y0 + 22, x0 + 220, y0 + 40], 9, outline=CYAN, width=4)
-    down = st < 0.55 * sc["dur"]
+    down = (not sc.get("ok")) and st < 0.55 * sc["dur"]  # "ok": true = phone working, no outage look
     col = RED if down else GRN
     # generic app tiles: chat bubble, camera, people
     tiles = [(x0 + 55, y0 + 110), (x0 + 195, y0 + 110), (x0 + 55, y0 + 260), (x0 + 195, y0 + 260)]
@@ -87,7 +87,22 @@ def ic_chart(d, t, st, sc):
     if len(seg) > 1: d.line(seg, fill=CYAN, width=10, joint="curve")
     hx, hy = seg[-1]; d.ellipse([hx - 16, hy - 16, hx + 16, hy + 16], fill=CYAN)
 
-ICONS = {"globe": ic_globe, "phone": ic_phone, "flags": ic_flags, "cricket": ic_cricket, "chart": ic_chart}
+def ic_film(d, t, st, sc):
+    x0, y0, w, h = W / 2 - 300, 470, 600, 380
+    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], 24, outline=CYAN, width=LW)
+    ang = -0.35 * (1 - ease((st % 2.0) / 0.3)) if (st % 2.0) < 0.3 else 0.0
+    px, py = x0, y0 - 10
+    bar = [(0, 0), (w, 0), (w, -90), (0, -90)]
+    d.polygon([(px + bx * math.cos(ang) - by * math.sin(ang), py + bx * math.sin(ang) + by * math.cos(ang)) for bx, by in bar], outline=PINK, width=LW)
+    for i in range(5):
+        sx = 40 + i * 120
+        d.line([(px + sx * math.cos(ang), py + sx * math.sin(ang)),
+                (px + (sx + 70) * math.cos(ang) + 90 * math.sin(ang), py + (sx + 70) * math.sin(ang) - 90 * math.cos(ang))], fill=PINK, width=6)
+    for i in range(3): d.line([x0 + 40, y0 + 110 + i * 90, x0 + w - 40, y0 + 110 + i * 90], fill=dim(CYAN, .5), width=4)
+    cx, cy = x0 + w / 2, y0 + h / 2 + 20
+    d.polygon([(cx - 40, cy - 55), (cx - 40, cy + 55), (cx + 60, cy)], outline=YEL, width=6)
+
+ICONS = {"globe": ic_globe, "phone": ic_phone, "flags": ic_flags, "cricket": ic_cricket, "chart": ic_chart, "film": ic_film}
 
 def draw_scene(d, t, st, sc):
     ic = sc["icon"]
@@ -106,6 +121,7 @@ def draw_scene(d, t, st, sc):
 
 def main():
     spec = json.load(open(sys.argv[1], encoding="utf8")); out = sys.argv[2]; base = spec["lines_dir"]
+    E.TAG = spec.get("tag", "NIGHT NEWS")
     sc = spec["scenes"]; start = 0.0
     for s in sc:
         s["dur"] = round(float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
