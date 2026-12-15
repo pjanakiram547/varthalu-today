@@ -1,92 +1,86 @@
 {
- "tag": "MIDDAY NEWS",
+ "tag": "AFTERNOON NEWS",
  "scenes": [
   {
    "icon": "intro",
    "wav": "l1.wav"
   },
   {
-   "icon": "flags",
+   "icon": "globe",
    "wav": "l2.wav",
-   "caption": "India-US interim trade deal",
+   "caption": "Russia, Ukraine back holiday truces",
    "signs": [
     [
-     "17% TARIFF",
+     "HOLIDAY TRUCE",
+     "cyan"
+    ],
+    [
+     "DEC 31 - JAN 2",
+     "yellow"
+    ],
+    [
+     "JAN 6 - JAN 8",
+     "green"
+    ]
+   ]
+  },
+  {
+   "icon": "chart",
+   "wav": "l3.wav",
+   "caption": "Atomberg IPO closes today",
+   "signs": [
+    [
+     "IPO LAST DAY",
      "green"
     ],
     [
-     "1,850+ PRODUCTS SPARED",
+     "Rs 120-127 A SHARE",
      "yellow"
+    ],
+    [
+     "LISTING DEC 18",
+     "cyan"
     ]
    ]
-  },
-  {
-   "icon": "globe",
-   "wav": "l3.wav",
-   "caption": "Trump: will endorse Modi if he runs in 2029",
-   "signs": [
-    [
-     "MODI 2029?",
-     "orange"
-    ],
-    [
-     "TRUMP: \"I ENDORSE HIM\"",
-     "yellow"
-    ]
-   ],
-   "floor": "#3b2a8a"
-  },
-  {
-   "icon": "phone",
-   "ok": true,
-   "wav": "l4.wav",
-   "caption": "OpenAI launches Skydive",
-   "signs": [
-    [
-     "SKYDIVE",
-     "cyan"
-    ],
-    [
-     "VOICE CONTROL \u00b7 17X FASTER",
-     "yellow"
-    ]
-   ],
-   "floor": "#1f4a5a"
   },
   {
    "icon": "film",
-   "wav": "l5.wav",
-   "caption": "SRK's King trailer out today",
+   "wav": "l4.wav",
+   "caption": "Balayya's Dada: Christmas box-office clash",
    "signs": [
     [
-     "KING \u00b7 12:15 PM",
-     "pink"
+     "DADA DEC 24",
+     "orange"
     ],
     [
-     "IN CINEMAS DEC 24",
+     "4-FILM CHRISTMAS CLASH",
      "yellow"
-    ]
-   ],
-   "floor": "#3b2a8a"
-  },
-  {
-   "icon": "globe",
-   "wav": "l6.wav",
-   "caption": "Nithya Raman sworn in as LA mayor",
-   "signs": [
-    [
-     "LA MAYOR",
-     "pink"
-    ],
-    [
-     "FIRST SOUTH ASIAN WOMAN",
-     "cyan"
     ]
    ]
   },
   {
+   "icon": "chart",
+   "wav": "l5.wav",
+   "caption": "Telangana EV tax waiver ends Dec 31",
+   "signs": [
+    [
+     "EV TAX WAIVER",
+     "green"
+    ],
+    [
+     "ENDS DEC 31",
+     "orange"
+    ],
+    [
+     "UNLESS EXTENDED",
+     "yellow"
+    ]
+   ],
+   "floor": "#1f6b4a"
+  },
+  {
    "icon": "outro",
-   "wav": "l7.wav"
+   "wav": "l6.wav"
   }
  ]
 }
