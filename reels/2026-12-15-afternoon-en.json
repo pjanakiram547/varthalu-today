@@ -1,0 +1,92 @@
+{
+ "tag": "MIDDAY NEWS",
+ "scenes": [
+  {
+   "icon": "intro",
+   "wav": "l1.wav"
+  },
+  {
+   "icon": "flags",
+   "wav": "l2.wav",
+   "caption": "India-US interim trade deal",
+   "signs": [
+    [
+     "17% TARIFF",
+     "green"
+    ],
+    [
+     "1,850+ PRODUCTS SPARED",
+     "yellow"
+    ]
+   ]
+  },
+  {
+   "icon": "globe",
+   "wav": "l3.wav",
+   "caption": "Trump: will endorse Modi if he runs in 2029",
+   "signs": [
+    [
+     "MODI 2029?",
+     "orange"
+    ],
+    [
+     "TRUMP: \"I ENDORSE HIM\"",
+     "yellow"
+    ]
+   ],
+   "floor": "#3b2a8a"
+  },
+  {
+   "icon": "phone",
+   "ok": true,
+   "wav": "l4.wav",
+   "caption": "OpenAI launches Skydive",
+   "signs": [
+    [
+     "SKYDIVE",
+     "cyan"
+    ],
+    [
+     "VOICE CONTROL \u00b7 17X FASTER",
+     "yellow"
+    ]
+   ],
+   "floor": "#1f4a5a"
+  },
+  {
+   "icon": "film",
+   "wav": "l5.wav",
+   "caption": "SRK's King trailer out today",
+   "signs": [
+    [
+     "KING \u00b7 12:15 PM",
+     "pink"
+    ],
+    [
+     "IN CINEMAS DEC 24",
+     "yellow"
+    ]
+   ],
+   "floor": "#3b2a8a"
+  },
+  {
+   "icon": "globe",
+   "wav": "l6.wav",
+   "caption": "Nithya Raman sworn in as LA mayor",
+   "signs": [
+    [
+     "LA MAYOR",
+     "pink"
+    ],
+    [
+     "FIRST SOUTH ASIAN WOMAN",
+     "cyan"
+    ]
+   ]
+  },
+  {
+   "icon": "outro",
+   "wav": "l7.wav"
+  }
+ ]
+}
