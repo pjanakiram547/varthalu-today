@@ -9,7 +9,7 @@
    "icon": "phone",
    "ok": true,
    "wav": "l2.wav",
-   "caption": "Claude now builds phone widgets",
+   "caption": "Arre! Claude now builds phone widgets",
    "signs": [
     [
      "AI WIDGETS",
@@ -28,7 +28,7 @@
   {
    "icon": "cricket",
    "wav": "l3.wav",
-   "caption": "Marsh, Jansen quit IPL before auction",
+   "caption": "IPL scene hot: Marsh, Jansen quit",
    "signs": [
     [
      "IPL AUCTION",
@@ -47,7 +47,7 @@
   {
    "icon": "globe",
    "wav": "l4.wav",
-   "caption": "Vasseur quits as Ferrari F1 boss",
+   "caption": "Full drama: Vasseur quits Ferrari",
    "signs": [
     [
      "FERRARI F1",
@@ -67,7 +67,7 @@
   {
    "icon": "film",
    "wav": "l5.wav",
-   "caption": "Nandi Awards return in Vijayawada",
+   "caption": "Nandi Awards are back, boss!",
    "signs": [
     [
      "NANDI AWARDS",
@@ -87,7 +87,7 @@
   {
    "icon": "chart",
    "wav": "l6.wav",
-   "caption": "Gold, silver dip on Tuesday",
+   "caption": "Gold rates down, boss!",
    "signs": [
     [
      "GOLD ₹12,791/g",
