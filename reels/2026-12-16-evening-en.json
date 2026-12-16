@@ -1,0 +1,108 @@
+{
+ "tag": "EVENING NEWS",
+ "scenes": [
+  {
+   "icon": "intro",
+   "wav": "l1.wav"
+  },
+  {
+   "icon": "cricket",
+   "wav": "l2.wav",
+   "caption": "Rohit hits 179, India post 397/8",
+   "signs": [
+    [
+     "ROHIT 179",
+     "yellow"
+    ],
+    [
+     "OFF 122 BALLS",
+     "pink"
+    ],
+    [
+     "INDIA 397/8 VS SL",
+     "cyan"
+    ]
+   ]
+  },
+  {
+   "icon": "cricket",
+   "wav": "l3.wav",
+   "caption": "Pathirana to MI for record ₹28 crore",
+   "signs": [
+    [
+     "₹28 CRORE",
+     "green"
+    ],
+    [
+     "PATHIRANA TO MI",
+     "cyan"
+    ],
+    [
+     "NEW IPL RECORD",
+     "yellow"
+    ]
+   ]
+  },
+  {
+   "icon": "chart",
+   "wav": "l4.wav",
+   "caption": "Sensex crashes 923 points",
+   "signs": [
+    [
+     "SENSEX -923",
+     "red"
+    ],
+    [
+     "NIFTY -234",
+     "orange"
+    ],
+    [
+     "IT, BANKS DRAG",
+     "cyan"
+    ]
+   ]
+  },
+  {
+   "icon": "globe",
+   "wav": "l5.wav",
+   "caption": "Zelenskyy ready to quit if war ends",
+   "signs": [
+    [
+     "READY TO QUIT",
+     "yellow"
+    ],
+    [
+     "IF IT ENDS THE WAR",
+     "cyan"
+    ],
+    [
+     "ZELENSKYY OFFER",
+     "pink"
+    ]
+   ]
+  },
+  {
+   "icon": "film",
+   "wav": "l6.wav",
+   "caption": "Pelli Choopulu wins 5 Nandi Awards",
+   "signs": [
+    [
+     "5 NANDI AWARDS",
+     "yellow"
+    ],
+    [
+     "PELLI CHOOPULU",
+     "pink"
+    ],
+    [
+     "VIJAY: BEST ACTOR",
+     "green"
+    ]
+   ]
+  },
+  {
+   "icon": "outro",
+   "wav": "l7.wav"
+  }
+ ]
+}
