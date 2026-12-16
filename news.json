@@ -1,8 +1,42 @@
 {
- "updatedAt": 1797402951571,
+ "updatedAt": 1797424856867,
  "sections": {
   "world": {
    "items": [
+    {
+     "en": {
+      "h": "'If the price is me': Zelenskyy offers to step down for peace",
+      "s": "Ukraine's president says he would quit and skip re-election if it ended the war, but wants a 60–90 day ceasefire before any vote and refuses to give up the rest of Donbas."
+     },
+     "img": {
+      "credit": "Maksym Tymchyk / Unsplash",
+      "url": "https://images.unsplash.com/photo-1660257932290-9c25bb50f789?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Times of India",
+     "te": {
+      "h": "యుద్ధం ఆగితే పదవి వదిలేస్తా: జెలెన్స్కీ సంచలన ప్రకటన",
+      "s": "యుద్ధం ముగుస్తుందంటే తాను పదవి నుంచి తప్పుకుంటానని, మళ్లీ పోటీ చేయనని ఉక్రెయిన్ అధ్యక్షుడు జెలెన్స్కీ చెప్పారు. ఎన్నికలకు కనీసం 60–90 రోజుల కాల్పుల విరమణ కావాలని, డోన్బాస్‌ను వదులుకునేది లేదని స్పష్టం చేశారు."
+     },
+     "url": "https://timesofindia.indiatimes.com/world/europe/if-the-price-is-me-ukraine-president-zelenskyy-says-hes-ready-to-step-down-if-it-ends-war-with-russia/articleshow/136774559.cms",
+     "when": "Dec 15"
+    },
+    {
+     "en": {
+      "h": "Avengers: Doomsday lands lowest Avengers score yet — 50% on Rotten Tomatoes",
+      "s": "Critics say Marvel's mega-crossover, opening in India tomorrow, is overstuffed with plot and fan service; record advance bookings suggest fans may not care."
+     },
+     "img": {
+      "credit": "Zhyar Ibrahim / Unsplash",
+      "url": "https://images.unsplash.com/photo-1688678004647-945d5aaf91c1?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Filmibeat",
+     "te": {
+      "h": "‘అవెంజర్స్: డూమ్స్‌డే’కి షాక్: రాటెన్ టొమాటోస్‌లో 50% మాత్రమే",
+      "s": "భారత్‌లో రేపు విడుదలవుతున్న ‘అవెంజర్స్: డూమ్స్‌డే’కి విమర్శకుల నుంచి 50% స్కోరు వచ్చింది — అవెంజర్స్ సిరీస్‌లో ఇదే అత్యల్పం. కథ కిక్కిరిసిపోయిందని, ఫ్యాన్ సర్వీస్ ఎక్కువైందని సమీక్షకులు అంటున్నారు."
+     },
+     "url": "https://www.filmibeat.com/bollywood/news/2026/entertainment-live-updates-december-16-ramayana-out-of-oscars-race-bishnoi-gang-claims-ekta-kapoor-541383.html",
+     "when": "Dec 16"
+    },
     {
      "en": {
       "h": "G20 ends calling AI 'Super Intelligence' — and Brazil walks out",
@@ -53,40 +87,6 @@
      },
      "url": "https://www.taipeitimes.com/News/world/archives/2026/12/16/2003869571",
      "when": "Dec 15"
-    },
-    {
-     "en": {
-      "h": "Biggest prisoner swap of the war — plus three holiday ceasefires",
-      "s": "Russia and Ukraine each freed 500 prisoners of war on Tuesday, the first stage of a 1,702-for-1,702 exchange Trump says he helped broker. Both sides also confirmed truces over Christmas, New Year and Orthodox Christmas."
-     },
-     "img": {
-      "credit": "Maksym Tymchyk / Unsplash",
-      "url": "https://images.unsplash.com/photo-1660257932290-9c25bb50f789?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "Arab News (AFP)",
-     "te": {
-      "h": "యుద్ధంలోనే అతిపెద్ద ఖైదీల మార్పిడి — పండుగలకు మూడు కాల్పుల విరమణలు",
-      "s": "రష్యా, ఉక్రెయిన్ మంగళవారం చెరో 500 మంది యుద్ధ ఖైదీలను విడుదల చేశాయి; మొత్తం 1,702 మంది చొప్పున మార్పిడి జరుగుతుందని ట్రంప్ తెలిపారు. క్రిస్మస్, న్యూ ఇయర్, ఆర్థడాక్స్ క్రిస్మస్ సమయంలో మూడు విడతల కాల్పుల విరమణకూ ఇరుపక్షాలు అంగీకరించాయి."
-     },
-     "url": "https://www.arabnews.com/world/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays-3016486",
-     "when": "Dec 15"
-    },
-    {
-     "en": {
-      "h": "China's deadliest quake of 2026 kills 62 in Gansu",
-      "s": "A magnitude 5.8 tremor struck Huining county in northwest China before dawn on Monday, killing at least 62 people and injuring more than 116. Displaced families now face sub-zero nights."
-     },
-     "img": {
-      "credit": "Aaron Greenwood / Unsplash",
-      "url": "https://images.unsplash.com/photo-1571130504288-7d938827dbbc?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "Al Jazeera",
-     "te": {
-      "h": "చైనాలో భూకంపం: గన్సులో 62 మంది మృతి",
-      "s": "వాయవ్య చైనాలోని గన్సు ప్రావిన్స్ హుయినింగ్ కౌంటీలో సోమవారం తెల్లవారుజామున 5.8 తీవ్రతతో భూకంపం సంభవించింది. కనీసం 62 మంది మరణించగా, 116 మందికి పైగా గాయపడ్డారు; ఈ ఏడాది చైనాలో ఇదే అత్యంత ప్రాణాంతక భూకంపం."
-     },
-     "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
-     "when": "Dec 14"
     }
    ]
   },
@@ -94,36 +94,53 @@
    "items": [
     {
      "en": {
-      "h": "IPL auction stunner: KKR grab Stokes for ₹14 crore",
-      "s": "At the IPL 2027 mini-auction in Goa, Kolkata outbid Bengaluru to land Ben Stokes for ₹14 crore — seven times his base price. Big names Rachin Ravindra, Devon Conway, Karun Nair and Mayank Agarwal went unsold in the opening rounds."
-     },
-     "img": {
-      "credit": "Zoshua Colah / Unsplash",
-      "url": "https://images.unsplash.com/photo-1750716413756-b66624b64ce4?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "Business Today",
-     "te": {
-      "h": "IPL వేలం షాక్: స్టోక్స్‌కు ₹14 కోట్లు, రచిన్–కాన్వే అమ్ముడుపోలేదు",
-      "s": "గోవాలో జరుగుతున్న IPL 2027 మినీ వేలంలో RCBతో హోరాహోరీ పోటీ తర్వాత బెన్ స్టోక్స్‌ను KKR ₹14 కోట్లకు దక్కించుకుంది — బేస్ ధరకు ఏడు రెట్లు. రచిన్ రవీంద్ర, డెవాన్ కాన్వే, కరుణ్ నాయర్, మయాంక్ అగర్వాల్‌లను మాత్రం ఎవరూ కొనలేదు."
-     },
-     "url": "https://www.businesstoday.in/sports/ipl/story/ipl-2027-auction-after-intense-bidding-war-with-rcb-kkr-bags-ben-stokes-for-rs14-crore-573631-2026-12-16",
-     "when": "Dec 16"
-    },
-    {
-     "en": {
-      "h": "Must-win in Bengaluru: India face Sri Lanka in 2nd ODI today",
-      "s": "Sri Lanka lead 1-0 after a big win in Visakhapatnam and can clinch their first bilateral ODI series in India at the Chinnaswamy from 2pm. Ishan Kishan is a fitness doubt after retiring hurt."
+      "h": "Rohit blitz in Bengaluru: 179 off 122 balls against Sri Lanka",
+      "s": "With 16 fours and 11 sixes, Rohit became the oldest man to hit back-to-back ODI centuries as India, 0-1 down, posted a big total in the must-win game."
      },
      "img": {
       "credit": "Sudhakar Chandra / Unsplash",
       "url": "https://images.unsplash.com/photo-1759733841123-b8e1d75ee45c?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "ESPN",
+     "src": "SportsTak",
      "te": {
-      "h": "సిరీస్ కాపాడుకునే పోరు: బెంగళూరులో నేడు శ్రీలంకతో టీమిండియా రెండో వన్డే",
-      "s": "వైజాగ్‌లో తొలి వన్డేలో ఓడిన భారత్ 0-1తో వెనుకబడింది; నేడు మధ్యాహ్నం 2 గంటలకు చిన్నస్వామి స్టేడియంలో మ్యాచ్. ఇక్కడ గెలిస్తే భారత్‌లో తొలిసారి ద్వైపాక్షిక వన్డే సిరీస్ లంక సొంతమవుతుంది; ఇషాన్ కిషన్ ఫిట్‌నెస్‌పై సందేహం."
+      "h": "బెంగళూరులో రోహిత్ వీర విహారం: 122 బంతుల్లో 179!",
+      "s": "శ్రీలంకతో రెండో వన్డేలో రోహిత్ శర్మ 16 ఫోర్లు, 11 సిక్సర్లతో 179 పరుగులు బాదాడు. వరుసగా రెండు వన్డే సెంచరీలు చేసిన అత్యంత పెద్ద వయస్కుడిగా రికార్డు సృష్టించాడు; గిల్‌తో కలిసి 143 పరుగుల భాగస్వామ్యం నెలకొల్పాడు."
      },
-     "url": "https://www.espn.in/cricket/series/24286/preview/1529236/india-vs-sri-lanka-2nd-odi-24286",
+     "url": "https://thesportstak.com/cricket/story/ind-vs-sl-rohit-sharma-roars-with-world-record-back-to-back-tons-cracks-towering-179-in-2nd-odi-against-sri-lanka-abste-3569976-2026-12-16",
+     "when": "Dec 16"
+    },
+    {
+     "en": {
+      "h": "IPL's new record: Mumbai Indians pay ₹28 crore for Pathirana",
+      "s": "The Sri Lankan pacer broke Rishabh Pant's ₹27 crore mark after a bidding war with Delhi and Punjab; KKR also landed Ben Stokes for ₹14 crore."
+     },
+     "img": {
+      "credit": "Zoshua Colah / Unsplash",
+      "url": "https://images.unsplash.com/photo-1750716413756-b66624b64ce4?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Business Standard",
+     "te": {
+      "h": "ఐపీఎల్ చరిత్రలో రికార్డు: పతిరనకు ₹28 కోట్లు!",
+      "s": "శ్రీలంక పేసర్ మతీశ పతిరనను ముంబై ఇండియన్స్ ₹28 కోట్లకు కొనుగోలు చేసింది — రిషభ్ పంత్ ₹27 కోట్ల రికార్డు బద్దలైంది. ఢిల్లీ, పంజాబ్‌లతో హోరాహోరీ బిడ్డింగ్ జరిగింది; బెన్ స్టోక్స్‌ను కేకేఆర్ ₹14 కోట్లకు తీసుకుంది."
+     },
+     "url": "https://www.business-standard.com/cricket/ipl/ipl-2027-auction-matheesha-pathirana-most-expensive-player-rs-28-crore-126121600471_1.html",
+     "when": "Dec 16"
+    },
+    {
+     "en": {
+      "h": "Oscars heartbreak: Ramayana misses VFX shortlist, three Indian shorts advance",
+      "s": "Nitesh Tiwari's epic and India's official entry Gondhal both fell short, but three Indian films made the live-action short shortlist for the 99th Academy Awards."
+     },
+     "img": {
+      "credit": "Lennon Cheng / Unsplash",
+      "url": "https://images.unsplash.com/photo-1635400138431-0bbde4d01484?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Filmibeat",
+     "te": {
+      "h": "ఆస్కార్ రేసు నుంచి ‘రామాయణ’ ఔట్; మూడు భారతీయ షార్ట్ ఫిల్మ్‌లు ఇన్",
+      "s": "నితేశ్ తివారీ ‘రామాయణ’ విజువల్ ఎఫెక్ట్స్ షార్ట్‌లిస్ట్‌లో చోటు దక్కించుకోలేకపోయింది; భారత అధికారిక ఎంట్రీ ‘గొంధళ్’ కూడా ముందుకు వెళ్లలేదు. అయితే మూడు భారతీయ లఘు చిత్రాలు లైవ్ యాక్షన్ షార్ట్ షార్ట్‌లిస్ట్‌లో నిలిచాయి."
+     },
+     "url": "https://www.filmibeat.com/bollywood/news/2026/entertainment-live-updates-december-16-ramayana-out-of-oscars-race-bishnoi-gang-claims-ekta-kapoor-541383.html",
      "when": "Dec 16"
     },
     {
@@ -142,23 +159,6 @@
      },
      "url": "https://www.business-standard.com/industry/aviation/microsoft-azure-outage-disrupts-indigo-287-flights-cancelled-moca-126121400517_1.html",
      "when": "Dec 14"
-    },
-    {
-     "en": {
-      "h": "'Avengers: Doomsday' smashes India pre-sales record, opens tomorrow",
-      "s": "Marvel's big crossover lands in India on December 17, a day before the world, with advance bookings past ₹176 crore — ahead of Dhurandhar 2's record. Opening-day sales alone top ₹75 crore."
-     },
-     "img": {
-      "credit": "Zhyar Ibrahim / Unsplash",
-      "url": "https://images.unsplash.com/photo-1688678004647-945d5aaf91c1?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "Esquire India",
-     "te": {
-      "h": "'అవెంజర్స్: డూమ్స్‌డే' రికార్డు బుకింగ్స్ — రేపే భారత్‌లో విడుదల",
-      "s": "ప్రపంచవ్యాప్త విడుదలకు ఒక రోజు ముందే, డిసెంబర్ 17న భారత్‌లో వస్తున్న మార్వెల్ సినిమా ముందస్తు బుకింగ్స్ రూ.176 కోట్లు దాటి 'ధురంధర్ 2' రికార్డును అధిగమించాయి. తొలి రోజుకే రూ.75 కోట్లకు పైగా టికెట్లు అమ్ముడయ్యాయి."
-     },
-     "url": "https://www.esquireindia.co.in/entertainment/at-the-movies/avengers-doomsday-advance-booking-beats-dhurandhar-2-record-in-india-crosses-rs-176-crore",
-     "when": "Dec 15"
     },
     {
      "en": {
@@ -183,8 +183,8 @@
    "items": [
     {
      "en": {
-      "h": "SRH go shopping: Hetmyer and Shai Hope join Sunrisers",
-      "s": "Sunrisers Hyderabad made the IPL 2027 auction's first buy, landing Shimron Hetmyer unopposed at his ₹2 crore base price, then picked up West Indies keeper-batter Shai Hope for ₹3.80 crore. Hetmyer was retained for ₹11 crore just two seasons ago."
+      "h": "SRH's big bet: ₹15.25 crore for Bailapudi Yeswanth",
+      "s": "Sunrisers made Yeswanth their costliest auction buy, adding Shai Hope, Abhishek Porel and Shimron Hetmyer to the Orange Army."
      },
      "img": {
       "credit": "Aditya Chandegara / Unsplash",
@@ -192,11 +192,45 @@
      },
      "src": "myKhel",
      "te": {
-      "h": "SRH వేలం వేట: హెట్‌మయర్, షాయ్ హోప్ హైదరాబాద్‌కు",
-      "s": "IPL 2027 వేలంలో తొలి కొనుగోలుగా షిమ్రాన్ హెట్‌మయర్‌ను సన్‌రైజర్స్ హైదరాబాద్ ₹2 కోట్ల బేస్ ధరకే దక్కించుకుంది; వెస్టిండీస్ కీపర్-బ్యాటర్ షాయ్ హోప్‌ను ₹3.80 కోట్లకు కొంది. ఒకప్పుడు ₹11 కోట్లకు రిటైన్ అయిన హెట్‌మయర్ ఈసారి 82% తక్కువకే వచ్చాడు."
+      "h": "సన్‌రైజర్స్ భారీ పందెం: బైలపూడి యశ్వంత్‌కు ₹15.25 కోట్లు",
+      "s": "ఐపీఎల్ వేలంలో సన్‌రైజర్స్ హైదరాబాద్ అత్యధికంగా బైలపూడి యశ్వంత్‌ కోసం ₹15.25 కోట్లు వెచ్చించింది. షై హోప్ (₹3.80 కోట్లు), అభిషేక్ పోరెల్ (₹3 కోట్లు), హెట్‌మెయర్ (₹2 కోట్లు) కూడా ఆరెంజ్ ఆర్మీలో చేరారు."
      },
-     "url": "https://www.mykhel.com/cricket/ipl-2027-auction-live-updates-indian-premier-league-mini-auction-latest-news-buys-bids-ipl-461931.html",
+     "url": "https://www.mykhel.com/cricket/srh-ipl-2027-squad-sunrisers-hyderabad-full-list-of-players-auction-buys-with-price-461973.html",
      "when": "Dec 16"
+    },
+    {
+     "en": {
+      "h": "Hyderabad Metro is now fully state-owned as L&T exits",
+      "s": "Telangana has bought out L&T's entire stake in the 69.2 km Phase-I network, with B. Ajith Reddy named managing director for five years."
+     },
+     "img": {
+      "credit": "Rushikesh Patil / Unsplash",
+      "url": "https://images.unsplash.com/photo-1648644676905-802a9aecff54?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Telangana Today",
+     "te": {
+      "h": "హైదరాబాద్ మెట్రో ఇక ప్రభుత్వానిదే: ఎల్ అండ్ టీ నిష్క్రమణ",
+      "s": "69.2 కి.మీ. మెట్రో ఫేజ్-1లో ఎల్ అండ్ టీ వాటా మొత్తాన్ని రాష్ట్ర ప్రభుత్వం స్వాధీనం చేసుకుంది. బి. అజిత్ రెడ్డి ఐదేళ్ల కాలానికి ఎండీగా నియమితులయ్యారు."
+     },
+     "url": "https://telanganatoday.com/l-t-exits-hyderabad-metro-rail",
+     "when": "Dec 16"
+    },
+    {
+     "en": {
+      "h": "Pelli Choopulu sweeps five Nandi Awards; Vijay Deverakonda named Best Actor",
+      "s": "The 2016 hit won Best Film, Director (Tharun Bhascker), Actor, Actress (Ritu Varma) and Producer; Deverakonda thanked the AP government."
+     },
+     "img": {
+      "credit": "Merch HÜSEY / Unsplash",
+      "url": "https://images.unsplash.com/photo-1604975701397-6365ccbd028a?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Telangana Today",
+     "te": {
+      "h": "‘పెళ్లి చూపులు’కి ఐదు నంది అవార్డులు; విజయ్ దేవరకొండ ఉత్తమ నటుడు",
+      "s": "2016 నంది అవార్డుల్లో ‘పెళ్లి చూపులు’ ఉత్తమ చిత్రం, దర్శకుడు (తరుణ్ భాస్కర్), నటుడు (విజయ్ దేవరకొండ), నటి (రీతూ వర్మ), నిర్మాతల అవార్డులు గెలుచుకుంది. ఏపీ ప్రభుత్వానికి విజయ్ కృతజ్ఞతలు తెలిపారు."
+     },
+     "url": "https://telanganatoday.com/pelli-choopulu-wins-five-nandi-awards-vijay-deverakonda-thanks-ap-government",
+     "when": "Dec 15"
     },
     {
      "en": {
@@ -217,59 +251,59 @@
     },
     {
      "en": {
-      "h": "Fog grips Hyderabad for a fourth morning; haze till Dec 19",
-      "s": "Dense fog blanketed Hyderabad and districts from Medak and Siddipet to Warangal and Khammam on Wednesday, the fourth straight foggy morning, lifting only around 9:30am. IMD expects hazy mornings to continue until December 19."
-     },
-     "img": {
-      "credit": "Wes Hicks / Unsplash",
-      "url": "https://images.unsplash.com/photo-1522845777697-1268ca217995?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "The Siasat Daily",
-     "te": {
-      "h": "వరుసగా నాలుగో రోజు పొగమంచు; 19 వరకు మసక వాతావరణం",
-      "s": "బుధవారం ఉదయం హైదరాబాద్‌తో పాటు మెదక్, సిద్దిపేట, వరంగల్, ఖమ్మం సహా పలు జిల్లాలను దట్టమైన పొగమంచు కమ్మేసింది — వరుసగా నాలుగో ఉదయం. డిసెంబర్ 19 వరకు ఉదయం వేళల్లో మసక వాతావరణం ఉంటుందని IMD చెప్పింది; ప్రయాణాలు జాగ్రత్తగా ప్లాన్ చేసుకోండి."
-     },
-     "url": "https://www.siasat.com/hyderabad-witnesses-dense-fog-imd-forecasts-hazy-conditions-3602196/",
-     "when": "Dec 16"
-    },
-    {
-     "en": {
-      "h": "Hyderabad water cut today: 10-hour shutdown in 30 areas",
-      "s": "Supply stops from 10am to 8pm on Wednesday for Krishna scheme repairs. Gachibowli, Madhapur, Jubilee Hills, Attapur and Shamshabad are among the areas hit — store water in advance."
+      "h": "Relief for Hyderabad: 10-hour water shutdown postponed",
+      "s": "HMWSSB called off Wednesday's planned cut across 30 areas including Jubilee Hills and Gachibowli; a new date will be announced."
      },
      "img": {
       "credit": "Clay Banks / Unsplash",
       "url": "https://images.unsplash.com/photo-1770941326576-eb1520695ec8?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "The Hans India",
+     "src": "Telangana Today",
      "te": {
-      "h": "హైదరాబాద్‌లో నేడు 10 గంటలు నీటి సరఫరా బంద్ — 30 ప్రాంతాలపై ప్రభావం",
-      "s": "కృష్ణా తాగునీటి పథకం మరమ్మతుల కారణంగా బుధవారం ఉదయం 10 నుంచి రాత్రి 8 వరకు సరఫరా నిలిచిపోతుంది. గచ్చిబౌలి, మాదాపూర్, జూబ్లీహిల్స్, అత్తాపూర్, శంషాబాద్ సహా పలు ప్రాంతాల వారు ముందే నీళ్లు నిల్వ చేసుకోవాలి."
+      "h": "ఊరట: హైదరాబాద్‌లో 10 గంటల నీటి కోత వాయిదా",
+      "s": "బుధవారం 30 ప్రాంతాల్లో జరగాల్సిన 10 గంటల నీటి సరఫరా నిలిపివేతను జలమండలి వాయిదా వేసింది. కొత్త తేదీని త్వరలో ప్రకటిస్తామని తెలిపింది."
      },
-     "url": "https://www.thehansindia.com/news/cities/hyderabad/hyderabad-water-shutdown-december-16-check-30-affected-areas-1151829",
+     "url": "https://telanganatoday.com/hmwssb-postpones-water-supply-disruption",
      "when": "Dec 15"
-    },
-    {
-     "en": {
-      "h": "7,000 young athletes, 27 sports: Khelo India finale set for Hyderabad",
-      "s": "CM Revanth Reddy has invited President Murmu to the Khelo India Youth Games closing ceremony in Hyderabad on December 22. More than 7,000 young athletes from every state and UT are competing across 27 sports."
-     },
-     "img": {
-      "credit": "Steven Lelham / Unsplash",
-      "url": "https://images.unsplash.com/photo-1502904550040-7534597429ae?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "The Hans India",
-     "te": {
-      "h": "ఖేలో ఇండియా యూత్ గేమ్స్ ముగింపుకు రాష్ట్రపతికి ఆహ్వానం",
-      "s": "హైదరాబాద్‌లో జరుగుతున్న ఖేలో ఇండియా యూత్ గేమ్స్ ముగింపు వేడుక డిసెంబర్ 22న జరగనుంది; సీఎం రేవంత్ రెడ్డి రాష్ట్రపతి ముర్మును ఆహ్వానించారు. అన్ని రాష్ట్రాల నుంచి 7,000 మందికి పైగా యువ క్రీడాకారులు 27 క్రీడల్లో పోటీపడుతున్నారు."
-     },
-     "url": "https://www.thehansindia.com/news/cities/hyderabad/cm-revanth-reddy-invites-murmu-to-khelo-valedictory-1152040",
-     "when": "Dec 16"
     }
    ]
   },
   "tech": {
    "items": [
+    {
+     "en": {
+      "h": "Talk and it clicks: OpenAI's Skydive lets ChatGPT drive your Mac",
+      "s": "The new mode handles clicks and typing as you describe a task, and OpenAI claims it is 17–26 times faster than its earlier computer-use tool; Pro users first."
+     },
+     "img": {
+      "credit": "Adrian Regeci / Unsplash",
+      "url": "https://images.unsplash.com/photo-1635657987517-c143fad8079c?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Digital Trends",
+     "te": {
+      "h": "మీ మాట చెప్తే చాలు, Mac నడిపేస్తుంది: ఓపెన్ఏఐ ‘స్కైడైవ్’",
+      "s": "చాట్‌జీపీటీ Mac యాప్‌లో కొత్త ‘స్కైడైవ్’ మోడ్ మాటలు లేదా టైపింగ్‌తో చెప్పిన పనులను క్లిక్‌లు, టైపింగ్‌తో తానే పూర్తి చేస్తుంది. పాత ఫీచర్ కంటే 17–26 రెట్లు వేగమని ఓపెన్ఏఐ చెబుతోంది; ప్రస్తుతం ప్రో యూజర్లకే."
+     },
+     "url": "https://digitaltrends.com/computing/openai-reveals-skydive-a-new-tool-to-let-chatgpt-control-your-computer-faster-than-a-human",
+     "when": "Dec 14"
+    },
+    {
+     "en": {
+      "h": "Apple Intelligence finally arrives in China, with Alibaba's Qwen",
+      "s": "iOS 27.3 brings Writing Tools, Live Translation and Genmoji to Chinese iPhones; Qwen handles drafting and some Siri questions."
+     },
+     "img": {
+      "credit": "Zhou Xian / Unsplash",
+      "url": "https://images.unsplash.com/photo-1627484986972-e544190b8abb?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "iPhone in Canada",
+     "te": {
+      "h": "ఎట్టకేలకు చైనాలో యాపిల్ ఇంటెలిజెన్స్ — ఆలీబాబా క్వెన్ తోడుగా",
+      "s": "రెండేళ్ల ఆలస్యం తర్వాత iOS 27.3తో చైనాలో యాపిల్ ఏఐ ఫీచర్లు ప్రారంభమయ్యాయి. రైటింగ్ టూల్స్, లైవ్ ట్రాన్స్‌లేషన్, జెన్‌మోజీ వంటివి వచ్చాయి; కొన్ని పనులకు ఆలీబాబా క్వెన్ సహాయం చేస్తుంది."
+     },
+     "url": "https://www.iphoneincanada.ca/2026/12/15/apple-intelligence-finally-launches-in-china-with-ios-27-3/",
+     "when": "Dec 15"
+    },
     {
      "en": {
       "h": "Meta's Muse AI agent lands in India — right inside WhatsApp",
@@ -306,54 +340,20 @@
     },
     {
      "en": {
-      "h": "Google's Lyria 4 plans a whole song before playing a note",
-      "s": "Google's new AI music model maps out tempo, instruments and lyrics first, then makes tracks from 45 seconds to five minutes. You can rework one section or swap an instrument without regenerating the whole song; every track carries a SynthID watermark."
+      "h": "Google's Gemini Decision 2 doesn't write — it decides, in 120ms",
+      "s": "The model returns probability scores for set questions across text, images, video and PDFs, with a free tier in AI Studio."
      },
      "img": {
-      "credit": "Caught In Joy / Unsplash",
-      "url": "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+      "credit": "BoliviaInteligente / Unsplash",
+      "url": "https://images.unsplash.com/photo-1662947190722-5d272f82a526?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "SiliconANGLE",
+     "src": "Analytics India Magazine",
      "te": {
-      "h": "ముందే పాట ప్లాన్ చేసే AI: గూగుల్ లిరియా 4",
-      "s": "గూగుల్ కొత్త AI సంగీత మోడల్ లిరియా 4 ఆడియో తయారు చేసే ముందే టెంపో, వాయిద్యాలు, సాహిత్యంతో పూర్తి పాటను ప్లాన్ చేస్తుంది — 45 సెకన్ల నుంచి 5 నిమిషాల పాటలు. ఒక్క భాగాన్నో, ఒక్క వాయిద్యాన్నో మొత్తం పాట మార్చకుండానే సవరించవచ్చు."
+      "h": "గూగుల్ ‘జెమిని డెసిషన్ 2’: రాయదు, నిర్ణయిస్తుంది",
+      "s": "టెక్స్ట్ రాయకుండా ప్రశ్నలకు సంభావ్యత స్కోర్లు ఇచ్చే కొత్త మోడల్‌ను గూగుల్ విడుదల చేసింది. టెక్స్ట్, ఫోటో, వీడియో, పీడీఎఫ్‌లను 120 మిల్లీసెకన్లలో విశ్లేషిస్తుంది; ఏఐ స్టూడియోలో ఉచిత టైర్ ఉంది."
      },
-     "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
-     "when": "Dec 15"
-    },
-    {
-     "en": {
-      "h": "Insurance giant Allstate admits AI-driven hackers caused its outage",
-      "s": "In a new SEC filing, Allstate says the tech outage that knocked its apps offline before Thanksgiving was caused by what it believes were AI-driven cyberattacks starting November 18. It expects no material financial hit and is working with law enforcement."
-     },
-     "img": {
-      "credit": "Markus Spiske / Unsplash",
-      "url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "TechCrunch",
-     "te": {
-      "h": "AI సైబర్ దాడే కారణం: ఆల్‌స్టేట్ ఒప్పుకోలు",
-      "s": "నవంబర్‌లో భారీ టెక్ అంతరాయానికి AI ఆధారిత సైబర్ దాడులే కారణమని అమెరికా బీమా దిగ్గజం ఆల్‌స్టేట్ SEC ఫైలింగ్‌లో వెల్లడించింది. అనుమానాస్పద కార్యకలాపాలు నవంబర్ 18 నుంచి మొదలయ్యాయని, ఆర్థికంగా పెద్ద ప్రభావం ఉండదని సంస్థ చెబుతోంది."
-     },
-     "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-     "when": "Dec 15"
-    },
-    {
-     "en": {
-      "h": "Math shock: OpenAI says its AI proved Beal's conjecture",
-      "s": "OpenAI released a manuscript in which an internal model claims a proof of the decades-old number puzzle, with the central theorem machine-checked in Lean. Mathematicians have yet to vet the full work."
-     },
-     "img": {
-      "credit": "Thomas T. / Unsplash",
-      "url": "https://images.unsplash.com/photo-1635372722656-389f87a941b7?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "Unite.AI",
-     "te": {
-      "h": "గణిత సంచలనం: బీల్ కంజెక్చర్‌ను AI నిరూపించిందంటున్న OpenAI",
-      "s": "దశాబ్దాలుగా పరిష్కారం కాని బీల్ కంజెక్చర్‌కు తమ అంతర్గత AI మోడల్ నిరూపణ రూపొందించిందని OpenAI 45 పేజీల పత్రాన్ని విడుదల చేసింది. ప్రధాన సిద్ధాంతాన్ని Lean సాఫ్ట్‌వేర్ ధృవీకరించినా, గణిత నిపుణుల పరిశీలన ఇంకా జరగాల్సి ఉంది."
-     },
-     "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
-     "when": "Dec 15"
+     "url": "https://analyticsindiamag.com/ai-news/google-launches-gemini-decision-2-with-just-120ms-latency",
+     "when": "Dec 16"
     }
    ]
   },
@@ -361,19 +361,36 @@
    "items": [
     {
      "en": {
-      "h": "Fed fears hit Dalal Street: Sensex tumbles 689 points early",
-      "s": "Worries that the US Fed will keep hiking rates sent the Sensex down 689 points to 83,771 and the Nifty 173 points to 25,728 in Wednesday morning trade. IT stocks led the fall, with HCL Tech, Infosys and Tech Mahindra the biggest losers."
+      "h": "Bears grip Dalal Street: Sensex crashes 923 points",
+      "s": "Sensex closed at 83,537 and Nifty at 25,667 as PSU banks sank nearly 4% and HCL Tech, SBI and Infosys led the losses on global jitters."
      },
      "img": {
       "credit": "Nishith Parikh / Unsplash",
       "url": "https://images.unsplash.com/photo-1666843527155-14ec5f016802?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "HDFC Sky",
+     "src": "Business Standard",
      "te": {
-      "h": "మార్కెట్ కుదేలు: ఉదయమే సెన్సెక్స్ 689 పాయింట్లు పతనం",
-      "s": "అమెరికా ఫెడ్ మరిన్ని వడ్డీ పెంపులు చేస్తుందన్న భయాలతో బుధవారం ఉదయం సెన్సెక్స్ 689 పాయింట్లు పడి 83,771కి, నిఫ్టీ 173 పాయింట్లు తగ్గి 25,728కి చేరాయి. HCL టెక్, ఇన్ఫోసిస్, టెక్ మహీంద్రా వంటి ఐటీ షేర్లు ఎక్కువగా నష్టపోయాయి."
+      "h": "దలాల్ స్ట్రీట్‌లో బేర్స్ పంజా: సెన్సెక్స్ 923 పాయింట్లు పతనం",
+      "s": "సెన్సెక్స్ 922.59 పాయింట్లు (1.09%) కోల్పోయి 83,537 వద్ద, నిఫ్టీ 25,667 వద్ద ముగిశాయి. పీఎస్‌యూ బ్యాంకులు దాదాపు 4% పడిపోగా, హెచ్‌సీఎల్ టెక్, ఎస్‌బీఐ, ఇన్ఫోసిస్ ఎక్కువగా నష్టపోయాయి."
      },
-     "url": "https://hdfcsky.com/news/bse-nse-sensex-december-16-2026-open-report-sensex-nifty-fall-as-fed-fears-resurface",
+     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html",
+     "when": "Dec 16"
+    },
+    {
+     "en": {
+      "h": "Trump: India will buy 'almost all' its coal from the US",
+      "s": "After the G20, Trump said India will cut or scrap tariffs on US industrial goods and buy $500 billion of American products; New Delhi has not confirmed the figures."
+     },
+     "img": {
+      "credit": "Elias / Unsplash",
+      "url": "https://images.unsplash.com/photo-1575528941322-c74397246f19?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "The Week",
+     "te": {
+      "h": "‘భారత్ దాదాపు బొగ్గంతా అమెరికా నుంచే కొంటుంది’: ట్రంప్ ప్రకటన",
+      "s": "అమెరికా పారిశ్రామిక వస్తువులపై సుంకాలను భారత్ తగ్గిస్తుందని లేదా రద్దు చేస్తుందని, కనీసం 500 బిలియన్ డాలర్ల అమెరికా ఉత్పత్తులు కొంటుందని ట్రంప్ అన్నారు. ఈ అంకెలపై భారత ప్రభుత్వం ఇంకా స్పందించలేదు."
+     },
+     "url": "https://www.theweek.in/news/biz-tech/2026/12/16/trump-india-commits-500-billion-us-goods.html",
      "when": "Dec 16"
     },
     {
@@ -408,23 +425,6 @@
     },
     {
      "en": {
-      "h": "India–US trade deal signed: 18% tariff for 'Made in India'",
-      "s": "Modi and Trump sealed an interim trade pact at the Miami G20, cutting US tariffs on Indian goods to 18% from 50% with extra breaks for toys, leather and jewellery. India plans about $500 billion of US purchases over five years."
-     },
-     "img": {
-      "credit": "Foto K. / Unsplash",
-      "url": "https://images.unsplash.com/photo-1673896493356-6684ede37a7d?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "Al Jazeera",
-     "te": {
-      "h": "భారత్–అమెరికా వాణిజ్య ఒప్పందంపై సంతకాలు: 'మేడ్ ఇన్ ఇండియా'కు 18% సుంకం",
-      "s": "G20 సదస్సు సందర్భంగా మోదీ, ట్రంప్ సమక్షంలో మధ్యంతర వాణిజ్య ఒప్పందం కుదిరింది. అమెరికా సుంకం 50% నుంచి 18%కి తగ్గగా, బొమ్మలు, తోలు, వజ్రాభరణాలకు ప్రత్యేక రాయితీలు; భారత్ ఐదేళ్లలో సుమారు $500 బిలియన్ల అమెరికా వస్తువులు కొంటుంది."
-     },
-     "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
-     "when": "Dec 14"
-    },
-    {
-     "en": {
       "h": "Onions up 118%: retail inflation hits 25-month high of 6.17%",
       "s": "November retail inflation rose to 6.17%, above the RBI's 6% ceiling for a second straight month. Food inflation hit 9.04%, with onion prices up 118% and garlic 66% from a year ago."
      },
@@ -443,8 +443,8 @@
    ],
    "ticker": [
     {
-     "chg": -142.64,
-     "chgText": "142.64 (0.17%)",
+     "chg": -922.59,
+     "chgText": "922.59 (1.09%)",
      "name": {
       "en": {
        "h": "Sensex"
@@ -453,11 +453,11 @@
        "h": "సెన్సెక్స్"
       }
      },
-     "value": "84,459.91"
+     "value": "83,537.32"
     },
     {
-     "chg": -30.9,
-     "chgText": "30.90 (0.12%)",
+     "chg": -233.9,
+     "chgText": "233.90 (0.90%)",
      "name": {
       "en": {
        "h": "Nifty 50"
@@ -466,7 +466,7 @@
        "h": "నిఫ్టీ 50"
       }
      },
-     "value": "25,900.60"
+     "value": "25,666.70"
     }
    ]
   }
