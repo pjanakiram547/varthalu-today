@@ -1,92 +1,92 @@
 {
- "updatedAt": 1797338585122,
+ "updatedAt": 1797381663604,
  "sections": {
   "world": {
    "items": [
     {
      "en": {
-      "h": "Face-off in Miami: Europe's leaders confront Putin at Trump's G20",
-      "s": "Joining by video link, Putin told the G20 at Trump's Doral golf club that the Ukraine war is 'not an invasion'. Macron, Meloni and UK PM Burnham told him to end the war, while Trump said both sides share the blame."
+      "h": "One blood draw, 100 cancers: FDA approves first multi-cancer test",
+      "s": "The US FDA approved Grail's Galleri, the first test cleared to screen adults over 50 for around 100 cancer types from a single blood sample. Grail says it complements, not replaces, routine screenings like colonoscopies."
+     },
+     "img": {
+      "credit": "Akram Huseyn / Unsplash",
+      "url": "https://images.unsplash.com/photo-1639772823849-6efbd173043c?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Interesting Engineering",
+     "te": {
+      "h": "ఒక్క రక్త పరీక్షతో 100 రకాల క్యాన్సర్ల గుర్తింపు — FDA ఆమోదం",
+      "s": "50 ఏళ్లు పైబడిన వారిలో ఒకే రక్త నమూనాతో సుమారు 100 రకాల క్యాన్సర్లను పసిగట్టే గ్రెయిల్ సంస్థ 'గాలెరీ' పరీక్షకు అమెరికా FDA ఆమోదం తెలిపింది. ఇలాంటి పరీక్షకు అనుమతి రావడం ఇదే తొలిసారి; అయితే సాధారణ స్క్రీనింగ్‌లను ఆపొద్దని సంస్థ సూచించింది."
+     },
+     "url": "https://interestingengineering.com/health/fda-approves-galleri-multi-cancer-blood-test",
+     "when": "Dec 15"
+    },
+    {
+     "en": {
+      "h": "G20 wrap: Putin's video comeback, Trump–Xi warmth, but no big deals",
+      "s": "Putin addressed the Miami G20 by video for the first time since 2023 and faced European criticism over Ukraine. Trump and Xi met for the fourth time this year, yet no major trade or AI agreements emerged."
      },
      "img": {
       "credit": "Steele Rutherford / Unsplash",
       "url": "https://images.unsplash.com/photo-1530686577637-0ccce382b327?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "Irish Examiner (The Guardian)",
+     "src": "ITV News (AP)",
      "te": {
-      "h": "మయామి G20లో పుతిన్‌పై యూరప్ నేతల ముప్పేట దాడి",
-      "s": "ట్రంప్ గోల్ఫ్ క్లబ్‌లో జరిగిన G20 సదస్సుకు వీడియో ద్వారా హాజరైన పుతిన్, ఉక్రెయిన్ యుద్ధం 'దండయాత్ర కాదు' అన్నారు. యుద్ధం ఆపితేనే ఆంక్షలు పోతాయని మాక్రాన్, మెలోనీ, బర్న్‌హామ్ ముఖం మీదే చెప్పగా, తప్పు ఇరువైపులా ఉందని ట్రంప్ వ్యాఖ్యానించారు."
+      "h": "G20 ముగింపు: పుతిన్ వీడియో రీఎంట్రీ, జిన్‌పింగ్‌తో ట్రంప్ స్నేహం — ఒప్పందాలు మాత్రం లేవు",
+      "s": "మయామి G20లో 2023 తర్వాత తొలిసారి పుతిన్ వీడియో ద్వారా ప్రసంగించగా, యూరప్ నేతలు ఉక్రెయిన్ యుద్ధంపై నిలదీశారు. ట్రంప్–జిన్‌పింగ్ ఈ ఏడాది నాలుగోసారి భేటీ అయినా వాణిజ్యం, AIపై పెద్ద ఒప్పందాలేవీ కుదరలేదు."
      },
-     "url": "https://www.irishexaminer.com/world/arid-41950561.html",
+     "url": "https://www.itv.com/news/2026-12-15/takeaways-from-the-g20-summit-trump-hosted-near-miami",
      "when": "Dec 15"
     },
     {
      "en": {
-      "h": "Ferrari stunner: Vasseur quits F1 team — is Horner next?",
-      "s": "Fred Vasseur has stepped down as Ferrari team principal after four years, citing personal reasons. CEO Benedetto Vigna takes over for now, with Christian Horner and Andrea Stella among names linked to the job."
+      "h": "Biggest prisoner swap of the war — plus three holiday ceasefires",
+      "s": "Russia and Ukraine each freed 500 prisoners of war on Tuesday, the first stage of a 1,702-for-1,702 exchange Trump says he helped broker. Both sides also confirmed truces over Christmas, New Year and Orthodox Christmas."
      },
      "img": {
-      "credit": "Amir Abbaspoor / Unsplash",
-      "url": "https://images.unsplash.com/photo-1721490645563-8e87725bbfa4?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+      "credit": "Maksym Tymchyk / Unsplash",
+      "url": "https://images.unsplash.com/photo-1660257932290-9c25bb50f789?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "Formula1.com",
+     "src": "Arab News (AFP)",
      "te": {
-      "h": "ఫెరారీకి షాక్: టీమ్ బాస్ వాస్సూర్ రాజీనామా — హార్నర్ వస్తారా?",
-      "s": "నాలుగేళ్ల తర్వాత ఫ్రెడ్ వాస్సూర్ వ్యక్తిగత కారణాలతో ఫెరారీ F1 టీమ్ ప్రిన్సిపాల్ పదవి వదిలారు. CEO బెనెడెట్టో విగ్నా తాత్కాలికంగా బాధ్యతలు చేపట్టగా, క్రిస్టియన్ హార్నర్, ఆండ్రియా స్టెల్లా పేర్లు వినిపిస్తున్నాయి."
+      "h": "యుద్ధంలోనే అతిపెద్ద ఖైదీల మార్పిడి — పండుగలకు మూడు కాల్పుల విరమణలు",
+      "s": "రష్యా, ఉక్రెయిన్ మంగళవారం చెరో 500 మంది యుద్ధ ఖైదీలను విడుదల చేశాయి; మొత్తం 1,702 మంది చొప్పున మార్పిడి జరుగుతుందని ట్రంప్ తెలిపారు. క్రిస్మస్, న్యూ ఇయర్, ఆర్థడాక్స్ క్రిస్మస్ సమయంలో మూడు విడతల కాల్పుల విరమణకూ ఇరుపక్షాలు అంగీకరించాయి."
      },
-     "url": "https://www.formula1.com/en/latest/article/analysis-why-vasseur-has-decided-to-walk-away-from-ferrari-on-his-own-terms.3qMCaRCX9s8FMyjfWcCww8",
+     "url": "https://www.arabnews.com/world/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays-3016486",
+     "when": "Dec 15"
+    },
+    {
+     "en": {
+      "h": "No rain all November: El Niño hands Fiji a 112-year record",
+      "s": "Fiji's Ba town recorded zero rain all November, matching a 1914 low, as the strongest El Niño since 1950 grips the Pacific. A national disaster is in force and over 2 million litres of water have been trucked in."
+     },
+     "img": {
+      "credit": "redcharlie / Unsplash",
+      "url": "https://images.unsplash.com/photo-1549885606-bbc17accf949?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Aaj Tak",
+     "te": {
+      "h": "112 ఏళ్ల రికార్డు: నవంబర్‌లో ఒక్క చుక్క వాన పడని ఫిజీ పట్టణం",
+      "s": "బలమైన ఎల్ నినో ప్రభావంతో ఫిజీలోని బా పట్టణంలో నవంబర్ నెలంతా వర్షమే పడలేదు — 1914 తర్వాత ఇదే తొలిసారి. జాతీయ విపత్తు ప్రకటించిన ప్రభుత్వం ట్యాంకర్లతో 20 లక్షల లీటర్లకు పైగా నీరు సరఫరా చేసింది."
+     },
+     "url": "https://www.aajtak.in/science/story/fiji-zero-rainfall-november-2026-112-year-record-el-nino-drought-dskc-2722236-2026-12-15",
+     "when": "Dec 15"
+    },
+    {
+     "en": {
+      "h": "China's deadliest quake of 2026 kills 62 in Gansu",
+      "s": "A magnitude 5.8 tremor struck Huining county in northwest China before dawn on Monday, killing at least 62 people and injuring more than 116. Displaced families now face sub-zero nights."
+     },
+     "img": {
+      "credit": "Aaron Greenwood / Unsplash",
+      "url": "https://images.unsplash.com/photo-1571130504288-7d938827dbbc?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Al Jazeera",
+     "te": {
+      "h": "చైనాలో భూకంపం: గన్సులో 62 మంది మృతి",
+      "s": "వాయవ్య చైనాలోని గన్సు ప్రావిన్స్ హుయినింగ్ కౌంటీలో సోమవారం తెల్లవారుజామున 5.8 తీవ్రతతో భూకంపం సంభవించింది. కనీసం 62 మంది మరణించగా, 116 మందికి పైగా గాయపడ్డారు; ఈ ఏడాది చైనాలో ఇదే అత్యంత ప్రాణాంతక భూకంపం."
+     },
+     "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
      "when": "Dec 14"
-    },
-    {
-     "en": {
-      "h": "Heart emojis, not warrants: ICE agents' startling court admission",
-      "s": "ICE agents told a San Francisco federal court that Bay Area arrests went ahead after colleagues sent heart emojis on Microsoft Teams, before warrants were seen. One warrant was signed about three minutes after an arrest."
-     },
-     "img": {
-      "credit": "David Vives / Unsplash",
-      "url": "https://images.unsplash.com/photo-1601055653813-fc11a993b8bc?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "ABC7 News",
-     "te": {
-      "h": "వారెంట్ కాదు, ‘హార్ట్ ఎమోజీ’తోనే అరెస్టులు: కోర్టులో ICE అధికారులు",
-      "s": "బే ఏరియాలో వలసదారుల అరెస్టులకు ముందు వారెంట్లు చూడలేదని, మైక్రోసాఫ్ట్ టీమ్స్‌లో వచ్చిన హార్ట్ ఎమోజీనే సిగ్నల్‌గా తీసుకున్నామని ICE ఏజెంట్లు శాన్‌ఫ్రాన్సిస్కో ఫెడరల్ కోర్టులో చెప్పారు. ఒక వారెంట్‌పై అరెస్టు జరిగిన మూడు నిమిషాల తర్వాత సంతకం అయింది."
-     },
-     "url": "https://abc7news.com/post/ice-agents-say-heart-emojis-microsoft-teams-prompted-bay-area-arrests-before-saw-warrants/20163345/",
-     "when": "Dec 15"
-    },
-    {
-     "en": {
-      "h": "Israel finally orders independent probe into October 7 failures",
-      "s": "New PM Gadi Eisenkot moved to set up a state commission of inquiry into the failures before the 2023 Hamas attack — long demanded by victims' families. Its members are named by the Supreme Court president."
-     },
-     "img": {
-      "credit": "Raimond Klavins / Unsplash",
-      "url": "https://images.unsplash.com/photo-1614517453351-6c1522fc7a56?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "Euronews",
-     "te": {
-      "h": "అక్టోబర్ 7 వైఫల్యాలపై ఇజ్రాయెల్ ప్రభుత్వ విచారణ కమిషన్",
-      "s": "2023 హమాస్ దాడికి ముందు జరిగిన లోపాలను తేల్చేందుకు కొత్త ప్రధాని గాడి ఐసెన్‌కోట్ స్వతంత్ర ప్రభుత్వ విచారణ కమిషన్ ఏర్పాటుకు చర్యలు తీసుకున్నారు. బాధిత కుటుంబాలు ఏళ్లుగా దీనికోసం డిమాండ్ చేస్తున్నాయి."
-     },
-     "url": "https://euronews.com/2026/12/13/israeli-pm-eisenkot-moves-to-establish-state-commission-of-inquiry-into-7-october-attacks",
-     "when": "Dec 13"
-    },
-    {
-     "en": {
-      "h": "North Korea puts Japan's new missile bases in its crosshairs",
-      "s": "After Japan deployed hypersonic glide weapons in Hokkaido, Pyongyang said those sites will be added to its strategic weapons' target list."
-     },
-     "img": {
-      "credit": "Chen Li / Unsplash",
-      "url": "https://images.unsplash.com/photo-1775441536628-e257e325c4d3?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "The Star (Reuters)",
-     "te": {
-      "h": "జపాన్ క్షిపణి స్థావరాలే మా లక్ష్యం: ఉత్తర కొరియా హెచ్చరిక",
-      "s": "హొక్కైడోలో జపాన్ హైపర్‌సోనిక్ ఆయుధాలను మోహరించడంతో, ఆ స్థావరాలను తమ వ్యూహాత్మక ఆయుధాల లక్ష్యాల జాబితాలో చేరుస్తామని ఉత్తర కొరియా ప్రకటించింది."
-     },
-     "url": "https://www.thestar.com.my/news/world/2026/12/13/north-korea-warns-japan039s-missile-deployments-will-become-targets-for-its-strategic-weapons",
-     "when": "Dec 13"
     }
    ]
   },
@@ -94,83 +94,87 @@
    "items": [
     {
      "en": {
-      "h": "Sai Sudharsan's 231 beats Sooryavanshi's six-storm in 840-run thriller",
-      "s": "On his captaincy debut, Sai Sudharsan hammered 231 off 153 balls as Tamil Nadu made 422/6 in the Vijay Hazare Trophy. Teen Vaibhav Sooryavanshi's 42-ball ton kept Bihar alive, but they fell four runs short at 418/8."
+      "h": "Must-win in Bengaluru: India face Sri Lanka in 2nd ODI today",
+      "s": "Sri Lanka lead 1-0 after a big win in Visakhapatnam and can clinch their first bilateral ODI series in India at the Chinnaswamy from 2pm. Ishan Kishan is a fitness doubt after retiring hurt."
      },
      "img": {
       "credit": "Aditya Chandegara / Unsplash",
       "url": "https://images.unsplash.com/photo-1675693303492-9a5bc898bf94?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "Yahoo Sports",
+     "src": "ESPN",
      "te": {
-      "h": "సాయి సుదర్శన్ 231 తుఫాన్ — వైభవ్ 13 సిక్సర్ల సెంచరీ వృథా!",
-      "s": "విజయ్ హజారే ట్రోఫీలో కెప్టెన్‌గా తొలి మ్యాచ్‌లోనే సాయి సుదర్శన్ 153 బంతుల్లో 231 పరుగులు బాదడంతో తమిళనాడు 422/6 చేసింది. 15 ఏళ్ల వైభవ్ సూర్యవంశీ 42 బంతుల సెంచరీతో బిహార్ పోరాడినా, 418/8 వద్ద ఆగి 4 పరుగుల తేడాతో ఓడింది."
+      "h": "సిరీస్ కాపాడుకునే పోరు: బెంగళూరులో నేడు శ్రీలంకతో టీమిండియా రెండో వన్డే",
+      "s": "వైజాగ్‌లో తొలి వన్డేలో ఓడిన భారత్ 0-1తో వెనుకబడింది; నేడు మధ్యాహ్నం 2 గంటలకు చిన్నస్వామి స్టేడియంలో మ్యాచ్. ఇక్కడ గెలిస్తే భారత్‌లో తొలిసారి ద్వైపాక్షిక వన్డే సిరీస్ లంక సొంతమవుతుంది; ఇషాన్ కిషన్ ఫిట్‌నెస్‌పై సందేహం."
      },
-     "url": "https://sports.yahoo.com/cricket/articles/vaibhav-sooryavanshis-record-breaking-captaincy-193600000.html",
-     "when": "Dec 14"
+     "url": "https://www.espn.in/cricket/series/24286/preview/1529236/india-vs-sri-lanka-2nd-odi-24286",
+     "when": "Dec 16"
     },
     {
      "en": {
-      "h": "Stars swap IPL for PSL — Irfan Pathan says 'IPL is the shark'",
-      "s": "Mitchell Marsh and Marco Jansen quit the IPL while Fraser-McGurk and Sikandar Raza signed PSL deals. Ahead of Wednesday's auction, Pathan insisted the IPL will only grow bigger and stronger."
-     },
-     "img": {
-      "credit": "Alessandro Bogliari / Unsplash",
-      "url": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "The Tribune (ANI)",
-     "te": {
-      "h": "IPL వదిలి PSL వైపు స్టార్లు — ‘IPLయే షార్క్’ అన్న ఇర్ఫాన్ పఠాన్",
-      "s": "మిచెల్ మార్ష్, మార్కో యాన్సెన్ IPLకు గుడ్‌బై చెప్పగా, ఫ్రేజర్-మెక్‌గర్క్, సికందర్ రజా PSL ఒప్పందాలు చేసుకున్నారు. బుధవారం వేలానికి ముందు, IPL మరింత పెద్దదవుతుందని ఇర్ఫాన్ పఠాన్ అన్నారు."
-     },
-     "url": "https://www.tribuneindia.com/news/sports/ipl-is-not-going-anywhere-regardless-of-occasional-challenges-irfan-pathan-amid-recent-player-withdrawals-from-auction/",
-     "when": "Dec 15"
-    },
-    {
-     "en": {
-      "h": "Deepam row: Supreme Court slams Tamil Nadu officials over lamp order",
-      "s": "The Supreme Court said officials appeared to have wilfully defied its order to light the lamp on Thiruparankundram hill, calling the Madurai Collector's affidavit shocking. TN's Chief Secretary and DGP must appear in person on January 11."
-     },
-     "src": "The South First",
-     "te": {
-      "h": "తిరుప్పరంకుండ్రం దీపం వివాదం: TN అధికారులపై సుప్రీం ఆగ్రహం",
-      "s": "కొండపై దీపం వెలిగించాలన్న తమ ఆదేశాన్ని అధికారులు కావాలనే ఉల్లంఘించినట్లు కనిపిస్తోందని సుప్రీంకోర్టు వ్యాఖ్యానించింది. జనవరి 11న జరిగే తదుపరి విచారణకు తమిళనాడు సీఎస్, డీజీపీ స్వయంగా హాజరుకావాలని ఆదేశించింది."
-     },
-     "url": "https://thesouthfirst.com/tamilnadu/thiruparankundram-row-sc-slams-madurai-collectors-affidavit-says-officials-appear-to-have-wilfully-defied-its-order/",
-     "when": "Dec 15"
-    },
-    {
-     "en": {
-      "h": "Bengal mine blast: 51 still trapped as anguished families clash with police",
-      "s": "Fifty-one workers remain trapped underground after the Paschim Bardhaman mine explosion, with five rescued so far. Relatives angry over slow rescue work clashed with police."
-     },
-     "img": {
-      "credit": "Abdul Basit / Unsplash",
-      "url": "https://images.unsplash.com/photo-1680463990599-9d318aaecf71?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "The Hans India",
-     "te": {
-      "h": "బెంగాల్ బొగ్గు గని పేలుడు: లోపలే 51 మంది, కుటుంబాల ఆగ్రహం",
-      "s": "పశ్చిమ బర్ధమాన్‌లో గని పేలుడు తర్వాత ఇంకా 51 మంది కార్మికులు భూగర్భంలో చిక్కుకుని ఉన్నారు; ఐదుగురిని కాపాడారు. సహాయక చర్యల ఆలస్యంపై కుటుంబాలు పోలీసులతో ఘర్షణకు దిగాయి."
-     },
-     "url": "https://www.thehansindia.com/news/national/bengal-coal-mine-blast-families-of-trapped-workers-clash-with-police-over-rescue-delay-1151514",
-     "when": "Dec 14"
-    },
-    {
-     "en": {
-      "h": "SRK's 'King' trailer is out — Suhana Khan's big-screen debut",
-      "s": "Siddharth Anand's revenge action drama stars Shah Rukh Khan alongside Suhana Khan in her theatrical debut. It releases worldwide on December 24 in Hindi, Telugu and Tamil."
+      "h": "'Avengers: Doomsday' smashes India pre-sales record, opens tomorrow",
+      "s": "Marvel's big crossover lands in India on December 17, a day before the world, with advance bookings past ₹176 crore — ahead of Dhurandhar 2's record. Opening-day sales alone top ₹75 crore."
      },
      "img": {
       "credit": "Zhyar Ibrahim / Unsplash",
       "url": "https://images.unsplash.com/photo-1688678004647-945d5aaf91c1?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "Telugu360",
+     "src": "Esquire India",
      "te": {
-      "h": "షారుఖ్ ‘కింగ్’ ట్రైలర్ వచ్చేసింది — సుహానా ఖాన్ ఎంట్రీ",
-      "s": "సిద్ధార్థ్ ఆనంద్ దర్శకత్వంలో వస్తున్న రివెంజ్ యాక్షన్ డ్రామా ‘కింగ్’లో సుహానా ఖాన్ తొలిసారి వెండితెరపై కనిపించనున్నారు. హిందీ, తెలుగు, తమిళంలో డిసెంబర్ 24న విడుదల."
+      "h": "'అవెంజర్స్: డూమ్స్‌డే' రికార్డు బుకింగ్స్ — రేపే భారత్‌లో విడుదల",
+      "s": "ప్రపంచవ్యాప్త విడుదలకు ఒక రోజు ముందే, డిసెంబర్ 17న భారత్‌లో వస్తున్న మార్వెల్ సినిమా ముందస్తు బుకింగ్స్ రూ.176 కోట్లు దాటి 'ధురంధర్ 2' రికార్డును అధిగమించాయి. తొలి రోజుకే రూ.75 కోట్లకు పైగా టికెట్లు అమ్ముడయ్యాయి."
      },
-     "url": "https://www.telugu360.com/srks-king-trailer-action-packed-revenge-drama/",
+     "url": "https://www.esquireindia.co.in/entertainment/at-the-movies/avengers-doomsday-advance-booking-beats-dhurandhar-2-record-in-india-crosses-rs-176-crore",
+     "when": "Dec 15"
+    },
+    {
+     "en": {
+      "h": "Bengal mine blast: 5 dead, 50-plus trapped as Army joins rescue",
+      "s": "Four more bodies were recovered from the Chinakuri coal mine near Asansol, taking the toll to five, with about 53 miners still feared trapped. Army teams and Australian rescue experts are joining the effort amid toxic gas."
+     },
+     "img": {
+      "credit": "Abdul Basit / Unsplash",
+      "url": "https://images.unsplash.com/photo-1680463990599-9d318aaecf71?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Asianet Newsable",
+     "te": {
+      "h": "బెంగాల్ బొగ్గు గని పేలుడు: 5 మృతి, 50 మందికి పైగా లోపలే — సైన్యం రంగంలోకి",
+      "s": "అసన్సోల్ సమీపంలోని చినాకురి గనిలో ఆదివారం జరిగిన పేలుడు తర్వాత నాలుగు మృతదేహాలు లభ్యమై మృతుల సంఖ్య 5కి చేరింది. విషవాయువులు, శిథిలాల మధ్య సహాయక చర్యలకు సైన్యం, ఆస్ట్రేలియా నిపుణుల బృందం తోడవుతున్నాయి."
+     },
+     "url": "https://newsable.asianetnews.com/gallery/india/west-bengal-coal-mine-blast-update-death-toll-rises-many-trapped-army-australian-experts-to-join-chinakuri-mine-rescue-vpfvom4",
+     "when": "Dec 15"
+    },
+    {
+     "en": {
+      "h": "Good news for farmers: IMD sees normal-plus monsoon in 2027",
+      "s": "El Niño should last until May and fade by June, so India is likely to get normal or above-normal rain next monsoon, the IMD said. It warned of more heatwaves from March to May."
+     },
+     "img": {
+      "credit": "engin akyurt / Unsplash",
+      "url": "https://images.unsplash.com/photo-1769411972457-e89bb3350ac6?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "The Tribune",
+     "te": {
+      "h": "శుభవార్త: 2027లో సాధారణం లేదా అంతకు మించి వర్షాలు — IMD",
+      "s": "ఎల్ నినో మే 2027 వరకు కొనసాగి జూన్ నాటికి బలహీనపడుతుందని, వచ్చే రుతుపవనాల్లో లోటు వర్షపాతం ఉండదని IMD తెలిపింది. అయితే మార్చి–మే మధ్య వడగాలులు ఎక్కువగా ఉండొచ్చని హెచ్చరించింది."
+     },
+     "url": "https://www.tribuneindia.com/news/india/el-nino-conditions-to-persist-till-may-2027-india-likely-to-get-normal-or-above-normal-monsoon-imd",
+     "when": "Dec 15"
+    },
+    {
+     "en": {
+      "h": "Gujarat clears 410-km Namo Shakti Expressway worth ₹37,572 crore",
+      "s": "CM Bhupendra Patel approved the alignment of a four-lane expressway from Deesa to Pipavav port through nine districts. The state says it will roughly halve travel time and create lakhs of jobs."
+     },
+     "img": {
+      "credit": "Bernd Dittrich / Unsplash",
+      "url": "https://images.unsplash.com/photo-1708109353962-3b8262147aa6?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Sandesh",
+     "te": {
+      "h": "గుజరాత్‌లో 410 కి.మీ. 'నమో శక్తి' ఎక్స్‌ప్రెస్‌వేకు గ్రీన్ సిగ్నల్",
+      "s": "దీసా నుంచి పిపావావ్ పోర్టు వరకు 9 జిల్లాల మీదుగా సుమారు రూ.37,572 కోట్లతో నాలుగు వరుసల ఎక్స్‌ప్రెస్‌వే అలైన్‌మెంట్‌కు సీఎం భూపేంద్ర పటేల్ ఆమోదం తెలిపారు. ప్రయాణ సమయం సగానికి తగ్గుతుందని ప్రభుత్వం చెబుతోంది."
+     },
+     "url": "https://sandesh.com/gujarat/news/gandhinagar/gujarat-namo-shakti-expressway-deesa-to-pipavav-410-km",
      "when": "Dec 15"
     }
    ]
@@ -179,88 +183,88 @@
    "items": [
     {
      "en": {
-      "h": "Nandi Awards are back after 15 years: Rajamouli, Mahesh, Prabhas honoured",
-      "s": "Andhra Pradesh revived the Nandi Awards in Vijayawada, the first since bifurcation, honouring 2012–16 winners. Rajamouli won Best Director, with Best Actor going to Nani, Prabhas, Balakrishna, Mahesh Babu and Jr NTR across the years."
+      "h": "Prabhas fans wait again: 'Fauzi' pushed to April 14",
+      "s": "Hanu Raghavapudi's 1940s-set action drama starring Prabhas will now release worldwide on April 14, 2027. It was first slated for December 3 and then March 19."
      },
      "img": {
-      "credit": "Liana S / Unsplash",
-      "url": "https://images.unsplash.com/photo-1761998535969-11ca31e89f78?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "Hindustan Times",
-     "te": {
-      "h": "15 ఏళ్ల తర్వాత నంది అవార్డుల పండుగ — రాజమౌళి, మహేశ్, ప్రభాస్‌కు పట్టం",
-      "s": "రాష్ట్ర విభజన తర్వాత తొలిసారి విజయవాడలో నంది అవార్డులు ప్రదానం చేశారు. 2012-16 విజేతల్లో రాజమౌళి ఉత్తమ దర్శకుడిగా, నాని, ప్రభాస్, బాలకృష్ణ, మహేశ్ బాబు, ఎన్టీఆర్ ఉత్తమ నటులుగా నిలిచారు."
-     },
-     "url": "https://www.hindustantimes.com/entertainment/telugu-cinema/nandi-awards-revived-after-state-bifurcation-list-of-winners-from-2012-to-2016-led-by-ss-rajamouli-mahesh-babu-prabhas-101797241350515.html",
-     "when": "Dec 14"
-    },
-    {
-     "en": {
-      "h": "Mahesh Babu: my 'Varanasi' hero is an Indiana Jones-style adventurer",
-      "s": "Mahesh Babu says he plays Rudhra, a present-day adventurer, in Rajamouli's 'Varanasi' — and appears as Lord Rama in part of the film, reportedly five to six times bigger in scope than RRR."
-     },
-     "img": {
-      "credit": "Amit Gaur / Unsplash",
-      "url": "https://images.unsplash.com/photo-1596097825168-c9b773f404ff?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "Telugu360",
-     "te": {
-      "h": "‘వారణాసి’లో ఇండియానా జోన్స్ తరహా పాత్ర: మహేశ్ బాబు",
-      "s": "రాజమౌళి ‘వారణాసి’లో తాను రుద్ర అనే సాహసికుడిగా, ఒక భాగంలో శ్రీరాముడిగా కనిపిస్తానని మహేశ్ బాబు వెల్లడించారు. ఈ సినిమా స్కేల్ RRR కంటే ఐదారు రెట్లు పెద్దదని సమాచారం."
-     },
-     "url": "https://www.telugu360.com/mahesh-babu-opens-about-his-role-in-varanasi/",
-     "when": "Dec 14"
-    },
-    {
-     "en": {
-      "h": "Nipah relief: no new cases in Telangana as 56 samples test negative",
-      "s": "All 56 samples tested on Monday came back negative and confirmed cases stay at seven. Health officials urge people to avoid raw toddy, neera and fruit bitten by bats."
-     },
-     "img": {
-      "credit": "Susanne Martinus / Unsplash",
-      "url": "https://images.unsplash.com/photo-1644231555058-8038a9a95a0b?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+      "credit": "Jakob Owens / Unsplash",
+      "url": "https://images.unsplash.com/photo-1632187981988-40f3cbaeef5e?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
      "src": "Telangana Today",
      "te": {
-      "h": "నిపా: తెలంగాణలో కొత్త కేసులు లేవు, 56 నమూనాలు నెగెటివ్",
-      "s": "సోమవారం పరీక్షించిన 56 నమూనాలూ నెగెటివ్ వచ్చాయి; మొత్తం కేసులు ఏడు వద్దే ఉన్నాయి. పచ్చి కల్లు, నీరా, గబ్బిలాలు కొరికిన పండ్లకు దూరంగా ఉండాలని వైద్యశాఖ సూచించింది."
+      "h": "ప్రభాస్ ఫ్యాన్స్‌కు మళ్లీ నిరీక్షణ: 'ఫౌజీ' ఏప్రిల్ 14కు వాయిదా",
+      "s": "హను రాఘవపూడి దర్శకత్వంలో ప్రభాస్ నటిస్తున్న పీరియడ్ యాక్షన్ డ్రామా 'ఫౌజీ' మళ్లీ వాయిదా పడి 2027 ఏప్రిల్ 14న ప్రపంచవ్యాప్తంగా విడుదల కానుంది. మొదట డిసెంబర్ 3, తర్వాత మార్చి 19గా ప్రకటించిన తేదీలు మారాయి."
      },
-     "url": "https://telanganatoday.com/page-1-3-no-fresh-nipah-cases-in-telangana",
-     "when": "Dec 14"
+     "url": "https://telanganatoday.com/prabhas-starrer-fauzi-postponed-again-set-for-april-14-release",
+     "when": "Dec 15"
     },
     {
      "en": {
-      "h": "Tiger 'Explorer' swims into Telangana after a 700-km road trip",
-      "s": "The radio-collared tiger from Maharashtra's Tadoba reserve crossed the Krishna from Andhra Pradesh and headed towards Nagarjuna Sagar. Forest teams are tracking it by GPS."
+      "h": "'Pelli Choopulu' sweeps five Nandi Awards; Vijay Deverakonda best actor",
+      "s": "The AP government's 2016 Nandi Awards gave the rom-com best film, director (Tharun Bhascker), actor (Vijay Deverakonda), actress (Ritu Varma) and producer. Vijay thanked the state government."
      },
      "img": {
-      "credit": "Benjamin Raffetseder / Unsplash",
-      "url": "https://images.unsplash.com/photo-1537616930345-1d330ad3e0a9?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+      "credit": "Giorgio Trovato / Unsplash",
+      "url": "https://images.unsplash.com/photo-1578269174936-2709b6aeb913?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
      "src": "Telangana Today (IANS)",
      "te": {
-      "h": "700 కి.మీ. ప్రయాణం: కృష్ణా దాటి తెలంగాణలోకి ‘ఎక్స్‌ప్లోరర్’ పులి",
-      "s": "మహారాష్ట్ర తడోబా నుంచి నాలుగు రాష్ట్రాలు తిరిగిన రేడియో కాలర్ పులి ‘ఎక్స్‌ప్లోరర్’ ఏపీ నుంచి కృష్ణా నది దాటి నాగార్జునసాగర్ వైపు వచ్చింది. అటవీ బృందాలు GPSతో గమనిస్తున్నాయి."
+      "h": "'పెళ్లి చూపులు'కు ఐదు నంది అవార్డులు — ఉత్తమ నటుడు విజయ్ దేవరకొండ",
+      "s": "ఏపీ ప్రభుత్వం ప్రకటించిన 2016 నంది అవార్డుల్లో 'పెళ్లి చూపులు' ఉత్తమ చిత్రం, దర్శకుడు (తరుణ్ భాస్కర్), నటుడు (విజయ్ దేవరకొండ), నటి (రీతూ వర్మ), నిర్మాత అవార్డులు గెలుచుకుంది. ప్రభుత్వానికి విజయ్ కృతజ్ఞతలు తెలిపారు."
      },
-     "url": "https://telanganatoday.com/tiger-explorer-enters-telangana-from-andhra-pradesh",
-     "when": "Dec 14"
+     "url": "https://telanganatoday.com/pelli-choopulu-wins-five-nandi-awards-vijay-deverakonda-thanks-ap-government",
+     "when": "Dec 15"
     },
     {
      "en": {
-      "h": "Made in Hyderabad: Olectra rolls out its 5,000th electric bus",
-      "s": "Olectra says it is the first Indian e-bus maker to hit the milestone. Its buses run in over 55 cities and have clocked more than 800 million km."
+      "h": "Dense fog wraps Hyderabad this morning — drive slow",
+      "s": "Very dense fog is forecast from 5am to 9am over Hyderabad, Warangal, Khammam, Nalgonda and Rangareddy, with commuters on the Vijayawada–Warangal highway urged to take care. Lows dip to 16–18°C in the city and 11°C up north."
      },
      "img": {
-      "credit": "LEDC / Unsplash",
-      "url": "https://images.unsplash.com/photo-1764885449802-827627bf58ce?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+      "credit": "Wes Hicks / Unsplash",
+      "url": "https://images.unsplash.com/photo-1522845777697-1268ca217995?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "Telangana Today",
+     "src": "The Daily Pioneer",
      "te": {
-      "h": "హైదరాబాద్ ప్లాంట్ నుంచి 5,000వ ఎలక్ట్రిక్ బస్సు: ఒలెక్ట్రా రికార్డు",
-      "s": "ఈ మైలురాయిని చేరిన తొలి భారతీయ ఈ-బస్ తయారీదారు తామేనని ఒలెక్ట్రా తెలిపింది. 55కి పైగా నగరాల్లో తిరుగుతున్న ఈ బస్సులు 80 కోట్ల కి.మీ.కు పైగా ప్రయాణించాయి."
+      "h": "హైదరాబాద్‌ను కమ్మేసిన పొగమంచు — ఉదయం ప్రయాణాల్లో జాగ్రత్త",
+      "s": "బుధవారం ఉదయం 5–9 గంటల మధ్య హైదరాబాద్ సహా వరంగల్, ఖమ్మం, నల్గొండ, రంగారెడ్డి జిల్లాల్లో దట్టమైన పొగమంచు ఉంటుందని అంచనా. నగరంలో కనిష్ఠ ఉష్ణోగ్రత 16–18°C, ఉత్తర తెలంగాణలో 11°C వరకు పడిపోవచ్చు."
      },
-     "url": "https://telanganatoday.com/olectra-rolls-out-5-000th-electric-bus-for-web",
-     "when": "Dec 14"
+     "url": "https://dailypioneer.com/weather/telangana-weather-forecast-fog-cold-conditions-december-16",
+     "when": "Dec 16"
+    },
+    {
+     "en": {
+      "h": "Hyderabad water cut today: 10-hour shutdown in 30 areas",
+      "s": "Supply stops from 10am to 8pm on Wednesday for Krishna scheme repairs. Gachibowli, Madhapur, Jubilee Hills, Attapur and Shamshabad are among the areas hit — store water in advance."
+     },
+     "img": {
+      "credit": "Clay Banks / Unsplash",
+      "url": "https://images.unsplash.com/photo-1770941326576-eb1520695ec8?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "The Hans India",
+     "te": {
+      "h": "హైదరాబాద్‌లో నేడు 10 గంటలు నీటి సరఫరా బంద్ — 30 ప్రాంతాలపై ప్రభావం",
+      "s": "కృష్ణా తాగునీటి పథకం మరమ్మతుల కారణంగా బుధవారం ఉదయం 10 నుంచి రాత్రి 8 వరకు సరఫరా నిలిచిపోతుంది. గచ్చిబౌలి, మాదాపూర్, జూబ్లీహిల్స్, అత్తాపూర్, శంషాబాద్ సహా పలు ప్రాంతాల వారు ముందే నీళ్లు నిల్వ చేసుకోవాలి."
+     },
+     "url": "https://www.thehansindia.com/news/cities/hyderabad/hyderabad-water-shutdown-december-16-check-30-affected-areas-1151829",
+     "when": "Dec 15"
+    },
+    {
+     "en": {
+      "h": "Jio Smart School launches in Telangana to digitise classrooms",
+      "s": "Jio's new platform bundles connected classrooms, cloud PCs, school administration and internet access, with Embibe learning content. It rolled out in Telangana under an MoU with the state."
+     },
+     "img": {
+      "credit": "RUT MIIT / Unsplash",
+      "url": "https://images.unsplash.com/photo-1643199187247-b3b6009bf0bb?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Asianet News Telugu",
+     "te": {
+      "h": "తెలంగాణలో 'జియో స్మార్ట్ స్కూల్' — తరగతి గదులకు డిజిటల్ హంగులు",
+      "s": "బోధన, క్లౌడ్ కంప్యూటింగ్, పాఠశాల నిర్వహణ, ఇంటర్నెట్‌ను ఒకే వేదికపైకి తెచ్చే జియో స్మార్ట్ స్కూల్ కార్యక్రమం తెలంగాణలో ప్రారంభమైంది. JioPC, అడ్మిషన్లు–ఫీజులు–హాజరు నిర్వహణ, జియో ఎంబిబే బోధనా వనరులు ఇందులో భాగం."
+     },
+     "url": "https://telugu.asianetnews.com/telangana/hyderabad-jio-smart-school-launched-in-telangana-to-boost-digital-education-articleshow-uumgxrm",
+     "when": "Dec 15"
     }
    ]
   },
@@ -268,88 +272,88 @@
    "items": [
     {
      "en": {
-      "h": "AI-powered hackers breach 80 US government systems, NASA among them",
-      "s": "Attackers used an AI hacking tool to exploit an unpatched Microsoft web-server flaw, hitting at least 80 government systems including NASA. Seven states pulled unemployment portals offline."
+      "h": "Google's Gemini agent now runs errands for you in the background",
+      "s": "A new Agent tab in the Gemini app plugs into Gmail, Calendar and Drive, runs web tasks in secure cloud machines and sends a personal morning briefing. Purchases and messages still need your OK; it starts in the US, Canada, Australia and South Korea."
      },
      "img": {
-      "credit": "Clint Patterson / Unsplash",
-      "url": "https://images.unsplash.com/photo-1562813733-b31f71025d54?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+      "credit": "Artem Maltsev / Unsplash",
+      "url": "https://images.unsplash.com/photo-1554495498-b2d057960af4?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "TechCrunch",
+     "src": "The Decoder",
      "te": {
-      "h": "AI హ్యాకింగ్ దాడులు: NASA సహా 80 అమెరికా ప్రభుత్వ సైట్లలోకి చొరబాటు",
-      "s": "మైక్రోసాఫ్ట్ వెబ్ సర్వర్‌లో ప్యాచ్ వేయని లోపాన్ని AI ఆధారిత హ్యాకింగ్ టూల్‌తో వాడుకుని కనీసం 80 ప్రభుత్వ వ్యవస్థలపై దాడి జరిగింది. ఏడు రాష్ట్రాలు నిరుద్యోగ భృతి పోర్టళ్లను మూసేశాయి."
+      "h": "మీ బదులు పనులు చేసే గూగుల్ 'జెమినై ఏజెంట్' వచ్చేసింది",
+      "s": "జిమెయిల్, క్యాలెండర్, డ్రైవ్‌లతో అనుసంధానమై బ్యాక్‌గ్రౌండ్‌లో వెబ్ పనులు పూర్తి చేసి, ఉదయాన్నే వ్యక్తిగత బ్రీఫింగ్ పంపే ఏజెంట్‌ను గూగుల్ విడుదల చేసింది. కొనుగోళ్లు, మెసేజ్‌లు పంపడం వంటి కీలక దశలకు యూజర్ అనుమతి తప్పనిసరి."
      },
-     "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+     "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
      "when": "Dec 14"
     },
     {
      "en": {
-      "h": "Describe it, get it: Claude now builds home-screen widgets",
-      "s": "Anthropic's Claude can now create custom widgets for iOS and Android from a plain description, no app store needed. It's available to Pro, Max and Ultra subscribers."
+      "h": "Math shock: OpenAI says its AI proved Beal's conjecture",
+      "s": "OpenAI released a manuscript in which an internal model claims a proof of the decades-old number puzzle, with the central theorem machine-checked in Lean. Mathematicians have yet to vet the full work."
      },
      "img": {
-      "credit": "The Average Tech Guy / Unsplash",
-      "url": "https://images.unsplash.com/photo-1596742578443-7682ef5251cd?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+      "credit": "Thomas T. / Unsplash",
+      "url": "https://images.unsplash.com/photo-1635372722656-389f87a941b7?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "TechCrunch",
+     "src": "Unite.AI",
      "te": {
-      "h": "చెప్పండి చాలు: ఫోన్ హోమ్ స్క్రీన్ విడ్జెట్‌లు తయారుచేసే Claude",
-      "s": "మీకు కావాల్సిన విడ్జెట్‌ను వర్ణిస్తే Claude దాన్ని iOS, ఆండ్రాయిడ్ హోమ్ స్క్రీన్ కోసం తయారుచేస్తుంది. Pro, Max, Ultra సబ్‌స్క్రైబర్లకు అందుబాటులో ఉంది."
+      "h": "గణిత సంచలనం: బీల్ కంజెక్చర్‌ను AI నిరూపించిందంటున్న OpenAI",
+      "s": "దశాబ్దాలుగా పరిష్కారం కాని బీల్ కంజెక్చర్‌కు తమ అంతర్గత AI మోడల్ నిరూపణ రూపొందించిందని OpenAI 45 పేజీల పత్రాన్ని విడుదల చేసింది. ప్రధాన సిద్ధాంతాన్ని Lean సాఫ్ట్‌వేర్ ధృవీకరించినా, గణిత నిపుణుల పరిశీలన ఇంకా జరగాల్సి ఉంది."
      },
-     "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+     "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
      "when": "Dec 15"
     },
     {
      "en": {
-      "h": "TikTok lands on Disney+, starting with 'Avengers' fan videos",
-      "s": "Under a new partnership, curated fan videos arrive this week on Disney+'s short-video feed 'Verts', led by clips on 'Avengers: Doomsday', which opens December 18."
+      "h": "Apple Intelligence finally lands in China, powered by Alibaba's Qwen",
+      "s": "With iOS 27.3, Chinese users get Live Translation, Writing Tools, Genmoji and smarter Siri typing, with Alibaba's Qwen model under the hood. The newest iOS 27 Siri features are not included yet."
      },
      "img": {
-      "credit": "Glenn Carstens-Peters / Unsplash",
-      "url": "https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+      "credit": "Ilan Michel / Unsplash",
+      "url": "https://images.unsplash.com/photo-1781030721209-747d353eed8d?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "TechCrunch",
+     "src": "MacRumors",
      "te": {
-      "h": "డిస్నీ+లో ఇక టిక్‌టాక్ వీడియోలు — మొదట ‘అవెంజర్స్’ ఫ్యాన్ క్లిప్స్",
-      "s": "టిక్‌టాక్‌తో భాగస్వామ్యంలో అభిమానుల వీడియోలు ఈ వారమే డిస్నీ+ షార్ట్ వీడియో ఫీడ్ ‘వర్ట్స్’లో వస్తాయి. డిసెంబర్ 18న విడుదలయ్యే ‘అవెంజర్స్: డూమ్స్‌డే’పై క్లిప్స్‌తో మొదలు."
+      "h": "చైనాలో అడుగుపెట్టిన యాపిల్ ఇంటెలిజెన్స్ — అలీబాబా 'క్వెన్' తోడుగా",
+      "s": "iOS 27.3 అప్‌డేట్‌తో చైనాలో యాపిల్ ఇంటెలిజెన్స్ ఫీచర్లు అందుబాటులోకి వచ్చాయి; అక్కడ సిరి, రైటింగ్ టూల్స్ అలీబాబా క్వెన్ మోడల్‌తో పనిచేస్తాయి. లైవ్ ట్రాన్స్‌లేషన్, జెన్‌మోజీ, మెయిల్ సమ్మరీలు వంటివి ఇందులో ఉన్నాయి."
      },
-     "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+     "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
      "when": "Dec 14"
     },
     {
      "en": {
-      "h": "No one at the wheel: Kodiak's driverless big rig hauls freight daily",
-      "s": "A Kodiak AI truck now carries Ikea freight between Dallas and Houston with nobody in the cab. The company aims for five driverless trucks on highways by year-end."
+      "h": "Talk, and it clicks: OpenAI's Skydive runs your computer by voice",
+      "s": "The new agent watches your screen and clicks, types and navigates on spoken commands — OpenAI says ten times faster than its earlier tools. It starts on the Mac ChatGPT app for Pro and Business Premium users."
      },
      "img": {
-      "credit": "Bhargav Panchal / Unsplash",
-      "url": "https://images.unsplash.com/photo-1766785368863-f2188a8c8b32?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+      "credit": "Dmitry Chernyshov / Unsplash",
+      "url": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "TechCrunch",
+     "src": "ITPro",
      "te": {
-      "h": "డ్రైవర్ లేని భారీ ట్రక్కు: టెక్సాస్ హైవేపై కోడియాక్ రోజువారీ సరుకు రవాణా",
-      "s": "కోడియాక్ AI ట్రక్కు క్యాబిన్‌లో ఎవరూ లేకుండానే డాలస్-హ్యూస్టన్ మధ్య ఐకియా సరుకు మోస్తోంది. ఈ ఏడాది చివరికి ఐదు డ్రైవర్‌లెస్ ట్రక్కులు నడపాలని కంపెనీ లక్ష్యం."
+      "h": "మాటలతోనే కంప్యూటర్ నడపండి: OpenAI కొత్త 'స్కైడైవ్'",
+      "s": "స్క్రీన్‌ను చూసి క్లిక్ చేయడం, టైప్ చేయడం వంటి పనులను వాయిస్ ఆదేశాలతో చేసే స్కైడైవ్ ఏజెంట్‌ను OpenAI ప్రారంభించింది. ప్రస్తుతం macOS ChatGPT యాప్‌లో ప్రో, బిజినెస్ ప్రీమియం యూజర్లకు మాత్రమే; విండోస్‌కూ త్వరలో."
      },
-     "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-     "when": "Dec 14"
+     "url": "https://www.itpro.com/artificial-intelligence/agentic-ai/everything-you-need-to-know-about-skydive-openais-new-computer-agent",
+     "when": "Dec 15"
     },
     {
      "en": {
-      "h": "Diamonds to cool AI chips: startup Kara raises $8.2 million",
-      "s": "Y Combinator startup Kara makes lab-grown diamond heat spreaders that pull heat off AI chips. CEO Aarin Jhaveri comes from a family diamond business."
+      "h": "Kling 4.5 makes 45-second AI videos in a single shot",
+      "s": "Kuaishou's new Kling model turns text or images into clips of up to 45 seconds, with lip-synced multilingual dialogue and a cheaper 480p draft mode before final 1080p renders."
      },
      "img": {
-      "credit": "Wim Hovens / Unsplash",
-      "url": "https://images.unsplash.com/photo-1679531751641-79f78cbb5c0b?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+      "credit": "Nathan Dumlao / Unsplash",
+      "url": "https://images.unsplash.com/photo-1580707221190-bd94d9087b7f?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "TechCrunch",
+     "src": "TechNode",
      "te": {
-      "h": "వజ్రాలతో AI చిప్‌లకు చల్లదనం: స్టార్టప్ కారాకు $8.2 మిలియన్లు",
-      "s": "ల్యాబ్‌లో పెంచిన వజ్రాలతో AI చిప్‌ల వేడిని తగ్గించే ‘హీట్ స్ప్రెడర్లు’ తయారుచేస్తున్న కారా స్టార్టప్ సీడ్ నిధులు సమీకరించింది. వజ్రాల వ్యాపార కుటుంబానికి చెందిన ఆరిన్ ఝవేరి దీని CEO."
+      "h": "ఒకేసారి 45 సెకన్ల AI వీడియో: క్లింగ్ 4.5 ప్రివ్యూ విడుదల",
+      "s": "కువైషౌకు చెందిన క్లింగ్ AI కొత్త మోడల్ టెక్స్ట్ లేదా ఫొటో నుంచి 45 సెకన్ల వరకు వీడియోను ఒకేసారి రూపొందిస్తుంది. చౌకైన 480p డ్రాఫ్ట్ మోడ్, లిప్ సింక్, ప్రాంతీయ యాసలతో డైలాగ్‌లు కూడా జోడించారు."
      },
-     "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-     "when": "Dec 14"
+     "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
+     "when": "Dec 15"
     }
    ]
   },
@@ -357,20 +361,37 @@
    "items": [
     {
      "en": {
-      "h": "Onions up 118%: retail inflation hits 25-month high of 6.17%",
-      "s": "November retail inflation rose to 6.17%, above the RBI's 6% ceiling for a second straight month. Food inflation hit 9.04%, with onion prices up 118% and garlic 66% from a year ago."
+      "h": "Wall Street rout: Dow sinks 780 points, wiping out 2026 gains",
+      "s": "Hotter-than-expected producer prices revived rate-hike fears, sending the Dow down 1.6% to 47,719 and the S&P 500 down 1.3%. Nvidia hit a new 2026 low while Oracle jumped 10% on strong results."
      },
      "img": {
-      "credit": "Thomas Martinsen / Unsplash",
-      "url": "https://images.unsplash.com/photo-1467019972079-a273e1bc9173?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+      "credit": "Tomas Eidsvold / Unsplash",
+      "url": "https://images.unsplash.com/photo-1631216166880-9e9b51577962?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "Outlook India",
+     "src": "Invezz",
      "te": {
-      "h": "ఉల్లి ధర రెట్టింపు! రిటైల్ ద్రవ్యోల్బణం 25 నెలల గరిష్ఠం 6.17%",
-      "s": "నవంబర్‌లో రిటైల్ ద్రవ్యోల్బణం 6.17%కి చేరి వరుసగా రెండో నెలా RBI పరిమితి 6%ను దాటింది. ఆహార ద్రవ్యోల్బణం 9.04% కాగా, ఉల్లి ధరలు ఏడాదిలో 118%, వెల్లుల్లి 66% పెరిగాయి."
+      "h": "వాల్ స్ట్రీట్ కుదేలు: డౌ 780 పాయింట్లు పతనం, ఈ ఏడాది లాభాలన్నీ ఆవిరి",
+      "s": "అంచనాలకు మించిన టోకు ధరల గణాంకాలతో వడ్డీ రేట్ల భయం పెరిగి డౌ జోన్స్ 1.6% పడి 47,719 వద్ద ముగిసింది. ఎన్విడియా షేరు 2026 కనిష్ఠానికి చేరగా, మంచి ఫలితాలతో ఒరాకిల్ 10% ఎగిసింది."
      },
-     "url": "https://www.outlookindia.com/national/india-retail-inflation-november-2026-cpi-food-prices",
-     "when": "Dec 14"
+     "url": "https://invezz.com/news/2026/12/15/dow-jones-falls-780-points-as-nvidia-slides-oracle-jumps-10/",
+     "when": "Dec 15"
+    },
+    {
+     "en": {
+      "h": "Buffett's will revealed: $20 million per child, the rest to charity",
+      "s": "The will of the investor, who died on December 1 aged 96, leaves $100 million to his wife and $20 million to each of his three children. Most of his roughly $160 billion fortune goes to charity, with gifts even for his neighbour and Berkshire staff."
+     },
+     "img": {
+      "credit": "Tim Umphreys / Unsplash",
+      "url": "https://images.unsplash.com/photo-1601780998888-0bfe1f4ca675?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Al Jazeera",
+     "te": {
+      "h": "వారెన్ బఫెట్ వీలునామా బహిర్గతం: పిల్లలకు చెరో $20 మిలియన్లు, మిగతాదంతా దానానికే",
+      "s": "డిసెంబర్ 1న 96 ఏళ్ల వయసులో మరణించిన బఫెట్ వీలునామా ప్రకారం భార్యకు $100 మిలియన్లు, ముగ్గురు పిల్లలకు చెరో $20 మిలియన్లు దక్కుతాయి. సుమారు $160 బిలియన్ల సంపదలో అత్యధికం దాతృత్వ సంస్థలకు; పొరుగువారికి, బెర్క్‌షైర్ సిబ్బందికీ కానుకలు."
+     },
+     "url": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed",
+     "when": "Dec 15"
     },
     {
      "en": {
@@ -391,54 +412,37 @@
     },
     {
      "en": {
-      "h": "Gold and silver dip: 24K at ₹12,791 a gram",
-      "s": "24-carat gold fell ₹55 to ₹12,791 a gram on Tuesday and 22-carat to ₹11,725. Silver dropped ₹5,000 to ₹1.65 lakh a kilo."
+      "h": "India–US trade deal signed: 18% tariff for 'Made in India'",
+      "s": "Modi and Trump sealed an interim trade pact at the Miami G20, cutting US tariffs on Indian goods to 18% from 50% with extra breaks for toys, leather and jewellery. India plans about $500 billion of US purchases over five years."
      },
      "img": {
-      "credit": "Nataliya Melnychuk / Unsplash",
-      "url": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+      "credit": "Foto K. / Unsplash",
+      "url": "https://images.unsplash.com/photo-1673896493356-6684ede37a7d?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "Upstox News",
+     "src": "Al Jazeera",
      "te": {
-      "h": "బంగారం, వెండి స్వల్పంగా తగ్గాయి: 24 క్యారెట్ గ్రాము ₹12,791",
-      "s": "మంగళవారం 24 క్యారెట్ బంగారం గ్రాముకు ₹55 తగ్గి ₹12,791కి, 22 క్యారెట్ ₹11,725కి చేరింది. వెండి కిలోకు ₹5,000 తగ్గి ₹1.65 లక్షలు పలికింది."
+      "h": "భారత్–అమెరికా వాణిజ్య ఒప్పందంపై సంతకాలు: 'మేడ్ ఇన్ ఇండియా'కు 18% సుంకం",
+      "s": "G20 సదస్సు సందర్భంగా మోదీ, ట్రంప్ సమక్షంలో మధ్యంతర వాణిజ్య ఒప్పందం కుదిరింది. అమెరికా సుంకం 50% నుంచి 18%కి తగ్గగా, బొమ్మలు, తోలు, వజ్రాభరణాలకు ప్రత్యేక రాయితీలు; భారత్ ఐదేళ్లలో సుమారు $500 బిలియన్ల అమెరికా వస్తువులు కొంటుంది."
      },
-     "url": "https://upstox.com/news/personal-finance/commodities/gold-and-silver-rates-dec-15-2026-24-k-at-12-791-per-gram-22-k-at-11-725-per-gram-check-city-wise-gold-prices/article-205062/",
-     "when": "Dec 15"
-    },
-    {
-     "en": {
-      "h": "Oracle flipped Microsoft's abandoned GPUs in 6.5 hours — at a premium",
-      "s": "Oracle says it resold a big GPU cluster Microsoft gave up at a 12% premium, with the new customer live within 6.5 hours. It also signed about $42 billion in new contracts this quarter."
-     },
-     "img": {
-      "credit": "İsmail Enes Ayhan / Unsplash",
-      "url": "https://images.unsplash.com/photo-1584169417032-d34e8d805e8b?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "TechCrunch",
-     "te": {
-      "h": "మైక్రోసాఫ్ట్ వదిలిన GPUలను 6.5 గంటల్లోనే అమ్మేసిన ఒరాకిల్",
-      "s": "మైక్రోసాఫ్ట్ వదులుకున్న భారీ GPU క్లస్టర్‌ను 12% అధిక ధరకు మరో కస్టమర్‌కు అందించామని ఒరాకిల్ తెలిపింది. ఈ త్రైమాసికంలో సుమారు $42 బిలియన్ల కొత్త ఒప్పందాలు కుదిరాయని చెప్పింది."
-     },
-     "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+     "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit",
      "when": "Dec 14"
     },
     {
      "en": {
-      "h": "IEA trims 2027 oil supply outlook as Gulf output slumps",
-      "s": "Global oil output fell 2.3 million barrels a day in November amid strikes on West Asian energy sites, and the IEA cut its 2027 supply forecast by 1.3 million barrels a day."
+      "h": "Onions up 118%: retail inflation hits 25-month high of 6.17%",
+      "s": "November retail inflation rose to 6.17%, above the RBI's 6% ceiling for a second straight month. Food inflation hit 9.04%, with onion prices up 118% and garlic 66% from a year ago."
      },
      "img": {
-      "credit": "Ben Wicks / Unsplash",
-      "url": "https://images.unsplash.com/photo-1648555394313-494797ad48fc?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+      "credit": "Thomas Martinsen / Unsplash",
+      "url": "https://images.unsplash.com/photo-1467019972079-a273e1bc9173?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "ThePrint",
+     "src": "Outlook India",
      "te": {
-      "h": "చమురు సరఫరా అంచనాకు కోత: 2027లోనూ కొరత తప్పదన్న IEA",
-      "s": "పశ్చిమాసియాలో ఇంధన కేంద్రాలపై దాడులతో నవంబర్‌లో ప్రపంచ చమురు ఉత్పత్తి రోజుకు 23 లక్షల బ్యారెళ్లు తగ్గింది. 2027 సరఫరా అంచనాను IEA రోజుకు 13 లక్షల బ్యారెళ్లు తగ్గించింది."
+      "h": "ఉల్లి ధర రెట్టింపు! రిటైల్ ద్రవ్యోల్బణం 25 నెలల గరిష్ఠం 6.17%",
+      "s": "నవంబర్‌లో రిటైల్ ద్రవ్యోల్బణం 6.17%కి చేరి వరుసగా రెండో నెలా RBI పరిమితి 6%ను దాటింది. ఆహార ద్రవ్యోల్బణం 9.04% కాగా, ఉల్లి ధరలు ఏడాదిలో 118%, వెల్లుల్లి 66% పెరిగాయి."
      },
-     "url": "https://theprint.in/world/iea-cuts-forecast-for-2027-says-global-oil-supplies-could-take-longer-to-recover-than-expected/3124342/",
-     "when": "Dec 12"
+     "url": "https://www.outlookindia.com/national/india-retail-inflation-november-2026-cpi-food-prices",
+     "when": "Dec 14"
     }
    ],
    "ticker": [
