@@ -1,8 +1,25 @@
 {
- "updatedAt": 1797381663604,
+ "updatedAt": 1797402951571,
  "sections": {
   "world": {
    "items": [
+    {
+     "en": {
+      "h": "G20 ends calling AI 'Super Intelligence' — and Brazil walks out",
+      "s": "The Miami G20 declaration adopted Trump's preferred term 'Super Intelligence' and left each country to set its own AI rules. Brazil rejected it for ignoring climate change, while Trump told a closing dinner with Xi he'd accept AI guardrails only if China does too."
+     },
+     "img": {
+      "credit": "Muzammil Soorma / Unsplash",
+      "url": "https://images.unsplash.com/photo-1535498730771-e735b998cd64?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "AP via KSTP",
+     "te": {
+      "h": "G20 ముగింపు: AI కి 'సూపర్ ఇంటెలిజెన్స్' అని పేరు, బ్రెజిల్ నో",
+      "s": "మయామీ G20 ప్రకటనలో ట్రంప్ ఇష్టపడే 'సూపర్ ఇంటెలిజెన్స్' పదం చేరింది; ప్రతి దేశం తన AI విధానం తానే రూపొందించుకుంటుందని నేతలు చెప్పారు. వాతావరణ మార్పును విస్మరించారంటూ బ్రెజిల్ ప్రకటనను తిరస్కరించగా, చైనా ఒప్పుకుంటేనే AI పరిమితులకు అంగీకరిస్తానని ట్రంప్ జిన్‌పింగ్‌తో విందులో అన్నారు."
+     },
+     "url": "https://kstp.com/ap-top-news/ap-top-news-international/the-latest-trump-meets-chinas-xi-over-private-dinner-in-his-final-scheduled-event-of-the-g20/",
+     "when": "Dec 15"
+    },
     {
      "en": {
       "h": "One blood draw, 100 cancers: FDA approves first multi-cancer test",
@@ -22,19 +39,19 @@
     },
     {
      "en": {
-      "h": "G20 wrap: Putin's video comeback, Trump–Xi warmth, but no big deals",
-      "s": "Putin addressed the Miami G20 by video for the first time since 2023 and faced European criticism over Ukraine. Trump and Xi met for the fourth time this year, yet no major trade or AI agreements emerged."
+      "h": "Too late: judge throws out leak case against ex-FBI chief Comey",
+      "s": "A federal judge dismissed the case accusing James Comey of authorising a classified leak to a reporter, ruling the Justice Department missed the 10-year deadline. He left the door open to a new indictment if fresh evidence emerges."
      },
      "img": {
-      "credit": "Steele Rutherford / Unsplash",
-      "url": "https://images.unsplash.com/photo-1530686577637-0ccce382b327?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+      "credit": "goodrich kingrey / Unsplash",
+      "url": "https://images.unsplash.com/photo-1783733628473-ed17ce3c56b8?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "ITV News (AP)",
+     "src": "Taipei Times",
      "te": {
-      "h": "G20 ముగింపు: పుతిన్ వీడియో రీఎంట్రీ, జిన్‌పింగ్‌తో ట్రంప్ స్నేహం — ఒప్పందాలు మాత్రం లేవు",
-      "s": "మయామి G20లో 2023 తర్వాత తొలిసారి పుతిన్ వీడియో ద్వారా ప్రసంగించగా, యూరప్ నేతలు ఉక్రెయిన్ యుద్ధంపై నిలదీశారు. ట్రంప్–జిన్‌పింగ్ ఈ ఏడాది నాలుగోసారి భేటీ అయినా వాణిజ్యం, AIపై పెద్ద ఒప్పందాలేవీ కుదరలేదు."
+      "h": "కోమీ కేసు కొట్టివేత: గడువు దాటిన న్యాయశాఖ",
+      "s": "విలేకరికి రహస్య సమాచారం లీక్ చేయించారన్న ఆరోపణలపై మాజీ FBI డైరెక్టర్ జేమ్స్ కోమీపై కేసును ఫెడరల్ జడ్జి కొట్టివేశారు. 10 ఏళ్ల కాలపరిమితిని న్యాయశాఖ దాటిపోయిందని, అయితే కొత్త ఆధారాలుంటే మళ్లీ అభియోగాలు వేయవచ్చని తెలిపారు."
      },
-     "url": "https://www.itv.com/news/2026-12-15/takeaways-from-the-g20-summit-trump-hosted-near-miami",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/16/2003869571",
      "when": "Dec 15"
     },
     {
@@ -52,23 +69,6 @@
       "s": "రష్యా, ఉక్రెయిన్ మంగళవారం చెరో 500 మంది యుద్ధ ఖైదీలను విడుదల చేశాయి; మొత్తం 1,702 మంది చొప్పున మార్పిడి జరుగుతుందని ట్రంప్ తెలిపారు. క్రిస్మస్, న్యూ ఇయర్, ఆర్థడాక్స్ క్రిస్మస్ సమయంలో మూడు విడతల కాల్పుల విరమణకూ ఇరుపక్షాలు అంగీకరించాయి."
      },
      "url": "https://www.arabnews.com/world/ukraine-and-russia-confirm-ceasefire-over-end-of-year-holidays-3016486",
-     "when": "Dec 15"
-    },
-    {
-     "en": {
-      "h": "No rain all November: El Niño hands Fiji a 112-year record",
-      "s": "Fiji's Ba town recorded zero rain all November, matching a 1914 low, as the strongest El Niño since 1950 grips the Pacific. A national disaster is in force and over 2 million litres of water have been trucked in."
-     },
-     "img": {
-      "credit": "redcharlie / Unsplash",
-      "url": "https://images.unsplash.com/photo-1549885606-bbc17accf949?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "Aaj Tak",
-     "te": {
-      "h": "112 ఏళ్ల రికార్డు: నవంబర్‌లో ఒక్క చుక్క వాన పడని ఫిజీ పట్టణం",
-      "s": "బలమైన ఎల్ నినో ప్రభావంతో ఫిజీలోని బా పట్టణంలో నవంబర్ నెలంతా వర్షమే పడలేదు — 1914 తర్వాత ఇదే తొలిసారి. జాతీయ విపత్తు ప్రకటించిన ప్రభుత్వం ట్యాంకర్లతో 20 లక్షల లీటర్లకు పైగా నీరు సరఫరా చేసింది."
-     },
-     "url": "https://www.aajtak.in/science/story/fiji-zero-rainfall-november-2026-112-year-record-el-nino-drought-dskc-2722236-2026-12-15",
      "when": "Dec 15"
     },
     {
@@ -94,12 +94,29 @@
    "items": [
     {
      "en": {
+      "h": "IPL auction stunner: KKR grab Stokes for ₹14 crore",
+      "s": "At the IPL 2027 mini-auction in Goa, Kolkata outbid Bengaluru to land Ben Stokes for ₹14 crore — seven times his base price. Big names Rachin Ravindra, Devon Conway, Karun Nair and Mayank Agarwal went unsold in the opening rounds."
+     },
+     "img": {
+      "credit": "Zoshua Colah / Unsplash",
+      "url": "https://images.unsplash.com/photo-1750716413756-b66624b64ce4?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Business Today",
+     "te": {
+      "h": "IPL వేలం షాక్: స్టోక్స్‌కు ₹14 కోట్లు, రచిన్–కాన్వే అమ్ముడుపోలేదు",
+      "s": "గోవాలో జరుగుతున్న IPL 2027 మినీ వేలంలో RCBతో హోరాహోరీ పోటీ తర్వాత బెన్ స్టోక్స్‌ను KKR ₹14 కోట్లకు దక్కించుకుంది — బేస్ ధరకు ఏడు రెట్లు. రచిన్ రవీంద్ర, డెవాన్ కాన్వే, కరుణ్ నాయర్, మయాంక్ అగర్వాల్‌లను మాత్రం ఎవరూ కొనలేదు."
+     },
+     "url": "https://www.businesstoday.in/sports/ipl/story/ipl-2027-auction-after-intense-bidding-war-with-rcb-kkr-bags-ben-stokes-for-rs14-crore-573631-2026-12-16",
+     "when": "Dec 16"
+    },
+    {
+     "en": {
       "h": "Must-win in Bengaluru: India face Sri Lanka in 2nd ODI today",
       "s": "Sri Lanka lead 1-0 after a big win in Visakhapatnam and can clinch their first bilateral ODI series in India at the Chinnaswamy from 2pm. Ishan Kishan is a fitness doubt after retiring hurt."
      },
      "img": {
-      "credit": "Aditya Chandegara / Unsplash",
-      "url": "https://images.unsplash.com/photo-1675693303492-9a5bc898bf94?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+      "credit": "Sudhakar Chandra / Unsplash",
+      "url": "https://images.unsplash.com/photo-1759733841123-b8e1d75ee45c?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
      "src": "ESPN",
      "te": {
@@ -108,6 +125,23 @@
      },
      "url": "https://www.espn.in/cricket/series/24286/preview/1529236/india-vs-sri-lanka-2nd-odi-24286",
      "when": "Dec 16"
+    },
+    {
+     "en": {
+      "h": "Cloud crash grounds IndiGo: 287 flights cancelled, 51,000 hit",
+      "s": "A global Microsoft Azure outage knocked out IndiGo's check-in and booking systems, cancelling 287 flights and affecting over 51,000 passengers, with Delhi worst hit. Aviation Minister Rammohan Naidu called airlines in to discuss their reliance on overseas servers."
+     },
+     "img": {
+      "credit": "Rocker Sta / Unsplash",
+      "url": "https://images.unsplash.com/photo-1542296332-2e4473faf563?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "Business Standard",
+     "te": {
+      "h": "మైక్రోసాఫ్ట్ క్లౌడ్ డౌన్: ఇండిగో 287 విమానాలు రద్దు",
+      "s": "మైక్రోసాఫ్ట్ అజూర్ అంతరాయంతో ఇండిగో చెక్-ఇన్ వ్యవస్థలు నిలిచిపోయి 287 విమానాలు రద్దయ్యాయి; 51 వేల మందికి పైగా ప్రయాణికులు ఇబ్బంది పడ్డారు. విదేశీ సర్వర్లపై ఆధారపడటంపై చర్చించేందుకు విమానయాన మంత్రి రామ్మోహన్ నాయుడు సమావేశం పిలిచారు."
+     },
+     "url": "https://www.business-standard.com/industry/aviation/microsoft-azure-outage-disrupts-indigo-287-flights-cancelled-moca-126121400517_1.html",
+     "when": "Dec 14"
     },
     {
      "en": {
@@ -128,23 +162,6 @@
     },
     {
      "en": {
-      "h": "Bengal mine blast: 5 dead, 50-plus trapped as Army joins rescue",
-      "s": "Four more bodies were recovered from the Chinakuri coal mine near Asansol, taking the toll to five, with about 53 miners still feared trapped. Army teams and Australian rescue experts are joining the effort amid toxic gas."
-     },
-     "img": {
-      "credit": "Abdul Basit / Unsplash",
-      "url": "https://images.unsplash.com/photo-1680463990599-9d318aaecf71?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "Asianet Newsable",
-     "te": {
-      "h": "బెంగాల్ బొగ్గు గని పేలుడు: 5 మృతి, 50 మందికి పైగా లోపలే — సైన్యం రంగంలోకి",
-      "s": "అసన్సోల్ సమీపంలోని చినాకురి గనిలో ఆదివారం జరిగిన పేలుడు తర్వాత నాలుగు మృతదేహాలు లభ్యమై మృతుల సంఖ్య 5కి చేరింది. విషవాయువులు, శిథిలాల మధ్య సహాయక చర్యలకు సైన్యం, ఆస్ట్రేలియా నిపుణుల బృందం తోడవుతున్నాయి."
-     },
-     "url": "https://newsable.asianetnews.com/gallery/india/west-bengal-coal-mine-blast-update-death-toll-rises-many-trapped-army-australian-experts-to-join-chinakuri-mine-rescue-vpfvom4",
-     "when": "Dec 15"
-    },
-    {
-     "en": {
       "h": "Good news for farmers: IMD sees normal-plus monsoon in 2027",
       "s": "El Niño should last until May and fade by June, so India is likely to get normal or above-normal rain next monsoon, the IMD said. It warned of more heatwaves from March to May."
      },
@@ -159,28 +176,28 @@
      },
      "url": "https://www.tribuneindia.com/news/india/el-nino-conditions-to-persist-till-may-2027-india-likely-to-get-normal-or-above-normal-monsoon-imd",
      "when": "Dec 15"
-    },
-    {
-     "en": {
-      "h": "Gujarat clears 410-km Namo Shakti Expressway worth ₹37,572 crore",
-      "s": "CM Bhupendra Patel approved the alignment of a four-lane expressway from Deesa to Pipavav port through nine districts. The state says it will roughly halve travel time and create lakhs of jobs."
-     },
-     "img": {
-      "credit": "Bernd Dittrich / Unsplash",
-      "url": "https://images.unsplash.com/photo-1708109353962-3b8262147aa6?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "Sandesh",
-     "te": {
-      "h": "గుజరాత్‌లో 410 కి.మీ. 'నమో శక్తి' ఎక్స్‌ప్రెస్‌వేకు గ్రీన్ సిగ్నల్",
-      "s": "దీసా నుంచి పిపావావ్ పోర్టు వరకు 9 జిల్లాల మీదుగా సుమారు రూ.37,572 కోట్లతో నాలుగు వరుసల ఎక్స్‌ప్రెస్‌వే అలైన్‌మెంట్‌కు సీఎం భూపేంద్ర పటేల్ ఆమోదం తెలిపారు. ప్రయాణ సమయం సగానికి తగ్గుతుందని ప్రభుత్వం చెబుతోంది."
-     },
-     "url": "https://sandesh.com/gujarat/news/gandhinagar/gujarat-namo-shakti-expressway-deesa-to-pipavav-410-km",
-     "when": "Dec 15"
     }
    ]
   },
   "local": {
    "items": [
+    {
+     "en": {
+      "h": "SRH go shopping: Hetmyer and Shai Hope join Sunrisers",
+      "s": "Sunrisers Hyderabad made the IPL 2027 auction's first buy, landing Shimron Hetmyer unopposed at his ₹2 crore base price, then picked up West Indies keeper-batter Shai Hope for ₹3.80 crore. Hetmyer was retained for ₹11 crore just two seasons ago."
+     },
+     "img": {
+      "credit": "Aditya Chandegara / Unsplash",
+      "url": "https://images.unsplash.com/photo-1675693303492-9a5bc898bf94?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "myKhel",
+     "te": {
+      "h": "SRH వేలం వేట: హెట్‌మయర్, షాయ్ హోప్ హైదరాబాద్‌కు",
+      "s": "IPL 2027 వేలంలో తొలి కొనుగోలుగా షిమ్రాన్ హెట్‌మయర్‌ను సన్‌రైజర్స్ హైదరాబాద్ ₹2 కోట్ల బేస్ ధరకే దక్కించుకుంది; వెస్టిండీస్ కీపర్-బ్యాటర్ షాయ్ హోప్‌ను ₹3.80 కోట్లకు కొంది. ఒకప్పుడు ₹11 కోట్లకు రిటైన్ అయిన హెట్‌మయర్ ఈసారి 82% తక్కువకే వచ్చాడు."
+     },
+     "url": "https://www.mykhel.com/cricket/ipl-2027-auction-live-updates-indian-premier-league-mini-auction-latest-news-buys-bids-ipl-461931.html",
+     "when": "Dec 16"
+    },
     {
      "en": {
       "h": "Prabhas fans wait again: 'Fauzi' pushed to April 14",
@@ -200,36 +217,19 @@
     },
     {
      "en": {
-      "h": "'Pelli Choopulu' sweeps five Nandi Awards; Vijay Deverakonda best actor",
-      "s": "The AP government's 2016 Nandi Awards gave the rom-com best film, director (Tharun Bhascker), actor (Vijay Deverakonda), actress (Ritu Varma) and producer. Vijay thanked the state government."
-     },
-     "img": {
-      "credit": "Giorgio Trovato / Unsplash",
-      "url": "https://images.unsplash.com/photo-1578269174936-2709b6aeb913?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "Telangana Today (IANS)",
-     "te": {
-      "h": "'పెళ్లి చూపులు'కు ఐదు నంది అవార్డులు — ఉత్తమ నటుడు విజయ్ దేవరకొండ",
-      "s": "ఏపీ ప్రభుత్వం ప్రకటించిన 2016 నంది అవార్డుల్లో 'పెళ్లి చూపులు' ఉత్తమ చిత్రం, దర్శకుడు (తరుణ్ భాస్కర్), నటుడు (విజయ్ దేవరకొండ), నటి (రీతూ వర్మ), నిర్మాత అవార్డులు గెలుచుకుంది. ప్రభుత్వానికి విజయ్ కృతజ్ఞతలు తెలిపారు."
-     },
-     "url": "https://telanganatoday.com/pelli-choopulu-wins-five-nandi-awards-vijay-deverakonda-thanks-ap-government",
-     "when": "Dec 15"
-    },
-    {
-     "en": {
-      "h": "Dense fog wraps Hyderabad this morning — drive slow",
-      "s": "Very dense fog is forecast from 5am to 9am over Hyderabad, Warangal, Khammam, Nalgonda and Rangareddy, with commuters on the Vijayawada–Warangal highway urged to take care. Lows dip to 16–18°C in the city and 11°C up north."
+      "h": "Fog grips Hyderabad for a fourth morning; haze till Dec 19",
+      "s": "Dense fog blanketed Hyderabad and districts from Medak and Siddipet to Warangal and Khammam on Wednesday, the fourth straight foggy morning, lifting only around 9:30am. IMD expects hazy mornings to continue until December 19."
      },
      "img": {
       "credit": "Wes Hicks / Unsplash",
       "url": "https://images.unsplash.com/photo-1522845777697-1268ca217995?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "The Daily Pioneer",
+     "src": "The Siasat Daily",
      "te": {
-      "h": "హైదరాబాద్‌ను కమ్మేసిన పొగమంచు — ఉదయం ప్రయాణాల్లో జాగ్రత్త",
-      "s": "బుధవారం ఉదయం 5–9 గంటల మధ్య హైదరాబాద్ సహా వరంగల్, ఖమ్మం, నల్గొండ, రంగారెడ్డి జిల్లాల్లో దట్టమైన పొగమంచు ఉంటుందని అంచనా. నగరంలో కనిష్ఠ ఉష్ణోగ్రత 16–18°C, ఉత్తర తెలంగాణలో 11°C వరకు పడిపోవచ్చు."
+      "h": "వరుసగా నాలుగో రోజు పొగమంచు; 19 వరకు మసక వాతావరణం",
+      "s": "బుధవారం ఉదయం హైదరాబాద్‌తో పాటు మెదక్, సిద్దిపేట, వరంగల్, ఖమ్మం సహా పలు జిల్లాలను దట్టమైన పొగమంచు కమ్మేసింది — వరుసగా నాలుగో ఉదయం. డిసెంబర్ 19 వరకు ఉదయం వేళల్లో మసక వాతావరణం ఉంటుందని IMD చెప్పింది; ప్రయాణాలు జాగ్రత్తగా ప్లాన్ చేసుకోండి."
      },
-     "url": "https://dailypioneer.com/weather/telangana-weather-forecast-fog-cold-conditions-december-16",
+     "url": "https://www.siasat.com/hyderabad-witnesses-dense-fog-imd-forecasts-hazy-conditions-3602196/",
      "when": "Dec 16"
     },
     {
@@ -251,20 +251,20 @@
     },
     {
      "en": {
-      "h": "Jio Smart School launches in Telangana to digitise classrooms",
-      "s": "Jio's new platform bundles connected classrooms, cloud PCs, school administration and internet access, with Embibe learning content. It rolled out in Telangana under an MoU with the state."
+      "h": "7,000 young athletes, 27 sports: Khelo India finale set for Hyderabad",
+      "s": "CM Revanth Reddy has invited President Murmu to the Khelo India Youth Games closing ceremony in Hyderabad on December 22. More than 7,000 young athletes from every state and UT are competing across 27 sports."
      },
      "img": {
-      "credit": "RUT MIIT / Unsplash",
-      "url": "https://images.unsplash.com/photo-1643199187247-b3b6009bf0bb?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+      "credit": "Steven Lelham / Unsplash",
+      "url": "https://images.unsplash.com/photo-1502904550040-7534597429ae?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "Asianet News Telugu",
+     "src": "The Hans India",
      "te": {
-      "h": "తెలంగాణలో 'జియో స్మార్ట్ స్కూల్' — తరగతి గదులకు డిజిటల్ హంగులు",
-      "s": "బోధన, క్లౌడ్ కంప్యూటింగ్, పాఠశాల నిర్వహణ, ఇంటర్నెట్‌ను ఒకే వేదికపైకి తెచ్చే జియో స్మార్ట్ స్కూల్ కార్యక్రమం తెలంగాణలో ప్రారంభమైంది. JioPC, అడ్మిషన్లు–ఫీజులు–హాజరు నిర్వహణ, జియో ఎంబిబే బోధనా వనరులు ఇందులో భాగం."
+      "h": "ఖేలో ఇండియా యూత్ గేమ్స్ ముగింపుకు రాష్ట్రపతికి ఆహ్వానం",
+      "s": "హైదరాబాద్‌లో జరుగుతున్న ఖేలో ఇండియా యూత్ గేమ్స్ ముగింపు వేడుక డిసెంబర్ 22న జరగనుంది; సీఎం రేవంత్ రెడ్డి రాష్ట్రపతి ముర్మును ఆహ్వానించారు. అన్ని రాష్ట్రాల నుంచి 7,000 మందికి పైగా యువ క్రీడాకారులు 27 క్రీడల్లో పోటీపడుతున్నారు."
      },
-     "url": "https://telugu.asianetnews.com/telangana/hyderabad-jio-smart-school-launched-in-telangana-to-boost-digital-education-articleshow-uumgxrm",
-     "when": "Dec 15"
+     "url": "https://www.thehansindia.com/news/cities/hyderabad/cm-revanth-reddy-invites-murmu-to-khelo-valedictory-1152040",
+     "when": "Dec 16"
     }
    ]
   },
@@ -272,20 +272,71 @@
    "items": [
     {
      "en": {
-      "h": "Google's Gemini agent now runs errands for you in the background",
-      "s": "A new Agent tab in the Gemini app plugs into Gmail, Calendar and Drive, runs web tasks in secure cloud machines and sends a personal morning briefing. Purchases and messages still need your OK; it starts in the US, Canada, Australia and South Korea."
+      "h": "Meta's Muse AI agent lands in India — right inside WhatsApp",
+      "s": "Meta launched Muse, its personal AI agent that can plan and book trips, on iOS in India, reachable by WhatsApp text or voice. There's a free basic tier plus ₹1,799 and ₹8,999 monthly plans, with Android to follow."
      },
      "img": {
-      "credit": "Artem Maltsev / Unsplash",
-      "url": "https://images.unsplash.com/photo-1554495498-b2d057960af4?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+      "credit": "Dan Silva / Unsplash",
+      "url": "https://images.unsplash.com/photo-1523371683773-affcb4a2e39e?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
      },
-     "src": "The Decoder",
+     "src": "Unite.AI",
      "te": {
-      "h": "మీ బదులు పనులు చేసే గూగుల్ 'జెమినై ఏజెంట్' వచ్చేసింది",
-      "s": "జిమెయిల్, క్యాలెండర్, డ్రైవ్‌లతో అనుసంధానమై బ్యాక్‌గ్రౌండ్‌లో వెబ్ పనులు పూర్తి చేసి, ఉదయాన్నే వ్యక్తిగత బ్రీఫింగ్ పంపే ఏజెంట్‌ను గూగుల్ విడుదల చేసింది. కొనుగోళ్లు, మెసేజ్‌లు పంపడం వంటి కీలక దశలకు యూజర్ అనుమతి తప్పనిసరి."
+      "h": "వాట్సాప్‌లోనే AI ఏజెంట్: మెటా 'మ్యూస్' భారత్‌కు వచ్చేసింది",
+      "s": "ట్రిప్ ప్లాన్ చేయడం, బుకింగ్ వంటి పనులు చేసే మెటా వ్యక్తిగత AI ఏజెంట్ 'మ్యూస్' iOSలో భారత్‌లో విడుదలైంది; వాట్సాప్ మెసేజ్ లేదా వాయిస్‌తో వాడుకోవచ్చు. ఉచిత బేసిక్ ప్లాన్‌తో పాటు నెలకు ₹1,799, ₹8,999 ప్లాన్లు ఉన్నాయి; ఆండ్రాయిడ్ వెర్షన్ త్వరలో."
      },
-     "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-     "when": "Dec 14"
+     "url": "https://www.unite.ai/meta-launches-muse-ai-agent-in-india-with-whatsapp-access/",
+     "when": "Dec 15"
+    },
+    {
+     "en": {
+      "h": "Free for India: Gemini can now click around your Mac for you",
+      "s": "Google opened computer use in the Gemini Mac app to free users in the US, India, Japan and South Korea. It works in its own virtual display so your cursor stays free, and asks before sensitive actions; Europe and the UK are left out."
+     },
+     "img": {
+      "credit": "Dmitry Chernyshov / Unsplash",
+      "url": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "The Next Web",
+     "te": {
+      "h": "మీ Mac‌ను జెమిని నడుపుతుంది — భారత్‌లో ఉచితంగా",
+      "s": "జెమిని Mac యాప్‌లోని 'కంప్యూటర్ యూజ్' ఫీచర్‌ను గూగుల్ అమెరికా, భారత్, జపాన్, దక్షిణ కొరియాల్లో ఉచిత యూజర్లకు విస్తరించింది. ఇది ప్రత్యేక వర్చువల్ స్క్రీన్‌లో పనిచేస్తుంది కాబట్టి మీ కర్సర్ ఖాళీగానే ఉంటుంది; సున్నితమైన పనులకు మీ అనుమతి అడుగుతుంది."
+     },
+     "url": "https://thenextweb.com/news/google-gemini-mac-computer-use-free-four-countries",
+     "when": "Dec 15"
+    },
+    {
+     "en": {
+      "h": "Google's Lyria 4 plans a whole song before playing a note",
+      "s": "Google's new AI music model maps out tempo, instruments and lyrics first, then makes tracks from 45 seconds to five minutes. You can rework one section or swap an instrument without regenerating the whole song; every track carries a SynthID watermark."
+     },
+     "img": {
+      "credit": "Caught In Joy / Unsplash",
+      "url": "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "SiliconANGLE",
+     "te": {
+      "h": "ముందే పాట ప్లాన్ చేసే AI: గూగుల్ లిరియా 4",
+      "s": "గూగుల్ కొత్త AI సంగీత మోడల్ లిరియా 4 ఆడియో తయారు చేసే ముందే టెంపో, వాయిద్యాలు, సాహిత్యంతో పూర్తి పాటను ప్లాన్ చేస్తుంది — 45 సెకన్ల నుంచి 5 నిమిషాల పాటలు. ఒక్క భాగాన్నో, ఒక్క వాయిద్యాన్నో మొత్తం పాట మార్చకుండానే సవరించవచ్చు."
+     },
+     "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
+     "when": "Dec 15"
+    },
+    {
+     "en": {
+      "h": "Insurance giant Allstate admits AI-driven hackers caused its outage",
+      "s": "In a new SEC filing, Allstate says the tech outage that knocked its apps offline before Thanksgiving was caused by what it believes were AI-driven cyberattacks starting November 18. It expects no material financial hit and is working with law enforcement."
+     },
+     "img": {
+      "credit": "Markus Spiske / Unsplash",
+      "url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "TechCrunch",
+     "te": {
+      "h": "AI సైబర్ దాడే కారణం: ఆల్‌స్టేట్ ఒప్పుకోలు",
+      "s": "నవంబర్‌లో భారీ టెక్ అంతరాయానికి AI ఆధారిత సైబర్ దాడులే కారణమని అమెరికా బీమా దిగ్గజం ఆల్‌స్టేట్ SEC ఫైలింగ్‌లో వెల్లడించింది. అనుమానాస్పద కార్యకలాపాలు నవంబర్ 18 నుంచి మొదలయ్యాయని, ఆర్థికంగా పెద్ద ప్రభావం ఉండదని సంస్థ చెబుతోంది."
+     },
+     "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+     "when": "Dec 15"
     },
     {
      "en": {
@@ -303,62 +354,41 @@
      },
      "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
      "when": "Dec 15"
-    },
-    {
-     "en": {
-      "h": "Apple Intelligence finally lands in China, powered by Alibaba's Qwen",
-      "s": "With iOS 27.3, Chinese users get Live Translation, Writing Tools, Genmoji and smarter Siri typing, with Alibaba's Qwen model under the hood. The newest iOS 27 Siri features are not included yet."
-     },
-     "img": {
-      "credit": "Ilan Michel / Unsplash",
-      "url": "https://images.unsplash.com/photo-1781030721209-747d353eed8d?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "MacRumors",
-     "te": {
-      "h": "చైనాలో అడుగుపెట్టిన యాపిల్ ఇంటెలిజెన్స్ — అలీబాబా 'క్వెన్' తోడుగా",
-      "s": "iOS 27.3 అప్‌డేట్‌తో చైనాలో యాపిల్ ఇంటెలిజెన్స్ ఫీచర్లు అందుబాటులోకి వచ్చాయి; అక్కడ సిరి, రైటింగ్ టూల్స్ అలీబాబా క్వెన్ మోడల్‌తో పనిచేస్తాయి. లైవ్ ట్రాన్స్‌లేషన్, జెన్‌మోజీ, మెయిల్ సమ్మరీలు వంటివి ఇందులో ఉన్నాయి."
-     },
-     "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
-     "when": "Dec 14"
-    },
-    {
-     "en": {
-      "h": "Talk, and it clicks: OpenAI's Skydive runs your computer by voice",
-      "s": "The new agent watches your screen and clicks, types and navigates on spoken commands — OpenAI says ten times faster than its earlier tools. It starts on the Mac ChatGPT app for Pro and Business Premium users."
-     },
-     "img": {
-      "credit": "Dmitry Chernyshov / Unsplash",
-      "url": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "ITPro",
-     "te": {
-      "h": "మాటలతోనే కంప్యూటర్ నడపండి: OpenAI కొత్త 'స్కైడైవ్'",
-      "s": "స్క్రీన్‌ను చూసి క్లిక్ చేయడం, టైప్ చేయడం వంటి పనులను వాయిస్ ఆదేశాలతో చేసే స్కైడైవ్ ఏజెంట్‌ను OpenAI ప్రారంభించింది. ప్రస్తుతం macOS ChatGPT యాప్‌లో ప్రో, బిజినెస్ ప్రీమియం యూజర్లకు మాత్రమే; విండోస్‌కూ త్వరలో."
-     },
-     "url": "https://www.itpro.com/artificial-intelligence/agentic-ai/everything-you-need-to-know-about-skydive-openais-new-computer-agent",
-     "when": "Dec 15"
-    },
-    {
-     "en": {
-      "h": "Kling 4.5 makes 45-second AI videos in a single shot",
-      "s": "Kuaishou's new Kling model turns text or images into clips of up to 45 seconds, with lip-synced multilingual dialogue and a cheaper 480p draft mode before final 1080p renders."
-     },
-     "img": {
-      "credit": "Nathan Dumlao / Unsplash",
-      "url": "https://images.unsplash.com/photo-1580707221190-bd94d9087b7f?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "TechNode",
-     "te": {
-      "h": "ఒకేసారి 45 సెకన్ల AI వీడియో: క్లింగ్ 4.5 ప్రివ్యూ విడుదల",
-      "s": "కువైషౌకు చెందిన క్లింగ్ AI కొత్త మోడల్ టెక్స్ట్ లేదా ఫొటో నుంచి 45 సెకన్ల వరకు వీడియోను ఒకేసారి రూపొందిస్తుంది. చౌకైన 480p డ్రాఫ్ట్ మోడ్, లిప్ సింక్, ప్రాంతీయ యాసలతో డైలాగ్‌లు కూడా జోడించారు."
-     },
-     "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
-     "when": "Dec 15"
     }
    ]
   },
   "business": {
    "items": [
+    {
+     "en": {
+      "h": "Fed fears hit Dalal Street: Sensex tumbles 689 points early",
+      "s": "Worries that the US Fed will keep hiking rates sent the Sensex down 689 points to 83,771 and the Nifty 173 points to 25,728 in Wednesday morning trade. IT stocks led the fall, with HCL Tech, Infosys and Tech Mahindra the biggest losers."
+     },
+     "img": {
+      "credit": "Nishith Parikh / Unsplash",
+      "url": "https://images.unsplash.com/photo-1666843527155-14ec5f016802?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
+     },
+     "src": "HDFC Sky",
+     "te": {
+      "h": "మార్కెట్ కుదేలు: ఉదయమే సెన్సెక్స్ 689 పాయింట్లు పతనం",
+      "s": "అమెరికా ఫెడ్ మరిన్ని వడ్డీ పెంపులు చేస్తుందన్న భయాలతో బుధవారం ఉదయం సెన్సెక్స్ 689 పాయింట్లు పడి 83,771కి, నిఫ్టీ 173 పాయింట్లు తగ్గి 25,728కి చేరాయి. HCL టెక్, ఇన్ఫోసిస్, టెక్ మహీంద్రా వంటి ఐటీ షేర్లు ఎక్కువగా నష్టపోయాయి."
+     },
+     "url": "https://hdfcsky.com/news/bse-nse-sensex-december-16-2026-open-report-sensex-nifty-fall-as-fed-fears-resurface",
+     "when": "Dec 16"
+    },
+    {
+     "en": {
+      "h": "Trending IPO: ₹425-crore Sillverton issue opens today at ₹68–72",
+      "s": "Eco-friendly paper and packaging maker Sillverton Industries opened its ₹425 crore IPO on Wednesday at ₹68–72 a share, with a minimum bid of 208 shares (₹14,976). It closes December 18 and is expected to list on BSE and NSE on December 23."
+     },
+     "src": "Chittorgarh",
+     "te": {
+      "h": "₹425 కోట్ల సిల్వర్టన్ IPO ఈరోజు ప్రారంభం",
+      "s": "ఎకో-ఫ్రెండ్లీ స్పెషాలిటీ పేపర్, ప్యాకేజింగ్ తయారీదారు సిల్వర్టన్ ఇండస్ట్రీస్ IPO బుధవారం తెరుచుకుంది; ధర శ్రేణి ₹68–72, కనీసం 208 షేర్లు (₹14,976). డిసెంబర్ 18న ముగిసి, 23న BSE–NSEలో లిస్టింగ్ అవుతుందని అంచనా."
+     },
+     "url": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
+     "when": "Dec 16"
+    },
     {
      "en": {
       "h": "Wall Street rout: Dow sinks 780 points, wiping out 2026 gains",
@@ -374,40 +404,6 @@
       "s": "అంచనాలకు మించిన టోకు ధరల గణాంకాలతో వడ్డీ రేట్ల భయం పెరిగి డౌ జోన్స్ 1.6% పడి 47,719 వద్ద ముగిసింది. ఎన్విడియా షేరు 2026 కనిష్ఠానికి చేరగా, మంచి ఫలితాలతో ఒరాకిల్ 10% ఎగిసింది."
      },
      "url": "https://invezz.com/news/2026/12/15/dow-jones-falls-780-points-as-nvidia-slides-oracle-jumps-10/",
-     "when": "Dec 15"
-    },
-    {
-     "en": {
-      "h": "Buffett's will revealed: $20 million per child, the rest to charity",
-      "s": "The will of the investor, who died on December 1 aged 96, leaves $100 million to his wife and $20 million to each of his three children. Most of his roughly $160 billion fortune goes to charity, with gifts even for his neighbour and Berkshire staff."
-     },
-     "img": {
-      "credit": "Tim Umphreys / Unsplash",
-      "url": "https://images.unsplash.com/photo-1601780998888-0bfe1f4ca675?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "Al Jazeera",
-     "te": {
-      "h": "వారెన్ బఫెట్ వీలునామా బహిర్గతం: పిల్లలకు చెరో $20 మిలియన్లు, మిగతాదంతా దానానికే",
-      "s": "డిసెంబర్ 1న 96 ఏళ్ల వయసులో మరణించిన బఫెట్ వీలునామా ప్రకారం భార్యకు $100 మిలియన్లు, ముగ్గురు పిల్లలకు చెరో $20 మిలియన్లు దక్కుతాయి. సుమారు $160 బిలియన్ల సంపదలో అత్యధికం దాతృత్వ సంస్థలకు; పొరుగువారికి, బెర్క్‌షైర్ సిబ్బందికీ కానుకలు."
-     },
-     "url": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed",
-     "when": "Dec 15"
-    },
-    {
-     "en": {
-      "h": "Inflation jitters: Sensex slips 143 points, Nifty ends at 25,901",
-      "s": "Worries over rising prices outweighed India-US trade-deal cheer, and the Sensex closed at 84,459.91. Pharma stocks gained while energy and banking shares fell."
-     },
-     "img": {
-      "credit": "Aakash Goel / Unsplash",
-      "url": "https://images.unsplash.com/photo-1743712578499-7266d3d89dc3?fm=jpg&q=75&w=1200&h=675&fit=crop&crop=entropy"
-     },
-     "src": "Business Standard",
-     "te": {
-      "h": "ద్రవ్యోల్బణ భయం: సెన్సెక్స్ 143 పాయింట్లు డౌన్, నిఫ్టీ 25,901",
-      "s": "అమెరికా వాణిజ్య ఒప్పందం ఉత్సాహాన్ని ధరల పెరుగుదల ఆందోళన మింగేయడంతో సెన్సెక్స్ 84,459.91 వద్ద ముగిసింది. ఫార్మా షేర్లు లాభపడగా, ఇంధన, బ్యాంకింగ్ షేర్లు పడ్డాయి."
-     },
-     "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html",
      "when": "Dec 15"
     },
     {
