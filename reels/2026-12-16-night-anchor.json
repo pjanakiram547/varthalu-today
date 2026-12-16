@@ -1,0 +1,41 @@
+{
+ "slot": "NIGHT",
+ "date_label": "16 DEC 2026",
+ "segments": [
+  {
+   "cat": "GOOD EVENING",
+   "head": "Tonight's late headlines",
+   "text": "Good evening, and welcome to Varthalu Today. Here are tonight's late headlines."
+  },
+  {
+   "cat": "TRADE",
+   "head": "India, EU sign landmark trade deal",
+   "text": "India and the European Union have signed their landmark free trade agreement in Brussels, in the presence of Prime Minister Modi. The EU will scrap duties on about 93% of Indian exports."
+  },
+  {
+   "cat": "CRICKET",
+   "head": "Rohit 179: India level series 1-1",
+   "text": "Rohit Sharma's blazing 179 powered India to a 96-run win over Sri Lanka in Bengaluru. The three-match ODI series is now level at 1-1."
+  },
+  {
+   "cat": "NATIONAL",
+   "head": "Bengal mine blast toll rises to 18",
+   "text": "In West Bengal, the death toll in the Chinakuri coal mine blast near Asansol is reported to have risen to 18, with around 40 workers still trapped underground."
+  },
+  {
+   "cat": "WORLD",
+   "head": "Biggest Russia-Ukraine prisoner swap",
+   "text": "Russia and Ukraine have carried out their largest prisoner swap of the war, freeing 500 prisoners each in Belarus, in a deal mediated by the United States and the UAE."
+  },
+  {
+   "cat": "TELANGANA",
+   "head": "Dense fog grips Hyderabad",
+   "text": "And in Telangana, dense fog covered Hyderabad and several districts for a fourth straight morning. Forecasters expect hazy mornings to continue until December 19."
+  },
+  {
+   "cat": "THANK YOU",
+   "head": "Stay tuned to Varthalu Today",
+   "text": "That's all for now. Stay tuned to Varthalu Today."
+  }
+ ]
+}
