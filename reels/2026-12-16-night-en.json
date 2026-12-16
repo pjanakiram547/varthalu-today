@@ -1,0 +1,114 @@
+{
+ "tag": "NIGHT NEWS",
+ "scenes": [
+  {
+   "icon": "intro",
+   "wav": "l1.wav"
+  },
+  {
+   "icon": "globe",
+   "wav": "l2.wav",
+   "caption": "Hyderabad Metro now fully state-owned",
+   "signs": [
+    [
+     "METRO = STATE",
+     "cyan"
+    ],
+    [
+     "L&T EXITS FULLY",
+     "yellow"
+    ],
+    [
+     "69.2 KM PHASE-I",
+     "pink"
+    ]
+   ]
+  },
+  {
+   "icon": "flags",
+   "wav": "l3.wav",
+   "caption": "Trump: India to buy $500B US goods",
+   "flags": [
+    "india",
+    "us"
+   ],
+   "signs": [
+    [
+     "$500 BILLION",
+     "green"
+    ],
+    [
+     "TRUMP'S CLAIM",
+     "yellow"
+    ],
+    [
+     "INDIA YET TO CONFIRM",
+     "orange"
+    ]
+   ]
+  },
+  {
+   "icon": "phone",
+   "ok": true,
+   "wav": "l4.wav",
+   "caption": "Gemini Mac computer use free in India",
+   "signs": [
+    [
+     "GEMINI FREE",
+     "green"
+    ],
+    [
+     "AI CLICKS FOR YOU",
+     "cyan"
+    ],
+    [
+     "ON MAC IN INDIA",
+     "pink"
+    ]
+   ]
+  },
+  {
+   "icon": "film",
+   "wav": "l5.wav",
+   "caption": "Ramayana misses Oscar VFX shortlist",
+   "signs": [
+    [
+     "OSCARS 2027",
+     "yellow"
+    ],
+    [
+     "RAMAYANA OUT",
+     "red"
+    ],
+    [
+     "3 INDIAN SHORTS IN",
+     "green"
+    ]
+   ]
+  },
+  {
+   "icon": "globe",
+   "wav": "l6.wav",
+   "caption": "IMD: normal-plus monsoon in 2027",
+   "floor": "green",
+   "signs": [
+    [
+     "GOOD MONSOON",
+     "green"
+    ],
+    [
+     "NORMAL OR ABOVE",
+     "cyan"
+    ],
+    [
+     "IMD FORECAST 2027",
+     "yellow"
+    ]
+   ]
+  },
+  {
+   "icon": "outro",
+   "wav": "l7.wav"
+  }
+ ]
+}
