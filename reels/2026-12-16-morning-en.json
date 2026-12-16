@@ -1,0 +1,110 @@
+{
+ "tag": "MORNING NEWS",
+ "scenes": [
+  {
+   "icon": "intro",
+   "wav": "l1.wav"
+  },
+  {
+   "icon": "cricket",
+   "wav": "l2.wav",
+   "caption": "India vs Sri Lanka: 2nd ODI today",
+   "signs": [
+    [
+     "MUST WIN",
+     "yellow"
+    ],
+    [
+     "SL LEAD 1-0",
+     "pink"
+    ],
+    [
+     "BENGALURU TODAY",
+     "cyan"
+    ]
+   ]
+  },
+  {
+   "icon": "film",
+   "wav": "l3.wav",
+   "caption": "Avengers: Doomsday opens Dec 17",
+   "signs": [
+    [
+     "DOOMSDAY",
+     "red"
+    ],
+    [
+     "176 CRORE PRE-SALES",
+     "yellow"
+    ],
+    [
+     "INDIA RELEASE DEC 17",
+     "cyan"
+    ]
+   ]
+  },
+  {
+   "icon": "globe",
+   "wav": "l4.wav",
+   "caption": "FDA approves multi-cancer blood test",
+   "signs": [
+    [
+     "ONE BLOOD TEST",
+     "green"
+    ],
+    [
+     "~100 CANCER TYPES",
+     "cyan"
+    ],
+    [
+     "FDA APPROVED",
+     "pink"
+    ]
+   ]
+  },
+  {
+   "icon": "phone",
+   "ok": true,
+   "wav": "l5.wav",
+   "caption": "Apple Intelligence lands in China",
+   "signs": [
+    [
+     "APPLE AI CHINA",
+     "cyan"
+    ],
+    [
+     "POWERED BY QWEN",
+     "orange"
+    ],
+    [
+     "iOS 27.3",
+     "green"
+    ]
+   ]
+  },
+  {
+   "icon": "phone",
+   "ok": true,
+   "wav": "l6.wav",
+   "caption": "Kling 4.5: 45-second AI videos",
+   "signs": [
+    [
+     "KLING 4.5",
+     "pink"
+    ],
+    [
+     "45-SECOND AI CLIPS",
+     "yellow"
+    ],
+    [
+     "480p DRAFT, 1080p FINAL",
+     "cyan"
+    ]
+   ]
+  },
+  {
+   "icon": "outro",
+   "wav": "l7.wav"
+  }
+ ]
+}
