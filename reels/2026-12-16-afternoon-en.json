@@ -1,0 +1,109 @@
+{
+ "tag": "AFTERNOON NEWS",
+ "scenes": [
+  {
+   "icon": "intro",
+   "wav": "l1.wav"
+  },
+  {
+   "icon": "cricket",
+   "wav": "l2.wav",
+   "caption": "IPL auction: KKR grab Stokes for ₹14 cr",
+   "signs": [
+    [
+     "STOKES TO KKR",
+     "yellow"
+    ],
+    [
+     "14 CRORE BUY",
+     "pink"
+    ],
+    [
+     "7X HIS BASE PRICE",
+     "cyan"
+    ]
+   ]
+  },
+  {
+   "icon": "globe",
+   "wav": "l3.wav",
+   "caption": "Russia, Ukraine free 500 POWs each",
+   "signs": [
+    [
+     "500 FOR 500",
+     "cyan"
+    ],
+    [
+     "BIGGEST POW SWAP",
+     "yellow"
+    ],
+    [
+     "HOLIDAY CEASEFIRES",
+     "green"
+    ]
+   ]
+  },
+  {
+   "icon": "chart",
+   "wav": "l4.wav",
+   "caption": "Sensex falls 689 points on Fed fears",
+   "signs": [
+    [
+     "SENSEX -689",
+     "red"
+    ],
+    [
+     "NIFTY -173",
+     "orange"
+    ],
+    [
+     "IT STOCKS LEAD FALL",
+     "cyan"
+    ]
+   ]
+  },
+  {
+   "icon": "phone",
+   "ok": true,
+   "wav": "l5.wav",
+   "caption": "Meta's Muse AI agent launches in India",
+   "signs": [
+    [
+     "META MUSE",
+     "cyan"
+    ],
+    [
+     "ON WHATSAPP",
+     "green"
+    ],
+    [
+     "FREE BASIC PLAN",
+     "yellow"
+    ]
+   ]
+  },
+  {
+   "icon": "film",
+   "wav": "l6.wav",
+   "caption": "Prabhas' Fauzi pushed to April 14",
+   "signs": [
+    [
+     "FAUZI DELAYED",
+     "orange"
+    ],
+    [
+     "NEW DATE APR 14",
+     "yellow"
+    ],
+    [
+     "PRABHAS FANS WAIT",
+     "pink"
+    ]
+   ]
+  },
+  {
+   "icon": "outro",
+   "wav": "l7.wav"
+  }
+ ]
+}
